@@ -16,7 +16,7 @@ Uses the ICLR 2027 template; the header is overridden to name the workshop.
 
 1. Refined-structure variability needs care: restraints couple atoms through the restraint Hessian (four-atom example).
 2. A likelihood across the intensities of all crystals separates measured variation from restraint-induced spread.
-3. The series target: fixed ground state plus a shared low-rank series, fitted to intensities, with real-space synthesis of each component.
+3. The low-rank likelihood: fixed ground state plus a shared low-rank series, fitted to intensities, with real-space synthesis of each component.
 4. Maps and details on Mac1; BioEmu scored as a fixed basis; Mpro sets detectability with crystal count.
 
 ## Open items
@@ -29,4 +29,4 @@ Uses the ICLR 2027 template; the header is overridden to name the workshop.
 6. Mpro: coordinate-level baseline reimplemented from the published analysis.
 7. Mpro dataset reference (`lane_mpro` in `references.bib`), from TJ.
 8. Mac1 reference model PDB ID.
-9. BioEmu: sample the Mac1 construct, place the samples in the crystal, build the fixed basis, score it on free crystals against the learned series and a random basis (Figure 3, Appendix E).
+9. BioEmu: sample the Mac1 construct, place the samples in the crystal, build the fixed basis, score it on held-out crystals against the learned series and a random basis (Figure 3, Appendix E).
