@@ -1,4 +1,4 @@
-# A joint multi-crystal likelihood for statistical crystallography
+# A data-centric approach to multi-crystal ensembles
 
 Regular-paper draft (6–8 pages, double-blind, non-archival). Submission deadline: 28 January 2027 (AoE).
 
