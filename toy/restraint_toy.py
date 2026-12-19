@@ -16,8 +16,12 @@ Experiments
   null          no planted signal: false detections of each arm
   weights       restraint weight sweep and free-likelihood choice, recovery against mean I/sigma(I)
   directions    planted direction swept over restraint eigenvectors and random internal directions
+  fixed         one condition (2.0 A, mean I/sigma 3, nominal weight): refined repeats, posterior MCMC, posterior
+                Hessian, sandwich and restraints-only ensembles compared; planted directions swept (Figure 1)
 
-    python toy/restraint_toy.py            # all experiments, tables in toy/results/, figure in figures/
+    python toy/restraint_toy.py            # fixed condition (Figure 1), tables in toy/results/
+    python toy/restraint_toy.py --sweeps   # also the noise-level and weight sweeps (Appendix C)
+    python toy/figure.py                   # numbers of Section 5.1 and figures/toy_restraint_modes.png
 """
 from pathlib import Path
 import json
@@ -209,7 +213,7 @@ def simulate(S, d, amp, eta, w_list, seed):
     an = rng.normal(0, amp, N)
     Iclean = np.array([true.I(x0 + a * d) for a in an])
     Iobs = Iclean + rng.normal(0, 1, (N, len(sig))) * sig
-    res = {"clean": (Iclean / sig)[:, work]}
+    res = {"clean": (Iclean / sig)[:, work], "Iobs": Iobs}
     # data arm: whitened residuals on the working set
     R = ((Iobs - ref.I(x_ref)) / sig)[:, work]
     u, frac_d = pc1(R)
@@ -217,6 +221,7 @@ def simulate(S, d, amp, eta, w_list, seed):
     rng_fit = np.random.default_rng(seed + 99991)
     for w in w_list:
         X = np.empty((N, 8))
+        Bn = np.empty(N)
         free_ll = 0.0
         sw = np.sqrt(w)
         att = lambda b: np.exp(-b * ref.s2 / 2)          # overall B correction refined per dataset
@@ -232,8 +237,9 @@ def simulate(S, d, amp, eta, w_list, seed):
             p = refine(fun, jac, np.append(x_ref, 0.0), int(work.sum()), rng_fit)
             X[n] = p[:8]
             Bcorr = p[8]
+            Bn[n] = Bcorr
             free_ll += -0.5 * np.sum(((Iobs[n] - ref.I(X[n]) * att(Bcorr)) / sig)[free] ** 2)
-        res[w] = dict(X=X, free_ll=free_ll / N)
+        res[w] = dict(X=X, B=Bn, free_ll=free_ll / N)
     return res, an, sig
 
 
@@ -254,6 +260,7 @@ def evaluate(S, d, sig, an, res, w, rng, thr):
     g = (ref.J(xbar) @ v_raw / sig)[work]
     out = dict(
         ref_data_cos=proj(g),
+        ref_data_cos_sup=proj((ref.J(x0) @ v_sup / sig)[work]),
         ref_coord_cos=float(abs(v_sup @ d)) if np.linalg.norm(d) > 0 else np.nan,
         ref_rot_cos=float(abs(v_raw @ ROT)),
         ref_shear_cos=float(abs(v_sup @ SHEAR)),
@@ -363,8 +370,131 @@ def run_all(cfg, outdir):
     run_directions(cfg, outdir, wstar)
 
 
+# ---------------------------------------------------------------- sampling: posterior MCMC and restraints-only control
+N_STEPS, BURN, THIN = 30_000, 5_000, 10
+
+
+def metropolis(logp, start, prop_cov, n_steps, rng):
+    L = np.linalg.cholesky(prop_cov * 2.38 ** 2 / len(start))
+    x, lp = start.copy(), logp(start)
+    out, acc = [], 0
+    for k in range(n_steps):
+        y = x + L @ rng.normal(size=len(x))
+        ly = logp(y)
+        if np.log(rng.uniform()) < ly - lp:
+            x, lp = y, ly
+            acc += 1
+        if k >= BURN and (k - BURN) % THIN == 0:
+            out.append(x.copy())
+    return np.array(out), acc / n_steps
+
+
+def restraint_logp(w):
+    return lambda x: -0.5 * w * np.sum(restr_res(x) ** 2)
+
+
+def posterior_logp(ref, Iobs, sig, work, w, att):
+    return lambda x: -0.5 * np.sum(((Iobs - ref.I(x) * att) / sig)[work] ** 2) - 0.5 * w * np.sum(restr_res(x) ** 2)
+
+
+def ridge_cov(Hm):
+    """proposal covariance: inverse curvature with the rigid-body directions given a unit-scale step"""
+    P = RIGID @ RIGID.T
+    return np.linalg.inv(Hm + (np.trace(Hm) / 8 + 1e-9) * 1e-3 * np.eye(8) + 1e2 * P) + 1e-4 * P
+
+
+def lead_modes(Xs, k=2):
+    Y = to_basis(kabsch(Xs, x0), BASIS_SUP)
+    Y = Y - Y.mean(0)
+    _, s, Vt = np.linalg.svd(Y, full_matrices=False)
+    return BASIS_SUP @ Vt[:k].T, s[:k] ** 2 / np.sum(s ** 2)
+
+
+def subspace_overlap(U, V):
+    """mean squared cosine of the principal angles between two k-dim subspaces"""
+    c = np.linalg.svd(U.T @ V, compute_uv=False)
+    return float(np.mean(c ** 2))
+
+
+def data_share(v, S, sig, w):
+    Jw = (S["ref"].J(S["x_ref"]) / sig[:, None])[S["work"]]
+    a, lam = float(v @ Jw.T @ Jw @ v), float(v @ H_R @ v)
+    return a / (a + w * lam) if a + w * lam > 0 else np.nan
+
+
+# ---------------------------------------------------------------- one condition: ensembles compared (Figure 1)
+FIXED = dict(cfg="limited", target=3.0, w=1.0)
+
+
+def _ens_cov(X):
+    Y = to_basis(kabsch(X, x0), BASIS_SUP)
+    Y = Y - Y.mean(0)
+    return Y.T @ Y / (len(Y) - 1)
+
+
+def covariance_overlap(C1, C2):
+    """Hess (2002) covariance overlap after trace normalisation: 1 for identical shapes"""
+    from scipy.linalg import sqrtm
+    C1 = C1 / np.trace(C1)
+    C2 = C2 / np.trace(C2)
+    r1 = sqrtm(C1)
+    d = np.trace(C1 + C2 - 2 * np.real(sqrtm(r1 @ C2 @ r1)))
+    return float(1 - np.sqrt(max(d, 0) / 2))
+
+
+def run_fixed(outdir, log=print):
+    outdir = Path(outdir)
+    outdir.mkdir(parents=True, exist_ok=True)
+    S = setup(FIXED["cfg"])
+    eta, W, work, B5 = eta_for(S, FIXED["target"]), FIXED["w"], S["work"], BASIS_SUP
+    res0, _, sig = simulate(S, D_RECT, 0.0, eta, [W], seed=424242)
+    res1, _, _ = simulate(S, D_RECT, AMP, eta, [W], seed=525252)
+    C = {"refined, noise resampled": _ens_cov(res0[W]["X"])}
+    posts, laps, accs = [], [], []
+    for n in range(5):
+        p0 = res0[W]["X"][n]
+        att = np.exp(-res0[W]["B"][n] * S["ref"].s2 / 2)
+        Jw = (S["ref"].J(p0) * att[:, None] / sig[:, None])[work]
+        Hpost = Jw.T @ Jw + W * H_R
+        Xp, acc = metropolis(posterior_logp(S["ref"], res0["Iobs"][n], sig, work, W, att), p0, ridge_cov(Hpost), 60_000,
+                             np.random.default_rng(900 + n))
+        posts.append(_ens_cov(Xp)); accs.append(acc); laps.append(np.linalg.inv(B5.T @ Hpost @ B5))
+        if n == 0:
+            A_int = B5.T @ Jw.T @ Jw @ B5
+    C["posterior MCMC"] = np.mean(posts, 0)
+    C["Hessian (Laplace)"] = np.mean(laps, 0)
+    H_int = B5.T @ H_R @ B5
+    Minv = np.linalg.inv(A_int + W * H_int)
+    C["Hessian sandwich"] = Minv @ A_int @ Minv
+    C["restraints only"] = np.linalg.inv(W * H_int)
+    names = list(C)
+    M = pd.DataFrame([[covariance_overlap(C[a], C[b]) for b in names] for a in names], index=names, columns=names)
+    rows = []
+    for k, Ck in list(C.items()) + [("refined, planted change", _ens_cov(res1[W]["X"]))]:
+        ev, V = np.linalg.eigh(Ck)
+        v = B5 @ V[:, -1]
+        shares = [float((B5.T @ u) @ Ck @ (B5.T @ u) / np.trace(Ck)) for u in INTERNAL]
+        rows.append(dict(ensemble=k, lead_var=float(ev[-1] / ev.sum()), cos_shear=abs(v @ SHEAR), cos_planted=abs(v @ D_RECT),
+                         **{f"var_mode{j}": x for j, x in enumerate(shares)}))
+    T = pd.DataFrame(rows).set_index("ensemble")
+    curv = pd.DataFrame([dict(mode=j, data=float(u @ (B5 @ A_int @ B5.T) @ u), restraint=float(W * u @ H_R @ u)) for j, u in enumerate(INTERNAL)])
+    M.to_csv(outdir / "fixed_overlap.csv"); T.to_csv(outdir / "fixed_modes.csv"); curv.to_csv(outdir / "fixed_curvature.csv", index=False)
+    log(f"MCMC acceptance {np.round(accs, 2)}")
+    thr = thresholds_for(S)
+    dirs = [("eig%d" % k, v) for k, v in enumerate(INTERNAL)] + [("rand%02d" % k, v) for k, v in enumerate(random_internal_dirs())]
+    rows = []
+    for di, (name, d) in enumerate(dirs):
+        for r in range(REPS):
+            seed = 80_000 + 10 * di + r
+            res, an, sg = simulate(S, d, AMP, eta, [W], seed)
+            rows.append(dict(dir=name, rep=r, **evaluate(S, d, sg, an, res, W, np.random.default_rng(seed + 7), thr)))
+    pd.DataFrame(rows).to_csv(outdir / "fixed_directions.csv", index=False)
+    log("fixed condition done")
+
+
 if __name__ == "__main__":
     import sys
-    cfgs = sys.argv[1:] or list(CONFIGS)
-    for c in cfgs:
-        run_all(c, OUT)
+    run_fixed(OUT)                       # Figure 1 (about 2 min)
+    if "--sweeps" in sys.argv:           # noise-level and weight sweeps of Appendix C (about 20 min)
+        for c in CONFIGS:
+            run_all(c, OUT)

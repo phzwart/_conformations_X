@@ -1,5 +1,17 @@
 # Objections to the four-atom test, and the test that answers each
 
+Hypothesis: with weak data, restraints are needed, and every ensemble derived under them (refinements of resampled data,
+posterior samples, Hessian covariances) puts its spread in the soft modes of the restraint network. These look like
+physics and chemistry but follow from the estimator. Main test (Figure 1): one condition, 2.0 A, mean I/sigma 3,
+nominal weight. Refined repeats, posterior MCMC, posterior Hessian and restraints alone all put 0.81-0.99 of their
+variance in the shear; covariance overlaps 0.73-0.99; refinement recovers only the shear among 25 planted directions
+(bond modes <= 0.013), intensities 0.86-0.99. (fixed_*.csv)
+
+9. **"MCMC or ensemble refinement would sample real heterogeneity."**
+   Posterior samples of single datasets share the restraint network's leading mode (0.81 of variance in the shear;
+   overlap 0.98 with the posterior Hessian, 0.82 with the restraints alone). Their spread is uncertainty shaped by the
+   restraints. (fixed_modes.csv, fixed_overlap.csv)
+
 Numbers come from `toy/results/` (`python toy/figure.py` prints them); each item names its table. Weights are those chosen by free-reflection log-likelihood unless stated.
 
 1. **"You planted a stiff mode, so of course restraints shrink it."**
