@@ -1,0 +1,15 @@
+{
+ "n": 100,
+ "refined_pc1": 0.9849904995654368,
+ "refined_pc1_band95": 0.30028702303276567,
+ "refined_split": 0.9996052436985194,
+ "refined_pc1_shear_cos": 0.9999589572500496,
+ "refined_sd_shear": 0.054721010611310274,
+ "maps_pc1": 0.1279369631651798,
+ "maps_pc1_band95": 0.1459561057575436,
+ "maps_split": 0.017157417261503456,
+ "maps_above_band": 0,
+ "maps_pc1_vs_shear_map_r": -0.2921660677905686,
+ "shear_map_rms": 0.9754000888425846,
+ "pc1_map_rms": 1.8478221177387337
+}

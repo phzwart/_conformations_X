@@ -536,9 +536,87 @@ def run_fixed_soft(outdir, amps=(0.0, 0.02, 0.04, 0.06), reps=20, log=print):
     return df
 
 
+
+# ---------------------------------------------------------------- Figure 1: one structure, many datasets
+FIG1 = dict(cfg="limited", target=3.0, w=1.0, n=100, grid=64)
+
+
+def null_band(n, p, sims=2000, seed=321):
+    """95th percentile of each normalised singular value for n x p isotropic Gaussian noise (column-centred)"""
+    rng = np.random.default_rng(seed)
+    out = []
+    for _ in range(sims):
+        Y = rng.normal(size=(n, p))
+        s = np.linalg.svd(Y - Y.mean(0), compute_uv=False)
+        out.append(s ** 2 / np.sum(s ** 2))
+    out = np.array(out)
+    return np.quantile(out, 0.95, axis=0), np.quantile(out, 0.5, axis=0)
+
+
+def synth_maps(coef, S, F_ref_phase, grid):
+    """real-space maps from half-plane coefficients (Friedel mates implied) on a 6 A periodic grid"""
+    L = 6.0
+    u = (np.arange(grid) / grid - 0.5) * L
+    Xg, Yg = np.meshgrid(u, u, indexing="ij")
+    hk = S["ref"].S[S["work"]]
+    ph = 2 * np.pi * (np.einsum("k,ij->kij", hk[:, 0], Xg) + np.einsum("k,ij->kij", hk[:, 1], Yg))
+    basis = np.cos(ph - F_ref_phase[:, None, None])                      # (m, g, g)
+    return 2 * np.tensordot(coef, basis, axes=(1, 0)), u
+
+
+def run_fig1(outdir, log=print):
+    """One unchanged structure, n noisy datasets: each refined (restraints), and sigma-weighted difference maps."""
+    global N
+    outdir = Path(outdir)
+    outdir.mkdir(parents=True, exist_ok=True)
+    N_saved, N = N, FIG1["n"]
+    try:
+        S = setup(FIG1["cfg"])
+        eta, W, work = eta_for(S, FIG1["target"]), FIG1["w"], S["work"]
+        res, _, sig = simulate(S, SHEAR, 0.0, eta, [W], seed=777)
+        X = res[W]["X"]
+        Xs = kabsch(X, x0)
+        Y = to_basis(Xs, BASIS_SUP)
+        Yc = Y - Y.mean(0)
+        _, s_c, Vt_c = np.linalg.svd(Yc, full_matrices=False)
+        frac_c = s_c ** 2 / np.sum(s_c ** 2)
+        v1 = BASIS_SUP @ Vt_c[0]
+        band_c, med_c = null_band(N, Yc.shape[1])
+        # sigma-weighted difference-map coefficients: (I_obs - I_ref) / sigma(I), phased with the reference model
+        Fref = (S["ref"].f[:, None] * np.exp(2j * np.pi * S["ref"].S @ S["x_ref"].reshape(4, 2).T)).sum(1)
+        Z = ((res["Iobs"] - S["ref"].I(S["x_ref"])) / sig)[:, work]
+        Zc = Z - Z.mean(0)
+        _, s_d, Vt_d = np.linalg.svd(Zc, full_matrices=False)
+        frac_d = s_d ** 2 / np.sum(s_d ** 2)
+        band_d, med_d = null_band(N, Zc.shape[1])
+        rng = np.random.default_rng(5)
+        split_c = split_half_cos(Yc, rng)
+        split_d = split_half_cos(Zc, rng)
+        # maps: leading difference-map component, and the map a real shear of the refined rms would give
+        phase = np.angle(Fref)[work]
+        pc1_map, u = synth_maps(Vt_d[0][None, :] * s_d[0] / np.sqrt(N - 1), S, phase, FIG1["grid"])
+        sd_shear = float(np.std(Yc @ (BASIS_SUP.T @ SHEAR)))
+        shear_coef = (S["ref"].J(S["x_ref"]) @ SHEAR / sig)[work] * sd_shear
+        shear_map, _ = synth_maps(shear_coef[None, :], S, phase, FIG1["grid"])
+        r = float(np.corrcoef(pc1_map[0].ravel(), shear_map[0].ravel())[0, 1])
+        np.savez(outdir / "fig1.npz", Xs=Xs, v1=v1, frac_c=frac_c, band_c=band_c, med_c=med_c, frac_d=frac_d, band_d=band_d,
+                 med_d=med_d, pc1_map=pc1_map[0], shear_map=shear_map[0], u=u, sd_shear=sd_shear)
+        summ = dict(n=N, refined_pc1=float(frac_c[0]), refined_pc1_band95=float(band_c[0]), refined_split=split_c,
+                    refined_pc1_shear_cos=float(abs(v1 @ SHEAR)), refined_sd_shear=sd_shear,
+                    maps_pc1=float(frac_d[0]), maps_pc1_band95=float(band_d[0]), maps_split=split_d,
+                    maps_above_band=int(np.sum(frac_d > band_d)), maps_pc1_vs_shear_map_r=r,
+                    shear_map_rms=float(shear_map.std()), pc1_map_rms=float(pc1_map.std()))
+        (outdir / "fig1_summary.json").write_text(json.dumps(summ, indent=1))
+        log(json.dumps(summ, indent=1))
+        return summ
+    finally:
+        N = N_saved
+
+
 if __name__ == "__main__":
     import sys
-    run_fixed(OUT)                       # Figure 1 (about 2 min)
+    run_fig1(OUT)                        # Figure 1 (seconds)
+    run_fixed(OUT)                       # Figure 2 (about 2 min)
     run_fixed_null(OUT)
     run_fixed_soft(OUT)
     if "--sweeps" in sys.argv:           # noise-level and weight sweeps of Appendix C (about 20 min)
