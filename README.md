@@ -2,7 +2,7 @@
 
 Regular-paper draft (6–8 pages, double-blind, non-archival). Submission deadline: 28 January 2027 (AoE).
 
-Build: `latexmk -pdf rim_conformations_x.tex`
+Build: `latexmk -pdf main.tex`
 
 Uses the ICLR 2027 template; the header is overridden to name the workshop.
 

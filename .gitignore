@@ -8,3 +8,7 @@
 *.synctex.gz
 latex-pieces.json
 latex-packages.json
+.build/
+.proef/
+*.pdf
+!figures/*.pdf
