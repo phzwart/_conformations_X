@@ -492,9 +492,55 @@ def run_fixed(outdir, log=print):
     log("fixed condition done")
 
 
+
+def run_fixed_null(outdir, reps=20, log=print):
+    """False positives at the fixed condition: replicates of 200 noise draws of one unchanged structure."""
+    outdir = Path(outdir)
+    S = setup(FIXED["cfg"])
+    eta, W = eta_for(S, FIXED["target"]), FIXED["w"]
+    thr = thresholds_for(S)
+    rows = []
+    for r in range(reps):
+        seed = 90_000 + r
+        res, an, sg = simulate(S, D_RECT, 0.0, eta, [W], seed)
+        e = evaluate(S, 0 * D_RECT, sg, an, res, W, np.random.default_rng(seed + 7), thr)
+        rows.append(dict(rep=r, **{k: e[k] for k in ("ref_split", "ref_frac", "ref_detect", "ref_shear_cos", "ref_cost",
+                                                     "dat_split", "dat_frac", "dat_detect")}))
+    df = pd.DataFrame(rows)
+    df.to_csv(outdir / "fixed_null.csv", index=False)
+    (outdir / "fixed_thresholds.json").write_text(json.dumps(thr, indent=1))
+    log(f"null at the fixed condition: refined detected {int(df.ref_detect.sum())}/{reps}, intensities {int(df.dat_detect.sum())}/{reps}")
+    return df
+
+
+
+def run_fixed_soft(outdir, amps=(0.0, 0.02, 0.04, 0.06), reps=20, log=print):
+    """A change consistent with the restraints: planted along the shear, against no change, at the fixed condition."""
+    outdir = Path(outdir)
+    S = setup(FIXED["cfg"])
+    eta, W = eta_for(S, FIXED["target"]), FIXED["w"]
+    thr = thresholds_for(S)
+    rows = []
+    for amp in amps:
+        for r in range(reps):
+            seed = 95_000 + int(amp * 1000) * 100 + r
+            res, an, sg = simulate(S, SHEAR, amp, eta, [W], seed)
+            Xs = kabsch(res[W]["X"], x0)
+            e = evaluate(S, SHEAR if amp > 0 else 0 * SHEAR, sg, an, res, W, np.random.default_rng(seed + 7), thr)
+            rows.append(dict(amp=amp, rep=r, ref_sd_shear=float(((Xs - Xs.mean(0)) @ SHEAR).std()), ref_shear_cos=e["ref_shear_cos"],
+                             ref_detect=e["ref_detect"], dat_detect=e["dat_detect"], dat_split=e["dat_split"], dat_frac=e["dat_frac"],
+                             dat_rec=e["dat_data_cos"]))
+    df = pd.DataFrame(rows)
+    df.to_csv(outdir / "fixed_soft.csv", index=False)
+    log("planted shear: " + ", ".join(f"{a}: refined {int(d.ref_detect.sum())}/{reps}, intensities {int(d.dat_detect.sum())}/{reps}" for a, d in df.groupby("amp")))
+    return df
+
+
 if __name__ == "__main__":
     import sys
     run_fixed(OUT)                       # Figure 1 (about 2 min)
+    run_fixed_null(OUT)
+    run_fixed_soft(OUT)
     if "--sweeps" in sys.argv:           # noise-level and weight sweeps of Appendix C (about 20 min)
         for c in CONFIGS:
             run_all(c, OUT)
