@@ -1,0 +1,5 @@
+[{"id": "F1", "severity": "minor", "where": "main.tex:59",
+  "quote": "and the same test applied to the data separates noise from structure.",
+  "finding": "The two-model ensemble fits extend the Figure 1 caution to multi-conformer refinement but were not mentioned in the paper.",
+  "suggestion": "Add a short cautionary statement after the Figure 1 discussion, without numbers or a verdict on ensemble methods.",
+  "status": "edited", "commits": ["09667285b4cccee85169a3fa418ce6f6f94d8f0c"], "receipts": ["R1", "R2"]}]

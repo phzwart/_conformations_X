@@ -1,0 +1,4 @@
+{"paper_id": "3df5eb411e41b485e8cccb966461473ccf7338ea", "review": "2026-12-19-0904-ensemble-caution", "branch": "review/2026-12-19-0904-ensemble-caution",
+ "base_commit": "a846c4c197da5fa99f9773b486e6b5d7d5d6317e",
+ "agent": "claude-opus-5-5 via Claude chat (voice call)", "author": "Peter Zwart",
+ "started": "2026-12-19T09:04:00-08:00", "ended": "2026-12-19T09:08:00-08:00", "compiled": "latexmk -pdf main.tex (10 pages)"}
