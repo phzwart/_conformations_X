@@ -1,0 +1,229 @@
+\documentclass{article}
+\usepackage{iclr2027_conference,times}
+\input{math_commands.tex}
+
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+
+% Draft markers. Set \drafttrue to \draftfalse before submission and check that nothing remains.
+\newif\ifdraft
+\drafttrue
+\ifdraft
+  \newcommand{\todo}[1]{{\color{red}[TODO: #1]}}
+  \newcommand{\chk}[1]{{\color{orange}#1}} % number taken from the series runs; verify against the results files
+\else
+  \newcommand{\todo}[1]{}
+  \newcommand{\chk}[1]{#1}
+\fi
+\def\mPsi{{\bm{\Psi}}}
+\newcommand{\Appref}[1]{Appendix~\ref{#1}}
+\newcommand{\Tabref}[1]{Table~\ref{#1}}
+\newcommand{\figplaceholder}[2]{\fbox{\parbox[c][#1][c]{0.95\linewidth}{\centering\small\color{gray}#2}}}
+
+\title{Conformational variability read from many crystals\\with a likelihood-spiked low-rank series}
+
+% Anonymous for double-blind review. Authors are hidden while \iclrfinalcopy stays commented out.
+\author{Anonymous authors}
+
+%\iclrfinalcopy
+\begin{document}
+
+\maketitle
+\lhead{Under review at the Conformations + X workshop, ICLR 2027}
+
+\begin{abstract}
+Fragment screens and soaking campaigns produce hundreds to thousands of nearly isomorphous diffraction datasets of one protein. Each crystal samples the conformational ensemble under slightly different conditions, which makes such collections a direct experimental handle on protein variability. Current practice refines every crystal separately and compares the resulting models, so restraints and the null space of refinement enter every comparison. We describe reverse isomorphous modelling (RIM), which reads variability from the intensities themselves. A fixed ground-state model is extended by a shared low-rank series of structure-factor perturbations, and each crystal receives random coefficients on that series. Basis and coefficients are estimated by maximising an intensity likelihood, which keeps weak and negative measurements and handles incomplete data without imputation. Validation rests on held-out reflections, held-out crystals and reproducibility across crystal folds. On 34 ground-state crystals of the SARS-CoV-2 Nsp3 macrodomain, a rank-3 series improves the predictive likelihood of \chk{33 of 34} held-out crystals. The same series reads 12 ligand-bound crystals against the ground state, with every site likelihood ratio above the largest of the 34 null values. On a second, unperturbed collection of more than 1400 crystals of the main protease, subsampling with and without stratification measures how many crystals a mode needs before it can be detected. \todo{Mpro headline result.}
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+A protein crystal is an ensemble of molecules, and a series of crystals is an ensemble of ensembles. High-throughput crystallography now delivers such series as a by-product of drug discovery: a single fragment campaign yields hundreds of datasets of one protein in one lattice, collected under controlled perturbations \citep{pearce2017,schuller2021}. Each dataset carries the population-weighted structure of its crystal. Differences between datasets therefore report how the conformational landscape responds to soaking, cryo-cooling, solvent and crystal-to-crystal variation, information that is complementary to multi-temperature and multiconformer analyses of single crystals \citep{keedy2015,wankowicz2024}.
+
+Extracting this information requires a model of the series itself. The usual route refines each crystal and compares coordinates, occupancies or $B$ factors across refinements. Refinement against weak data is shaped by geometric restraints, and the soft directions of the restraint energy appear as apparent variability whenever data cannot pin them down (\Secref{sec:res_toy}). Map-based approaches such as PanDDA \citep{pearce2017} subtract an averaged ground-state density and are effective for ligand detection, yet they treat the ground state as a mean with independent noise, so the shared structure of crystal-to-crystal variation is lost.
+
+Macromolecular crystallography has a precedent for modelling many nearly isomorphous datasets jointly. Multiple isomorphous replacement reads heavy-atom derivatives against a native crystal, and maximum-likelihood treatments of lack of isomorphism made this rigorous \citep{delafortelle1997}. RIM turns that arrangement around: the native, here a ground-state model, is known, and the derivatives are the crystals whose differences are of interest. The differences are expressed as a low-rank series in reciprocal space, estimated by likelihood from intensities. In machine-learning terms the construction is a spiked low-rank factor model \citep{tipping1999,johnstone2001} fitted under a non-Gaussian, heteroscedastic likelihood with missing entries, cross-fitted over crystals as the exchangeable unit.
+
+We make three contributions. (i) A generative model for a crystal series that keeps a fixed ground state and assigns each crystal random coefficients on a shared perturbation basis, estimated from intensities (\Secref{sec:method}). (ii) A validation design that measures variability by predictive likelihood on held-out reflections and held-out crystals, with reproducibility across crystal folds, random-basis and permutation nulls, and an empirical null for site tests (\Secref{sec:validation}). (iii) Results on two public collections: a perturbed series (Mac1 DMSO controls and fragment hits) and an unperturbed series of more than 1400 Mpro crystals, where crystal-count subsampling places the detection threshold for a mode (\Secref{sec:results}).
+
+\section{Related work}
+\label{sec:related}
+
+\textbf{Multi-dataset crystallography.} PanDDA \citep{pearce2017} estimates a ground-state density from many datasets and reports event maps; pre-clustering by cell and data features improves its signal-to-noise ratio \citep{ginn2020}. Both operate on maps and on the first moment of the ground state. Ensemble analyses of repeated crystals compare refined atomic parameters across many automated refinements \citep{lane_mpro}. RIM differs in its object of inference, the second moment of the structure factors across crystals, and in working at the level of measured intensities.
+
+\textbf{Likelihood in crystallography.} The $\sigma_A$ formalism \citep{read1986} and maximum-likelihood refinement \citep{pannu1996} treat model error as a complex Gaussian on each reflection. The intensity form of that likelihood removes the need for French--Wilson amplitude estimates \citep{french1978} and keeps weak and negative observations. RIM uses this likelihood per reflection and adds coupling between reflections through the shared basis.
+
+\textbf{Spiked models and shrinkage.} In a spiked covariance model a few directions carry signal above an isotropic floor \citep{johnstone2001}. Random-matrix theory places a sharp detection threshold on such spikes \citep{baik2005} and gives optimal truncation rules for singular values \citep{gavish2014}. Probabilistic PCA \citep{tipping1999} supplies the likelihood counterpart. These results assume Gaussian, complete and homoscedastic data. Diffraction intensities are skewed, incomplete and heteroscedastic, which motivates fitting the spike by the intensity likelihood and calibrating detection empirically.
+
+\section{Method}
+\label{sec:method}
+
+\subsection{A low-rank series around a fixed ground state}
+
+For crystal $n$ and reflection $\vh$, the model structure factor is
+$$
+F^{\mathrm{c}}_n(\vh) = F_0(\vh) + \sum_{k=1}^{K} a_{nk}\, U_k(\vh),
+$$
+where $F_0$ is calculated from a fixed reference model, augmented by a shared ground-state correction, and $U_1,\dots,U_K$ are complex perturbation components common to all crystals. The coefficients are random effects, $\va_n \sim \mathcal{N}(\mathbf{0}, \mPsi)$. The measured intensity $I_n(\vh)$ is linked to $F^{\mathrm{c}}_n$ through per-crystal scale, bulk solvent and a resolution-dependent $\sigma_A$ \citep{read1986}, with the true structure factor marginalised under a complex Gaussian and the measurement error integrated numerically (\Appref{app:likelihood}). Unit-cell differences between crystals are absorbed by the per-crystal scale and $\sigma_A$ terms, following the treatment of lack of isomorphism in \citet{delafortelle1997}.
+
+Three properties follow from this construction. No crystal is refined, so no geometric restraint enters the estimate of variability. The basis lives in reciprocal space and is constrained to correspond to a real density, so each component can be synthesised as a real-space difference map along the model phases. The likelihood is evaluated reflection by reflection, so missing reflections and incomplete data require no imputation.
+
+\subsection{Estimation}
+
+The coefficients of each crystal are integrated out by a Laplace approximation, and the basis is updated with the resulting posterior moments, an expectation--maximisation scheme in the spirit of probabilistic PCA \citep{tipping1999}. Two degeneracies require attention. The basis and coefficients trade scale against each other, which is resolved by normalising each component so that its coefficients match their prior. The per-crystal fit can also have several local optima, so every likelihood-ratio test refits the null model from the alternative's solution and keeps the better of the two (\Appref{app:estimation}).
+
+The rank $K$ is chosen on held-out data. Uncertainty in the estimated basis is carried forward by a delete-$d$ jackknife over crystal folds, whose spread yields a small set of additional modes with unit-variance coefficients. These modes make each crystal's likelihood correlated across reflections and prevent basis error from being read as crystal-specific signal.
+
+\subsection{Validation design}
+\label{sec:validation}
+
+Every claim is scored on data the fit did not see. Crystals are split into six folds and each crystal is evaluated against a series estimated without its fold (\emph{free crystals}). Within crystals, a random tenth of reflections is withheld (\emph{held-out reflections}). Reproducibility is measured by the principal angles between bases fitted on disjoint halves of the crystals. Two nulls accompany every gain: a random orthonormal basis of matched variance and a permutation that assigns each crystal another crystal's coefficients. Site tests use a likelihood ratio for a localised occupancy $q$; their null is the set of free ground-state crystals, since boundary and misspecification effects invalidate the textbook $\chi^2$ mixture (\Secref{sec:res_mac1}).
+
+For the large unperturbed collection, crystals are subsampled at increasing counts, either at random or within strata defined by collection session, unit-cell bin and resolution bin. A mode that is recovered in random subsamples but vanishes within strata is attributed to batch or lattice effects. A stratified \chk{30\%} of crystals is locked before any analysis and used once to confirm what exploration on the remainder finds.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Refined ensembles inherit the soft modes of their restraints}
+\label{sec:res_toy}
+
+\begin{figure}[t]
+\centering
+\figplaceholder{3.6cm}{Figure 1. Four pseudo-atoms on a square with 1--2 and 1--3 restraints of different force constants. Left: restraint normal modes. Centre: coordinate PCA of models refined against weak, noisy data; leading components align with the softest restraint modes. Right: the same series analysed at the data level; components align with the planted perturbation.}
+\caption{Restraint-induced apparent variability. \todo{Generate panels; report principal-angle cosines to the restraint modes and to the planted mode as a function of noise.}}
+\label{fig:toy}
+\end{figure}
+
+A minimal two-dimensional system makes the problem explicit (\Figref{fig:toy}). Four pseudo-atoms form a square held by 1--2 and 1--3 restraints of different strength. A series of datasets is simulated from one planted perturbation with weak, noisy observations, and each dataset is refined independently. Coordinate PCA over the refined models recovers the soft normal modes of the restraint energy, because weak data leave the minimum free to move along the cheapest directions. The data-level series, fitted to the same observations, recovers the planted direction. \todo{Insert numbers once the toy is run.}
+
+\subsection{A ground-state series for the Nsp3 macrodomain}
+\label{sec:res_mac1}
+
+The ground-state set consists of \chk{34} DMSO-only soaks of the SARS-CoV-2 Nsp3 macrodomain (Mac1) from a public fragment campaign \citep{schuller2021}, analysed to \chk{2.5}\,\AA\ against a single reference model. Each crystal contributes about \chk{10\,000} reflections.
+
+\begin{table}[t]
+\caption{Mac1 ground-state series. Gain in log-likelihood per observation over the ground state alone ($K=0$).}
+\label{tab:mac1}
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Model & Held-out reflections & Free crystals & Free crystals \\
+ & (partition 1 / 2) & (median gain) & improved \\
+\midrule
+Fixed coefficients, $K=3$ & \chk{+0.168 / +0.175} & \chk{+0.200} & \chk{33/34} \\
+Random coefficients, $K=3$ & \chk{+0.163 / +0.159} & \chk{+0.201} & \chk{33/34} \\
+Random coefficients, $K=8$ & \chk{+0.094 / +0.109} & \todo{} & \todo{} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A rank of three is supported on both held-out partitions, and a rank of eight overfits (\Tabref{tab:mac1}). Random and fixed coefficients predict equally well on free crystals, with a median difference of \chk{$-0.013$}. The random-effect version is retained, since it supplies the ensemble distribution $\mathcal{N}(\mathbf{0},\mPsi)$ against which new crystals are judged. The rank-8 fit contains the rank-3 subspace, with principal cosines of \chk{0.98, 0.94 and 0.91}. Held-out likelihood and crystal-fold reproducibility set the rank; a relevance prior on the basis left unsupported components at small values.
+
+\todo{Random-basis and permuted-crystal nulls for \Tabref{tab:mac1}; mode-count curve 0--6.}
+
+\begin{figure}[t]
+\centering
+\figplaceholder{3.4cm}{Figure 2. Real-space synthesis of the three series components and the jackknife modes, per-residue rms on the reference model, compared with refined $B$ factors and with alternative conformations in the deposited structures.}
+\caption{Where the series varies. \todo{Projection and localisation; check whether variability concentrates near residues B98--106 and the A129--A134 loop, as preliminary maps suggest.}}
+\label{fig:realspace}
+\end{figure}
+
+Synthesised along the model phases, each component is a real-space difference density (\Figref{fig:realspace}). \todo{Describe localisation once computed; compare with loop flexibility reported for Mac1.}
+
+\paragraph{Reading perturbed crystals against the series.}
+Twelve fragment-bound crystals from the same campaign are fitted as free crystals against the full ground-state series, with a site occupancy $q$ placed at each deposited ligand pose. Every hit gives a site likelihood ratio of \chk{205--780}, against a null of \chk{95th percentile 1.9, maximum 6.9} over the 34 free ground-state crystals (\Tabref{tab:hits}). The fitted occupancies rank the hits in the order of their deposited occupancies (Spearman \chk{0.96}) at about \chk{0.40} of the deposited value. Two whole-crystal tests, which require no site, flag hits at occupancy above about \chk{0.2}; below about \chk{0.15} only the site test detects them. A planted-ligand experiment on held-out ground-state crystals reaches the same conclusion: at $q=0.1$ the minimum likelihood ratio is \chk{1116} with a known pose and \chk{906} with a pose shifted by 0.4\,\AA, against a null maximum of \chk{7.1}. Five of the 34 null crystals exceed the nominal $\chi^2$ threshold of 3.84, where a boundary mixture would predict about one, which is why the threshold is set empirically.
+
+\begin{table}[t]
+\caption{Detection of ligand-bound Mac1 crystals against the ground-state series. Null: 34 free ground-state crystals.}
+\label{tab:hits}
+\centering
+\small
+\begin{tabular}{p{4.3cm}p{2.6cm}p{5.6cm}}
+\toprule
+Test & Null (95th pct.\ / max) & Hits \\
+\midrule
+Coefficient distance $d^2$ & \chk{5.7 / 9.5} & flags high-occupancy hits; misses \chk{3} of 12 \\
+Split-half predictive log-likelihood & minimum \chk{1.73} & \chk{8} of 12 below every null crystal \\
+Site likelihood ratio (pose known) & \chk{1.9 / 6.9} & 12 of 12, \chk{205--780} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\todo{Leakage check: the coefficient test correlated about 0.9 with occupancy in an earlier run. Repeat with a site mask fixed in advance and local density profiled out, identically for controls and basis, before reporting $d^2$.}
+
+\subsection{How many crystals does a mode need? The Mpro collection}
+\label{sec:res_mpro}
+
+\begin{figure}[t]
+\centering
+\figplaceholder{3.4cm}{Figure 3. Mpro, more than 1400 crystals. Left: principal-angle cosine between subsample and full-set components against crystal count, random versus stratified subsampling. Right: free-likelihood gain per component against the random-basis null. Dashed: detection threshold of a spiked model (\Appref{app:threshold}).}
+\caption{Detectability of series components with crystal count. \todo{Run subsampling at 25, 50, 100, 200, 400, 800 crystals; confirm on the locked set.}}
+\label{fig:mpro}
+\end{figure}
+
+The Mpro collection \citep{lane_mpro} consists of repeated crystals of one specimen without deliberate perturbation, so any reproducible component reflects intrinsic crystal-to-crystal variation. Its size allows the detection threshold to be measured directly (\Figref{fig:mpro}). For a spiked model with $p$ reflections and $n$ crystals, a component that carries a fraction $\rho$ of the per-reflection variance becomes detectable once $n p \rho^2$ exceeds one \citep{baik2005}; \Appref{app:threshold} states the correspondence and its assumptions. The intensity likelihood, heteroscedastic noise and missing data move the constant, so the threshold is measured empirically by subsampling. Comparing random and stratified subsamples separates components that survive within sessions, cells and resolution bins from those tied to batches. \todo{Results: components recovered, their thresholds, and which survive stratification.}
+
+\todo{Coordinate-level baseline on the same crystals: reimplement the published comparison of refined atomic parameters and report which of its components align with restraint modes.}
+
+\section{Discussion}
+\label{sec:discussion}
+
+The analysis treats a crystal series as a population and its intensities as the data. A shared low-rank basis captures crystal-to-crystal variation with few parameters, predicts held-out crystals, and provides a calibrated reference against which a perturbed crystal can be read. Ligand binding then appears as a departure from the ensemble at a site, with occupancies ranked correctly at the lowest values present in the campaign.
+
+The approach has clear limits. The per-crystal scale and $\sigma_A$ terms absorb unit-cell variation without modelling it, and the sampling of the molecular transform by each lattice is not yet separated from structural change; ligand campaigns are known to change unit cells, so this separation is the main next step. The series is linear in structure factors, so large conformational changes are represented by several components; the distribution of coefficients across many crystals is the natural place to learn the nonlinear manifold they occupy. Fitted occupancies are biased low. The site test currently requires the ligand pose. Results so far cover one perturbed system.
+
+A data-level description of variability also offers a route to joint refinement across crystals: an anchor model is refined against all data while only the perturbative components vary, which avoids the drift along restraint null spaces that independent refinements accumulate. More broadly, collections of thousands of isomorphous crystals are a source of experimental ensemble statistics that can train and test models of protein conformational variability.
+
+\section*{Reproducibility statement}
+All data are public (\citealp{schuller2021}; \citealp{lane_mpro}). The software provides intensity-likelihood evaluation with per-crystal nuisance fitting, estimation of the low-rank series with random coefficients, jackknife basis-uncertainty modes, cross-fitting over crystal folds and reflection partitions, site likelihood-ratio tests with empirical nulls, and real-space synthesis of components. Code will be released with the de-anonymised version.
+
+\bibliography{references}
+\bibliographystyle{iclr2027_conference}
+
+\newpage
+\appendix
+
+\section{Intensity likelihood}
+\label{app:likelihood}
+
+For an acentric reflection the true structure factor is modelled as complex Gaussian about the scaled model value \citep{read1986},
+$$
+p(F \mid F^{\mathrm{c}}_n) = \mathcal{CN}\!\left(F;\; D_n F^{\mathrm{c}}_n,\; \epsilon\,\sigma_{\Delta,n}^2\right),
+$$
+with $D_n$ and $\sigma_{\Delta,n}^2$ resolution-dependent and $\epsilon$ the multiplicity factor. Centric reflections take the corresponding real Gaussian. The observed intensity has measurement error,
+$$
+p(I_n \mid F) = \mathcal{N}\!\left(I_n;\; k_n |F|^2,\; \sigma_{I,n}^2\right),
+$$
+and the likelihood of one reflection is the marginal
+$$
+L_n(\vh) = \int p(I_n \mid F)\, p(F \mid F^{\mathrm{c}}_n)\, \mathrm{d}F .
+$$
+Integrating the phase gives the Rice (acentric) or Woolfson (centric) distribution of $|F|$; the remaining one-dimensional integral over $|F|$ is evaluated by quadrature. Negative and weak intensities enter without truncation, so no French--Wilson step is required \citep{french1978,pannu1996}. Reflections are independent given the coefficients; the shared basis couples them once the coefficients are integrated out.
+
+\section{Estimation details}
+\label{app:estimation}
+
+The complete-data log-likelihood is $\ell(\mU,\va) = \sum_n \sum_{\vh} \log L_n(\vh;\va_n) + \sum_n \log \mathcal{N}(\va_n;\mathbf{0},\mPsi)$. For each crystal the coefficient posterior is approximated by a Gaussian at its mode, with covariance from the negative Hessian (Laplace). The basis update maximises the expected complete-data log-likelihood under these posteriors, reflection by reflection, followed by a projection that keeps each component consistent with a real density (Friedel symmetry). Each component is rescaled so that the empirical second moment of its coefficients equals its prior variance, removing the scale degeneracy between $\mU$ and $\va$. Nuisance parameters (scale, bulk solvent, $D_n$, $\sigma_{\Delta,n}$ per resolution shell) are refitted per crystal at each cycle.
+
+\textbf{Basis uncertainty.} The common mean and basis are refitted six times, each time omitting one fold of crystals. The delete-$d$ jackknife covariance of these refits is summarised by its leading eigenvectors, which are appended to every crystal's model as components with coefficients drawn from $\mathcal{N}(0,1)$.
+
+\textbf{Site test.} A site column adds $q$ times the structure factors of a ligand pose and removes the displaced ground-state solvent. The statistic is $\Lambda = 2\left[\max_{q,\va,\vb}\ell - \max_{\va,\vb}\ell\,\vert_{q=0}\right]$, where $\vb$ are the jackknife coefficients. Because the per-crystal fit can have several optima, the null maximum is the best $q=0$ fit found from any starting point, including the alternative's solution.
+
+\section{Detection threshold of a spiked component}
+\label{app:threshold}
+
+In the spiked covariance model with $p$ variables, $n$ samples and unit noise variance, a population eigenvalue $1+\theta$ produces a sample eigenvalue that separates from the noise bulk only when $\theta > \sqrt{p/n}$ \citep{baik2005}. A series component that carries a fraction $\rho$ of the noise variance on each of $p$ reflections has $\theta = p\rho$, so separation requires $p\rho > \sqrt{p/n}$, that is $n p \rho^2 > 1$. The statement assumes Gaussian, complete and homoscedastic data analysed by PCA. The intensity likelihood, unequal measurement errors and missing reflections change the effective $p$ and noise level, so in this work the threshold serves as a guide and the crystal count at which each component is recovered is measured directly.
+
+\section{Data and protocol}
+\label{app:data}
+
+\textbf{Mac1.} Ground-state crystals: \chk{34} DMSO-only soaks; hits: \chk{12} fragment-bound crystals with deposited poses and occupancies \citep{schuller2021}. Resolution limit \chk{2.5}\,\AA; reference model \todo{PDB ID}. Six crystal folds; two random partitions of 10\% held-out reflections.
+
+\textbf{Mpro.} \chk{More than 1400} datasets \citep{lane_mpro}. Strata: \todo{collection session, unit-cell bins, resolution bins, as available in the metadata}. Locked confirmation set: stratified \chk{30\%}, fixed before analysis. Subsample sizes: 25, 50, 100, 200, 400, 800 crystals, \todo{replicates per size}.
+
+\end{document}
