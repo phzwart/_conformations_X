@@ -21,7 +21,7 @@ Uses the ICLR 2027 template; the header is overridden to name the workshop.
 
 ## Open items
 
-1. Figure 1: four-pseudo-atom restraint toy (restraint modes, coordinate PCA of refined models, data-level series).
+1. Figure 1 (done): four-atom model, restrained refinement + coordinate SVD versus difference-map SVD, sequential p-values. The only four-atom result in the paper; the sweeps and ensemble comparisons in `toy/` stay out of it.
 2. Mac1: random-basis and permuted-crystal nulls; mode-count curve.
 3. Mac1: real-space localisation of the components (Figure 2).
 4. Mac1: repeat the coefficient test with a site mask fixed in advance (leakage check) before reporting d².
