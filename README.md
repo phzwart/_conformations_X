@@ -1,4 +1,4 @@
-# RIM at Conformations + X (ICLR 2027 workshop)
+# A joint multi-crystal likelihood for statistical crystallography
 
 Regular-paper draft (6–8 pages, double-blind, non-archival). Submission deadline: 28 January 2027 (AoE).
 
