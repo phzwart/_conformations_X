@@ -30,4 +30,3 @@ Uses the ICLR 2027 template; the header is overridden to name the workshop.
 7. Mpro dataset reference (`lane_mpro` in `references.bib`), from TJ.
 8. Mac1 reference model PDB ID.
 9. BioEmu: sample the Mac1 construct, place the samples in the crystal, build the fixed basis, score it on free crystals against the learned series and a random basis (Figure 3, Appendix E).
-10. Restraint toy (Figure 1, Appendix C): noise grid, number of datasets, refinement weight.
