@@ -79,13 +79,43 @@
   "severity": "major",
   "where": "main.tex:79",
   "quote": "A crystal series admits a single model for all of its datasets.",
-  "finding": "Two new mathematical statements are taken from the literature and were not checked numerically: that the likelihood gradient with respect to the model density at the ground state is the difference map of Read (1986), and that the fitted structure-factor components span the Jacobian images of the coordinate directions to first order.",
-  "suggestion": "Check both on the four-atom toy before submission: compare the analytic gradient with a finite-difference gradient, and compare fitted components with the Jacobian images of known displacements.",
-  "status": "open",
-  "commits": [],
+  "finding": "Two new mathematical statements were taken from the literature without a numerical check: the gradient-is-a-difference-map identity, and that the fitted components span the Jacobian images of the coordinate directions.",
+  "suggestion": "Checked on the four-atom system with a restraint-whitened ensemble fit. The restraint stiffness cancels from the detectability of a displacement; the fitted component recovers the planted shear at 0.0569 A against a true 0.055 A, 93% along the shear, with a likelihood ratio of 20.8 against a bootstrap threshold of 11.79. The static case gives 1.53 and is not detected.",
+  "status": "edited",
+  "commits": [
+   "11ebfde90c23635658edf0ab366758f6120a1864"
+  ],
   "receipts": [
    "R6",
    "R7"
+  ]
+ },
+ {
+  "id": "F7",
+  "severity": "note",
+  "where": "main.tex:140",
+  "quote": "For a generative model such as BioEmu \\citep{lewis2025}, samples for the protein sequence would be placed in the crystal,",
+  "finding": "The Discussion did not say what a series determines that a structure does not.",
+  "suggestion": "Added the correlated displacement patterns as the supervision target, and the whitening's independence from the choice of covariance.",
+  "status": "edited",
+  "commits": [
+   "7489b00e23c147f9aa8371a078b7d195600fe0b6"
+  ],
+  "receipts": [
+   "R8"
+  ]
+ },
+ {
+  "id": "F8",
+  "severity": "minor",
+  "where": "general",
+  "quote": "Written in coordinates whitened by the restraint Hessian, the restraint ensemble is the unit ball",
+  "finding": "The abstract and Section 2 now describe a whitened series fit whose only demonstration is the four-atom system, which the paper confines to Figure 1 and the Introduction.",
+  "suggestion": "Decide where the whitened-fit results belong: a short Results subsection, an appendix table, or out of this paper.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R9"
   ]
  }
 ]

@@ -2,7 +2,8 @@
 The abstract was rewritten around the message chosen by the author: independently refined models share restraint-induced errors, so subtle differences between them need care as a source of ensembles. The body was then brought up to it. A new section carries one likelihood for the whole series, with a perturbative coordinate series around a single ground-state model, one restraint term, and the first-order link through the derivative of the transform to the structure-factor components already fitted in the Method; the gradient at the ground state is a difference map, which places the existing map work as the leading term. Supporting literature on restraint-governed spread was cited, a paragraph was added on what the couplings mean for generative models trained on deposited structures, and the contribution list was realigned. No number in the paper changed. The paper compiled, 11 pages, no errors.
 
 ## Action items
-- [ ] `general` **Check the two new mathematical statements numerically.** The gradient-is-a-difference-map identity and the Jacobian subspace claim are taken from the literature, not verified here (F6).
+- [ ] `general` **Decide where the whitened-fit results belong.** The abstract and Section 2 describe a fit whose only demonstration is the four-atom system, which the paper confines to Figure 1 (F8).
+- [x] `general` **Check the two new mathematical statements numerically.** Done in 11ebfde: the whitened fit recovers the planted shear and rejects the static case against a bootstrap null (F6).
 - [x] `main.tex:42` **Rewrite the abstract around shared errors.** Done in 490855d (F1); wording not yet seen by the author.
 - [x] `main.tex:79` **Add the shared series likelihood.** Done in 001386f, with the algebra in a new appendix (F2).
 - [x] `main.tex:61` **Say what the couplings mean for generative models.** Done in 7bcb7d0 (F5).

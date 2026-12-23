@@ -6,6 +6,6 @@
  "agent": "Claude Opus 5 via Claude chat",
  "author": "Peter Zwart",
  "started": "2026-12-23T13:10:35-08:00",
- "ended": "2026-12-23T13:23:33-08:00",
+ "ended": "2026-12-23T14:26:29-08:00",
  "compiled": "pdflatex and bibtex on a copy, sandboxed: 11 pages, no errors"
 }
