@@ -1,0 +1,56 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "main.tex:42",
+  "quote": "Such statistics treat each model as an independent draw.",
+  "finding": "The abstract does not carry the message chosen for this venue: differences between independently refined models hold shared, restraint-induced error.",
+  "suggestion": "Rewritten around problem, cause, and difference maps as the first step.",
+  "status": "edited",
+  "commits": [
+   "490855d1b7cdd1b32d9209190ac9819659537a38"
+  ],
+  "receipts": [
+   "R1"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "major",
+  "where": "main.tex:79",
+  "quote": "F^{\\mathrm{c}}_n(\\vh) = F_0(\\vh) + \\sum_{k=1}^{K} a_{nk}\\, U_k(\\vh)",
+  "finding": "The new abstract states a shared likelihood with a coordinate series; the paper has only the structure-factor series.",
+  "suggestion": "Add a short passage: coordinate series, its first-order link to structure factors through the Jacobian, and the gradient as a difference map. Heavier algebra goes to the restraints appendix.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F3",
+  "severity": "minor",
+  "where": "main.tex:63",
+  "quote": "We contribute the following.",
+  "finding": "The contribution list lacks the shared coordinate likelihood and the first-step role of the maps.",
+  "suggestion": "Realign the list once F2 is written.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R3"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "minor",
+  "where": "main.tex:50",
+  "quote": "Interpreting a crystal series through its refined models requires care.",
+  "finding": "The paragraph on restraint-induced spread cites no prior work, though the author regards the effect as well known.",
+  "suggestion": "Add the literature on restraint and refinement bias, checked against the sources.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R4"
+  ]
+ }
+]

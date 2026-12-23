@@ -1,0 +1,11 @@
+{
+ "paper_id": "3df5eb411e41b485e8cccb966461473ccf7338ea",
+ "review": "2026-12-23-1310-abstract",
+ "branch": "review/2026-12-23-1310-abstract",
+ "base_commit": "a846c4c197da5fa99f9773b486e6b5d7d5d6317e",
+ "agent": "Claude Opus 5.6 via Claude chat",
+ "author": "Peter Zwart",
+ "started": "2026-12-23T13:10:35-08:00",
+ "ended": "2026-12-23T13:11:10-08:00",
+ "compiled": "pdflatex and bibtex on a copy, sandboxed: 10 pages, no errors or warnings"
+}
