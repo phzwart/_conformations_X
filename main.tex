@@ -23,6 +23,7 @@
 \def\mH{{\bm{H}}}
 \def\mJ{{\bm{J}}}
 \def\mW{{\bm{W}}}
+\def\vI{{\bm{I}}}
 \newcommand{\Appref}[1]{Appendix~\ref{#1}}
 \newcommand{\Tabref}[1]{Table~\ref{#1}}
 \newcommand{\figplaceholder}[2]{\fbox{\parbox[c][#1][c]{0.95\linewidth}{\centering\small\color{gray}#2}}}
@@ -63,6 +64,25 @@ Statistics over a population of models treat each model as an independent draw. 
 These observations set an order of work. Dependence between crystals is first described on the data side, where measurement errors give an exact reference for noise. Models then enter as hypotheses whose support in the data can be measured, and generative ensembles fit this step: their samples become structure-factor components scored against the model of the intensities. We contribute the following. (i) A statement of the problem: restraints and shared protocols make refined models dependent, and their spread reports how they were made (\Figref{fig:approach}). (ii) One model of the intensities: a fixed ground state plus a shared low-rank series of structure-factor perturbations with random coefficients per crystal, fitted directly to measured intensities under a normal or Student-$t$ error model (\Secref{sec:method}); in machine-learning terms probabilistic PCA \citep{tipping1999} with a spiked covariance \citep{johnstone2001}, fitted under a non-Gaussian, heteroscedastic likelihood with missing entries. (iii) Real-space maps of the series components on the SARS-CoV-2 Nsp3 macrodomain (Mac1), validated on held-out reflections and held-out crystals (\Secref{sec:res_mac1}). (iv) A route back to models, outlined for generative ensembles such as BioEmu \citep{lewis2025} (\Secref{sec:discussion}). The low-rank likelihood serves as one instance of such a model; its comparison with alternatives remains open.
 
 The approach follows a long line in crystallography. Multiple isomorphous replacement reads derivatives against a native crystal, and maximum-likelihood treatments made lack of isomorphism explicit \citep{delafortelle1997}. Here the native is a known ground-state model and the derivatives are the crystals whose differences are of interest.
+
+\section{One likelihood for a crystal series}
+\label{sec:shared}
+
+A crystal series admits a single model for all of its datasets. Let $\vx_0$ be a ground-state model, and let the model of crystal $n$ be
+$$
+\vx_n = \vx_0 + \sum_{k=1}^{K} c_{nk}\, \vv_k ,
+$$
+a displacement from $\vx_0$ along a few directions $\vv_k$ common to the series, with weights $c_{nk}$ per crystal. The log-likelihood of the series sums each dataset's intensity likelihood at $\vx_n$ over its own nuisance parameters, and adds one restraint energy, on $\vx_0$ and on the directions (\Appref{app:shared}). Chemistry then enters once, on quantities shared by every crystal, and the number of free parameters per dataset falls to $K$ coefficients.
+
+Restraints keep their influence on this estimate. The restraint Hessian enters the curvature of the shared directions, so the recoverable $\vv_k$ are still shaped by the restraint network (\Appref{app:restraints}). Its action is a single term that can be written down and reported, and the shrinkage it applies is common to the series rather than redrawn for every dataset \citep{jaskolski2007,depristo2004}.
+
+Structure factors follow the coordinates through the molecular transform. Expanded about the ground state,
+$$
+F_n(\vh) = F_0(\vh) + \sum_{k=1}^{K} c_{nk}\, \mJ(\vh)\, \vv_k + O(\lVert \vx_n - \vx_0 \rVert^2),
+$$
+with $\mJ(\vh)$ the derivative of the structure factor with respect to the coordinates. Each displacement direction gives one complex component $U_k(\vh) = \mJ(\vh)\vv_k$, which is the series of \Secref{sec:method} written in structure-factor space. Estimating the $U_k$ from the data, with the constraint that each corresponds to a real density, leaves the assignment to coordinates until afterwards and keeps the atomic parameters of no crystal in the fit.
+
+The first order of this expansion is already visible in a map. The derivative of the likelihood with respect to the model density at the ground state is a difference map, with coefficients weighted by the model's own error estimates and phased on $\vx_0$ \citep{read1986,pannu1996}. A decomposition of these maps across crystals reads the leading directions of the series from measured intensities, before any coordinate is refined, and the maps of \Secref{sec:res_mac1} are that view of the landscape.
 
 \section{A likelihood across intensities}
 \label{sec:likelihood}
@@ -171,6 +191,19 @@ Integration over the phase gives the Rice (acentric) or Woolfson (centric) distr
 \label{app:estimation}
 
 The complete-data log-likelihood is $\ell = \sum_n \sum_{\vh} \log L_n(\vh;\va_n) + \sum_n \log \mathcal{N}(\va_n;\mathbf{0},\mPsi)$. Per crystal, the coefficient posterior is approximated by a Gaussian at its mode with covariance from the negative Hessian. The basis update maximises the expected complete-data log-likelihood under these posteriors, reflection by reflection, followed by projection onto structure factors of real densities (Friedel symmetry). Nuisance parameters (scale, bulk solvent, $D_n$ and $\sigma_{\Delta,n}$ per resolution shell) are refitted per crystal at each cycle. For basis uncertainty, the common mean and basis are refitted six times, each omitting one fold of crystals, and the leading eigenvectors of the delete-$d$ jackknife covariance are appended as components with $\mathcal{N}(0,1)$ coefficients. The per-crystal fit can have several local optima, so every likelihood-ratio test refits the null model from the alternative's solution and keeps the better value.
+
+\section{The series log-likelihood}
+\label{app:shared}
+
+For crystals $n = 1,\dots,N$ with intensities $\vI_n$ and nuisance parameters $\vtheta_n$ (scale, bulk solvent, $D_n$, $\sigma_{\Delta,n}$), the series target is
+$$
+\ell(\vx_0, \{\vv_k\}, \{\vc_n\}, \{\vtheta_n\}) = \sum_{n=1}^{N} \log p\!\left(\vI_n \mid \vx_0 + \sum_k c_{nk}\vv_k,\, \vtheta_n\right) - w_{\mathrm{r}} E_{\mathrm{r}}(\vx_0) - \sum_{k} w_{\mathrm{r}} \vv_k^{\top} \mH_{\mathrm{r}} \vv_k ,
+$$
+with $E_{\mathrm{r}}$ the restraint energy and $\mH_{\mathrm{r}}$ its Hessian at $\vx_0$. Coefficients are given a prior and integrated out, which gives the random-coefficient model of \Secref{sec:method}. Per-crystal refinement is the case $K = 3M$ for $M$ atoms with $\vv_k$ the coordinate axes, where the restraint term is applied $N$ times and every dataset carries the curvature of \Appref{app:restraints}.
+
+Linearising the structure factor about $\vx_0$ gives $U_k = \mJ \vv_k$, with $\mJ$ the derivative matrix of the transform. The directions estimated in structure-factor space span the same subspace as $\{\mJ\vv_k\}$ to first order, and the constraint to real density is the statement that each $U_k$ has the Friedel symmetry of a displacement of the ground state. Second-order terms carry the curvature of the transform, and a change large enough to need them shows up as additional components.
+
+The gradient of a maximum-likelihood target with respect to the model structure factors is the difference-map coefficient of \citet{read1986}, evaluated at $\vx_0$; its real-space synthesis is the first-order term of the series for a single crystal \citep{pannu1996}.
 
 \section{Restraint-induced covariance and the four-atom simulation}
 \label{app:restraints}
