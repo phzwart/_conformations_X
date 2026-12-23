@@ -20,9 +20,11 @@
   "where": "main.tex:79",
   "quote": "F^{\\mathrm{c}}_n(\\vh) = F_0(\\vh) + \\sum_{k=1}^{K} a_{nk}\\, U_k(\\vh)",
   "finding": "The new abstract states a shared likelihood with a coordinate series; the paper has only the structure-factor series.",
-  "suggestion": "Add a short passage: coordinate series, its first-order link to structure factors through the Jacobian, and the gradient as a difference map. Heavier algebra goes to the restraints appendix.",
-  "status": "open",
-  "commits": [],
+  "suggestion": "Added as a new section with an appendix: coordinate series, one restraint term, first-order link to the structure-factor components, gradient as a difference map.",
+  "status": "edited",
+  "commits": [
+   "001386f407f380db505510cb8df5a0f2136762c8"
+  ],
   "receipts": [
    "R2"
   ]
@@ -34,8 +36,10 @@
   "quote": "We contribute the following.",
   "finding": "The contribution list lacks the shared coordinate likelihood and the first-step role of the maps.",
   "suggestion": "Realign the list once F2 is written.",
-  "status": "open",
-  "commits": [],
+  "status": "edited",
+  "commits": [
+   "cb6fc11fb03ea8ec2741b1da75109a459a46ee86"
+  ],
   "receipts": [
    "R3"
   ]
@@ -47,10 +51,41 @@
   "quote": "Interpreting a crystal series through its refined models requires care.",
   "finding": "The paragraph on restraint-induced spread cites no prior work, though the author regards the effect as well known.",
   "suggestion": "Add the literature on restraint and refinement bias, checked against the sources.",
+  "status": "edited",
+  "commits": [
+   "8cbb5a411273e9ecdcaf32459837f896af398d98"
+  ],
+  "receipts": [
+   "R4"
+  ]
+ },
+ {
+  "id": "F5",
+  "severity": "minor",
+  "where": "main.tex:61",
+  "quote": "Intensities measured on separate crystals are the observations that stay independent.",
+  "finding": "The introduction did not say why the couplings matter to this workshop's audience.",
+  "suggestion": "Added a paragraph on deposited structures as training material for ensemble generators.",
+  "status": "edited",
+  "commits": [
+   "7bcb7d0606c8f70e662ce04c6bdd7a584740de3b"
+  ],
+  "receipts": [
+   "R5"
+  ]
+ },
+ {
+  "id": "F6",
+  "severity": "major",
+  "where": "main.tex:79",
+  "quote": "A crystal series admits a single model for all of its datasets.",
+  "finding": "Two new mathematical statements are taken from the literature and were not checked numerically: that the likelihood gradient with respect to the model density at the ground state is the difference map of Read (1986), and that the fitted structure-factor components span the Jacobian images of the coordinate directions to first order.",
+  "suggestion": "Check both on the four-atom toy before submission: compare the analytic gradient with a finite-difference gradient, and compare fitted components with the Jacobian images of known displacements.",
   "status": "open",
   "commits": [],
   "receipts": [
-   "R4"
+   "R6",
+   "R7"
   ]
  }
 ]

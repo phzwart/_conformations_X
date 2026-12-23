@@ -2,3 +2,6 @@
 {"id": "R2", "kind": "paper", "file": "main.tex", "line": 79, "commit": "a846c4c197da5fa99f9773b486e6b5d7d5d6317e", "quote": "F^{\\mathrm{c}}_n(\\vh) = F_0(\\vh) + \\sum_{k=1}^{K} a_{nk}\\, U_k(\\vh)"}
 {"id": "R3", "kind": "paper", "file": "main.tex", "line": 63, "commit": "a846c4c197da5fa99f9773b486e6b5d7d5d6317e", "quote": "We contribute the following."}
 {"id": "R4", "kind": "paper", "file": "main.tex", "line": 50, "commit": "a846c4c197da5fa99f9773b486e6b5d7d5d6317e", "quote": "Interpreting a crystal series through its refined models requires care."}
+{"id": "R5", "kind": "paper", "file": "main.tex", "line": 61, "commit": "a846c4c197da5fa99f9773b486e6b5d7d5d6317e", "quote": "Intensities measured on separate crystals are the observations that stay independent."}
+{"id": "R6", "kind": "source", "cite": "read1986", "where": "whole paper", "quote": "Improved Fourier coefficients for maps using phases from partial structures with errors"}
+{"id": "R7", "kind": "computation", "what": "DOI check of every reference added in this session", "how": "Crossref and doi.org resolution, title and first author compared with the intended paper", "result": "all resolve and match, none retracted; the journal DOI of Fan et al. 2024 did not resolve, so the verified preprint DOI is cited with a note"}
