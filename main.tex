@@ -263,6 +263,36 @@ One reference model with a 0.02\,\AA\ rms internal coordinate error and a form-f
 
 \textbf{Component tests.} With residuals whitened by $\sigma(I)$, the $n \times p$ stack has identity covariance under the null. The largest eigenvalue $\ell_1$ of the sample covariance, centred by $\mu = (\sqrt{n-\tfrac12}+\sqrt{p-\tfrac12})^2/n$ and scaled by $\sigma = (\sqrt{n-\tfrac12}+\sqrt{p-\tfrac12})(1/\sqrt{n-\tfrac12}+1/\sqrt{p-\tfrac12})^{1/3}/n$, follows the Tracy--Widom law of order one \citep{tracy1996,johnstone2001}. For $n = 1000$ and $p = 13$ the 95th and 99th percentiles of $\ell_1$ from this law are 1.258 and 1.282, against 1.259 and 1.284 from 5000 simulated null stacks. Component $k$ is tested on the deflated spectrum of dimension $p - k + 1$, and testing stops at the first $p$-value above 0.05 \citep{kritchman2009}, as in the count of axes of variation in population genetics \citep{patterson2006}. Refined coordinates have no comparable reference, since the restraints set their noise covariance; component $k$ is tested on its share of the remaining variance against the largest share in isotropic Gaussian noise of the same dimension, from 10\,000 simulations.
 
+\section{The series against the likelihood it approximates}
+\label{app:exact}
+
+For one shared direction the four-atom system admits the exact target: each crystal's intensity likelihood integrated over its own displacement by quadrature, with the structure factors evaluated where that displacement puts them. Two parameters are fitted, a common offset and the spread, and the spread is tested against zero. The first-order form of \Secref{sec:shared} replaces the intensities by their linearisation, which closes the integral.
+
+With 200 crystals and nothing moving, both forms report no spread. With a shear of 0.055\,\AA\ rms imposed, the exact target returns 0.046\,\AA\ and the first-order form 0.054\,\AA\ (\Tabref{tab:exact}); over eight replicates the two differ by 0.005\,\AA, inside a scatter of 0.009\,\AA. The expansion therefore recovers the same answer at this amplitude.
+
+\begin{table}[h]
+\caption{One shared direction on the four-atom system, 200 crystals. Leave-one-out holds out each crystal, fits on the rest and scores the held-out crystal with the exact likelihood.}
+\label{tab:exact}
+\centering
+\small
+\begin{tabular}{llccc}
+\toprule
+True spread & Likelihood & Fitted spread & Likelihood ratio & Leave-one-out \\
+\midrule
+0        & first order        & 0.0102\,\AA & 0.03  & $-1.63$ \\
+         & with curvature     & 0.0000\,\AA & 0.00  & $-0.00$ \\
+         & exact              & 0.0000\,\AA & 0.00  & \\
+0.055\,\AA & first order      & 0.0541\,\AA & 16.61 & 7.66 \\
+         & with curvature     & 0.0519\,\AA & 16.62 & 7.91 \\
+         & exact              & 0.0460\,\AA & 9.68  & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first-order form is optimistic in two ways, and each has its remedy. Intensity is quadratic in displacement, and the linearisation charges that curvature to the spread; for a Gaussian draw the curvature contributes half its trace times the spread to the mean intensity \citep{stein1981}, and carrying that term returns the spread to 0.000 and 0.052\,\AA. Fitting and testing on the same crystals inflates the ratio; holding out each crystal and scoring it exactly returns $-1.63$ where nothing moves and 7.66 where the shear is present, against 9.68 for the exact target fitted on everything. The leave-one-out standard error is 9.16, which is large beside the quantity it accompanies, so it bounds the evidence rather than measuring it \citep{vehtari2017}.
+
+The maps carry the same relation. Taking each crystal's posterior mean displacement under the exact target, and comparing it with the $\sigma$-weighted difference map projected on the direction, gives a correlation of 0.967 with a slope of 0.956 where nothing moves and 0.921 with the shear imposed; the gradient of the exact log marginal and the difference map correlate at 0.967 and 0.970. A difference map is the first-order term of the exact treatment, and the fall in slope with amplitude is the second-order term appearing.
+
 \section{Detection threshold}
 \label{app:threshold}
 
