@@ -12,3 +12,5 @@ Tried the construction on six wild-type crystals and reported the outcome in the
 Started from `main`. Checked nine statements numerically (`checks.py` in this folder) and verified the new references.
 ### 22:39 agent
 Added the appendix. Commit f1bea5e (F1). Changed the model to density carried by the displacement. Recorded F2 and F3, not edited.
+### agent, last step
+Moved the new references up in the file so that this branch merges with the open review branch of 23 December (F1).
