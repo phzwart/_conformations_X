@@ -15,6 +15,8 @@ Note, 28 December 2026. Starting point: the appendices "Displacement fields and 
 9. A field has to hold up against several random splits and several draws of the Sobol points.
 10. The spread of fields that data and prior hold equal is reported apart from the uncertainty.
 11. Reading the warp as a flow, and ordering the crystals along a path, come at a later stage.
+12. The warp has several length scales, 20 Å divided by successive powers of $\sqrt2$, made orthogonal to one another. No single length has to be chosen.
+13. Difference density is in the series from the start. It is what a Fourier map can show.
 
 The equations below are a proposal that follows from these decisions.
 
@@ -112,7 +114,7 @@ Here $K_{gg}$ is the kernel between the points, and $\Pi$ removes rigid motion a
 - tangents and curvature follow by differentiating the kernel, and need no parameters;
 - bonds, angles, contacts and energies play no part.
 
-**How many points.** The spacing has to match $r_c$. For cyclophilin A, with a volume near 22 000 Å$^3$ and $r_c$ = 7 Å, one point per $r_c^3$ gives about 64. In the synthetic check, on a ball of that volume, 120 points were needed before the choice of points stopped mattering (section 6). The cost grows with the cube of the number of points and is small at this size.
+**How many points.** The spacing has to match $r_c$. For cyclophilin A, with a volume near 22 000 Å$^3$ and $r_c$ = 7 Å, one point per $r_c^3$ gives about 64. In the synthetic check, on a ball of that volume, 120 points were needed before the choice of points stopped mattering (section 6). Section 3 replaces the single length by several. The cost grows with the cube of the number of points and is small at this size.
 
 ## 3. The series
 
@@ -157,7 +159,17 @@ $\Psi$ is the diagonal matrix of the variances of the $\alpha_{nk}$. Stretch has
 
 $K$ grows from zero, one component at a time, as long as the crystals left out gain. Six crystals allow six splits of five and one, or ten of three and three, so each split is thin.
 
-**Proposed order, to be discussed.** Displacement first: stretch and warp, with what remains held by the error variances of each crystal. Density components are added once the warp has passed the tests above. A change of occupancy can pass for movement in that first stage, so its fields are read as provisional.
+**Several length scales.** The warp is a sum over levels, each with its own points and kernel length:
+
+$$
+w_n(x) = \sum_{l=0}^{L} w_n^{(l)}(x), \qquad r_l = 20\ \text{Å} \cdot 2^{-l/2}
+$$
+
+Fields of different length overlap: a fine kernel also describes smooth motion. The levels are therefore built from coarse to fine, and each is projected against all those above it. A level then holds only the detail that the coarser ones cannot carry. Each level has its own prior variance, estimated from the series, and levels the data do not see shrink towards zero.
+
+At two points per $r_l^3$, the density that sufficed in the synthetic check, a molecule of 22 000 Å$^3$ takes about 6, 16, 44, 128 and 350 points for lengths of 20, 14, 10, 7 and 5 Å. The levels have not been tested yet.
+
+**Displacement and density together.** Both parts are in the model from the first fit, with one likelihood. Density components are kept orthogonal to everything a displacement can produce, as in the present appendix, so displacement takes the credit where the two look alike. A partly occupied ligand can look like a small shift, and some of its signal is lost to the warp by this convention. The loss is measured by planting ligands of known occupancy.
 
 ## 4. The likelihood
 
@@ -258,18 +270,47 @@ It is compared with the stretch found inside the molecule and is not used in the
 
 Disagreement has several readings: a molecule that turns or shifts in its packing changes the cell without stretching, a recorded cell can be wrong, and the warp can absorb what belongs elsewhere. The comparison is a prompt to look further.
 
-## 8. Order of work
+## 8. What the paper can show
 
-1. **Four atoms.** The integral can be computed exactly there. A static structure must return zero spread, and the imposed shear of 0.055 Å must return at its size, with Laplace and exact integration side by side.
+**The claim.** Most of the systematic difference between crystals of one protein comes from small shifts, small changes of cell, and warps. Once these are described, the warp is an interpretable signal of structural plasticity.
+
+**The figure.** One difference Fourier map between crystals, drawn again after each layer is taken out: scale and $B$, rigid motion, cell, stretch, warp. What remains is the density part. Beside it, the share of the difference that each layer explains on reflections left out of the fit, and the same for random fields.
+
+**Support so far, from cyclophilin A.**
+
+| Layer | Peaks left near the protein, six maps | Gain per reflection, crystal left out |
+|---|---|---|
+| Ordinary difference map | 45 | |
+| Rigid motion, scale and $B$ | 14 | 0.0161, over scale alone |
+| Stretch | | 0.0178 |
+| Two shared warp modes | 11, with stretch | 0.0048 |
+| Random signs, for reference | about 3 | |
+
+The maps support the first half of the claim: most peaks vanish once the molecule is allowed to move. Three limits apply.
+
+- **The largest part is packing.** A rigid shift or a turn says how a molecule sits in its crystal and carries no plasticity. The signal of plasticity is the stretch and the warp. The warp is the smallest layer, 0.0048 of 0.0387, and changes the count of peaks by one. Its evidence is prediction: random fields gain at most 0.0006.
+- **Displacement does not account for everything.** The crystals share a further 0.0439 per reflection, slightly more than all movement together. It is spread evenly through the cell and has no place in the molecule. Its source is open, and a claim about the largest change has to say so.
+- **The cell has not been measured as a layer.** Each crystal uses its own cell from the start, so its share is unknown. Scale and $B$ are counted with rigid motion in the maps.
+
+The statement the numbers support today: most of the localised difference between crystals is displacement of the whole molecule, and under it lies a small warp that predicts crystals outside the fit.
+
+**The objection that 0.01 Å is noise.** Three answers, in order of strength: prediction of crystals left out, against random fields; the posterior spread of each coefficient; agreement of fits on two halves of the reflections with the common structure frozen. The last measures random error alone. Errors of cell, scaling or absorption are common to both halves, so half-set agreement cannot exclude them. Repeat crystals or repeat data sets are needed for that.
+
+**Mac1.** The 34 crystals are DMSO soaks without a fragment, and they define the ground state. The test of the density part against a ligand uses the 12 fragment-bound crystals. The present Mac1 fit has density components only, so displacement has still to be fitted there, and some of its three components may turn out to be movement.
+
+## 9. Order of work
+
+1. **Four atoms.** The integral can be computed exactly there. A static structure must return zero spread, and the imposed shear of 0.055 Å must return at its size, with Laplace and exact integration side by side. A change of occupancy is planted as well, since density is in the model.
 2. **Rigid molecule, changed cells.** Simulated from the cyclophilin model with the six real cells and orientations. Stretch and warp must return zero, for several draws of the points.
 3. **Cyclophilin A.** Refit with internal coordinates, Sobol points and the integrated likelihood, over splits and draws. Compare the shared components with the present two modes, and the held-out gains with 0.0178 for strain and 0.0048 for the modes.
-4. **Mac1 or the main protease series.** Enough crystals to estimate $\Sigma$, and cells that vary more.
+   Draw the layered difference maps, with the cell as a layer of its own.
+4. **Mac1.** Displacement and density on the 34 ground-state crystals, then the 12 fragment-bound crystals read against them.
+5. **Main protease**, if time allows: enough crystals to estimate the variances of all levels.
 
 ## Open
 
 - Weight per atom in the metric: electrons, or one per atom.
 - Warp on all atoms, or on residues moved as units as now.
-- Density components from the start, or after the warp has passed its tests.
 - Stretch as six free numbers per crystal, or as part of the shared series.
 - Whether $\kappa$ is common to all crystals or set per crystal.
 - Bulk solvent follows the displaced molecule. Its derivative is left out at present.

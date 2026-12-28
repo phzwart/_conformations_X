@@ -5,7 +5,7 @@ This branch holds a note, `note.md`, on the displacement part of the series. It 
 - [ ] `general` **Integrate the warp out of the likelihood of each crystal.** Shared modes now rest on best values that their prior has smoothed (F1).
 - [ ] `general` **Write stretch and warp in the frame of the molecule.** The fields then keep their meaning across small changes of cell (F2).
 - [ ] `general` **Replace the warp columns by shared fields on Sobol points.** The components can be inspected one by one (F3).
-- [ ] `general` **Decide when density enters the series.** The note proposes to add it after the warp has passed its tests.
+- [ ] `general` **Show the difference map after each layer.** Density is in the series from the start, by the author's decision, and the claim needs shift, cell, stretch and warp separated (F5).
 - [ ] `general` **Report spread over draws, ambiguity and sampling variation apart.** Draws of the points can agree on a wrong field (F4).
 - [ ] `general` **Run the four-atom test first.** The integral can be computed exactly there.
 - [ ] `general` **Revise the appendix "Displacement fields and local frames" once the note is agreed.** Its text on strain and lattice differs from the author's position.

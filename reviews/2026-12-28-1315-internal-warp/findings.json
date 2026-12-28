@@ -55,5 +55,20 @@
   "receipts": [
    "R6"
   ]
+ },
+ {
+  "id": "F5",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The claim that small shifts, cell changes and warps cause the largest systematic differences is supported by the peaks of the cyclophilin maps, for whole-molecule movement. The warp is the smallest layer, and 0.0439 per reflection shared by the crystals is unexplained.",
+  "suggestion": "Separate packing from plasticity in the claim, measure the cell as a layer, and show the layered difference maps (section 8).",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R8",
+   "R9",
+   "R10"
+  ]
  }
 ]

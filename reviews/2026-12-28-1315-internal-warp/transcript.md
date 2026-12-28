@@ -28,3 +28,13 @@ Considered neural fields and chose a Gaussian process. Accepted one plain vector
 Agreed to add the Sobol points and vectors to the note. Wants to discuss how the series is set up.
 ### agent
 Rewrote sections 2 and 3, extended section 6, added check 7. The check corrects a statement made in the conversation: draws of the points agree as soon as the points are dense, also when the field is wrong (F4). The order displacement first, density later is a proposal, not decided.
+### 13:32 to 14:04 author
+Proposed deformation fields on the Sobol points with several length scales, 20 A divided by powers of root 2, "all orthogonal", so that no length has to be guessed.
+### 13:32 to 14:04 author
+Expects the objection that displacements near 0.01 A are noise. Distrusts the diffraction precision index and coordinate errors from half sets, since independent fits "suffer from coupled restraints".
+### 13:32 to 14:04 author
+Thesis: differences between independently refined structures can to a large part be "identifiability issues, shaped by the prior". For a machine-learning audience: training data for plasticity can be restraint-driven. Asked to pare the plan down to a single paper.
+### 14:04 author
+"We need to have difference density in from the start because that's the juicy bit", shown in a Fourier map. Wants to show that the largest systematic changes between structures are due to shifts, "tiny changes in lattice parameters and warps", and that this gives "an interpretable signal in terms of structural plasticity".
+### agent
+Recorded both decisions and compared the claim with the numbers on the warp-theory branch (F5). Corrected two statements made in the conversation: the 34 Mac1 crystals carry no fragment, and half sets of one crystal's reflections do not reveal systematic errors.
