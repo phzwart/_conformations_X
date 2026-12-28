@@ -199,5 +199,56 @@
    "R43",
    "R44"
   ]
+ },
+ {
+  "id": "F11",
+  "severity": "major",
+  "where": "main.tex:95",
+  "quote": "The ground-state set comprises \\chk{34} DMSO-only soaks of Mac1 from a public fragment campaign \\citep{schuller2021}",
+  "finding": "The Mac1 series described density alone, so its components could not be read as changes of the protein.",
+  "suggestion": "Fit movement and density together, with controls for each passing as the other.",
+  "status": "edited",
+  "commits": [
+   "6ccf5f14256f2cd7d3449195b2fcc4f3e0d4165d"
+  ],
+  "receipts": [
+   "R53",
+   "R54",
+   "R55",
+   "R56",
+   "R57"
+  ]
+ },
+ {
+  "id": "F12",
+  "severity": "minor",
+  "where": "main.tex:95",
+  "quote": "The ground-state set comprises \\chk{34} DMSO-only soaks of Mac1 from a public fragment campaign \\citep{schuller2021}",
+  "finding": "The Mac1 intensities come from the deposit of Gahbauer et al.; the draft cites Schuller et al. for them.",
+  "suggestion": "Cite the source of the data.",
+  "status": "edited",
+  "commits": [
+   "e1d2713c499ef1216867e1046ce0049d9d5b1065",
+   "3b8c5982621d41063bbcb118e17ad883d41aa08c"
+  ],
+  "receipts": [
+   "R59",
+   "R60"
+  ]
+ },
+ {
+  "id": "F13",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "An error in the recorded cell cannot be told from a stretch, and the Mac1 crystals show the case.",
+  "suggestion": "Say so in the Method and start from constant fractional coordinates.",
+  "status": "edited",
+  "commits": [
+   "419d967c72bb6e41d932f03eaefad0f15e60709d"
+  ],
+  "receipts": [
+   "R58"
+  ]
  }
 ]

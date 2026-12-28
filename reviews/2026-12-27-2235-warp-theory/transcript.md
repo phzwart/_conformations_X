@@ -48,3 +48,9 @@ Done as F8, F9, F10, F6, F2. Found that the crystals resemble each other beyond 
 "for the 4 atom case, we had a clean case individual refinement looks like motion,. what happened"
 ### agent
 The occupancy test had pushed the clean comparison aside. Passage, figure and Discussion changed; agreed at 10:32.
+### 10:30 author
+Agreed to run Mac1 with the movement part of the series.
+### 10:32 author
+Agreed to restore the four-atom comparison, then carry on with Mac1.
+### 14:00 agent
+Mac1 done as F11 to F13. Two shared modes predict all 34 crystals left out; density and movement follow the same crystal directions; both are present by simulation. A first run placed the model in each recorded cell and was repeated from fractional coordinates, because the stretch undid the recorded differences along a and b.
