@@ -1,0 +1,12 @@
+## Summary
+A smoke run of the approach in the note on `review/2026-12-28-1315-internal-warp`, on 34 Mac1 crystals at 2.5 A with three levels of Sobol points. The machinery works: derivatives agree with finite differences, and two shared warp fields predict crystals left out. The recorded cells make the prediction worse, and density remains the largest layer. Details are in `smoke.md`. No paper source changed.
+
+## Action items
+- [ ] `general` **Decide how the cell enters.** The recorded cell lowers the prediction in 30 of 34 crystals (F1).
+- [ ] `general` **Raise the number of Sobol points.** Two draws give fields that differ by 45% (F2).
+- [ ] `general` **Adjust the claim on shifts, cell and warp.** Movement is a quarter of the gain here (F3).
+- [ ] `general` **Run the four-atom test.** Set aside for this run at the author's request.
+
+## Feedback
+### What carries over from the earlier fit
+The leading warps place the crystals as the earlier modes did, although frame, prior and basis are new.

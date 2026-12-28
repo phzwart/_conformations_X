@@ -1,0 +1,4 @@
+{"id": "R1", "kind": "computation", "what": "held-out gains, two draws", "how": "code/iw.py, results/iw_sum.log", "result": "see table in smoke.md; shared fields over warp without them 0.0088 (32/34) and 0.0085 (34/34); random 0.0000 and -0.0001"}
+{"id": "R2", "kind": "computation", "what": "recorded cell against common cell", "how": "code/iw.py and code/iwz.py, results/iw_sum.log and iwz_sum.log", "result": "rigid molecule: -0.0761, 4/34 improved; full model from a common cell better by 0.0519 mean, 33/34"}
+{"id": "R3", "kind": "computation", "what": "stability of the shared fields", "how": "results/iw_sum.log", "result": "folds against all 0.92-0.98 and 0.89-0.97; draw against draw 0.81; fitted warps r 0.898, difference 0.45 of size"}
+{"id": "R4", "kind": "computation", "what": "movement and density", "how": "results/iwz_sum.log", "result": "movement 0.0802 over scale and B, density 0.2337 on top, total 0.3139"}

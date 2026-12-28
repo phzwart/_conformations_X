@@ -1,0 +1,54 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "A rigid molecule in each recorded cell predicts held-out Mac1 crystals worse than one common cell.",
+  "suggestion": "Decide how the cell enters before the full run.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "Two draws of the Sobol points give the same prediction and fields that differ by 45% of their size.",
+  "suggestion": "Raise the number of points per level.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R3"
+  ]
+ },
+ {
+  "id": "F3",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Movement is a quarter of the gain in Mac1 when counted first; density is the largest layer.",
+  "suggestion": "Word the claim of the note accordingly.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R4"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "Two shared warp fields predict crystals left out; random fields add nothing.",
+  "suggestion": "Carry them into the full run.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R1"
+  ]
+ }
+]
