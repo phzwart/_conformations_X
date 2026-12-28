@@ -52,5 +52,5 @@ The occupancy test had pushed the clean comparison aside. Passage, figure and Di
 Agreed to run Mac1 with the movement part of the series.
 ### 10:32 author
 Agreed to restore the four-atom comparison, then carry on with Mac1.
-### 14:00 agent
+### 13:36 agent
 Mac1 done as F11 to F13. Two shared modes predict all 34 crystals left out; density and movement follow the same crystal directions; both are present by simulation. A first run placed the model in each recorded cell and was repeated from fractional coordinates, because the stretch undid the recorded differences along a and b.
