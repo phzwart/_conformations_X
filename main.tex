@@ -92,7 +92,7 @@ where $F_0$ comes from a fixed reference model with a shared ground-state correc
 \subsection{A low-rank model of Nsp3 macrodomain ground-state crystals}
 \label{sec:res_mac1}
 
-The ground-state set comprises \chk{34} DMSO-only soaks of Mac1 from a public fragment campaign \citep{schuller2021}, analysed to \chk{2.5}\,\AA\ against a single reference model, with about \chk{10\,000} reflections per crystal. The fit reported here uses the density part of the series; movement and stretch between these crystals remain to be separated. Only intensities and one reference model enter the fit, so the modelling choices that separate deposited models of the same crystals do not reach the series. \todo{Check that the coefficients do not separate the clusters of deposited models for these crystals.}
+The ground-state set comprises \chk{34} DMSO-only soaks of Mac1 from a public fragment campaign \citep{gahbauer2023}, analysed to \chk{2.5}\,\AA\ against a single reference model, with about \chk{10\,000} reflections per crystal. The fit reported here uses the density part of the series; movement and stretch between these crystals remain to be separated. Only intensities and one reference model enter the fit, so the modelling choices that separate deposited models of the same crystals do not reach the series. \todo{Check that the coefficients do not separate the clusters of deposited models for these crystals.}
 
 \begin{table}[t]
 \caption{Low-rank model of the Mac1 ground-state crystals. Gain in log-likelihood per observation over the ground state alone ($K=0$).}
@@ -138,7 +138,7 @@ Crystal series offer many measurements of one molecule under controlled perturba
 The approach has limits. A stretch of the molecule and an error in the recorded cell constants give the same signal, so the two are told apart by external knowledge of the cell. Evidence for a collective motion therefore rests on prediction of crystals left out and on agreement with what the fold permits. The series is linear in structure factors, so large changes need several components; the distribution of coefficients over many crystals is the natural place to learn the manifold they occupy. Fitted occupancies are biased low, site tests need a pose, and results so far cover one perturbed system.
 
 \section*{Reproducibility statement}
-All data are public (\citealp{schuller2021}; \citealp{lane_mpro}). The software provides intensity-likelihood evaluation with per-crystal nuisance fitting, estimation of the low-rank series with random coefficients, jackknife basis-uncertainty modes, cross-fitting over crystal folds and reflection partitions, real-space synthesis of components, site likelihood-ratio tests with empirical nulls, and conversion of external structural ensembles into fixed bases. Code will be released with the de-anonymised version.
+All data are public (\citealp{gahbauer2023}; \citealp{lane_mpro}). The software provides intensity-likelihood evaluation with per-crystal nuisance fitting, estimation of the low-rank series with random coefficients, jackknife basis-uncertainty modes, cross-fitting over crystal folds and reflection partitions, real-space synthesis of components, site likelihood-ratio tests with empirical nulls, and conversion of external structural ensembles into fixed bases. Code will be released with the de-anonymised version.
 
 \bibliography{references}
 \bibliographystyle{iclr2027_conference}
@@ -437,7 +437,7 @@ A planted-ligand experiment on held-out ground-state crystals gives a minimum li
 \section{Data}
 \label{app:data}
 
-\textbf{Mac1.} \chk{34} DMSO-only soaks and \chk{12} fragment-bound crystals with deposited poses and occupancies \citep{schuller2021}; resolution limit \chk{2.5}\,\AA; reference model \todo{PDB ID}; six crystal folds; two random partitions of 10\% held-out reflections.
+\textbf{Mac1.} \chk{34} DMSO-only soaks and \chk{12} fragment-bound crystals with deposited poses and occupancies \citep{gahbauer2023}, from the associated deposit (Zenodo, doi:10.5281/zenodo.6974665); resolution limit \chk{2.5}\,\AA; reference model \todo{PDB ID}; six crystal folds; two random partitions of 10\% held-out reflections.
 
 \textbf{Deposited Mac1 models.} Entries were collected from RCSB PDB by full-text searches for the macrodomain restricted to the SARS-CoV-2 replicase polyprotein (UniProt P0DTD1) and X-ray diffraction, which returned 1302 entries (searched 19 December 2026); 1187 are in space group $P4_3$. For each entry, a residue of chain A scores one when any of its atoms carries an alternative-location label; residues 5 to 169, present in at least 90\% of entries, form a profile of 165 values. The share of variance of the centred profile matrix explained by a label is one minus the within-group sum of squares over the total; levels with fewer than ten entries are left out, and the null is 200 permutations of the label. Clusters are found by Ward linkage of the profiles; the silhouette at two groups is 0.55, against 0.003 for profiles shuffled per residue. The effective rank is the participation ratio of the singular-value spectrum. PDB-REDO final models \citep{joosten2014} exist for all 1187 entries and are processed identically. The two groups explain 10\% of the variance of per-residue $B$ factors relative to each entry's mean.
 
