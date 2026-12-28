@@ -36,7 +36,20 @@
   "where": "general",
   "quote": "",
   "finding": "The warp needs a series of components that is orthogonal and free of restraints.",
-  "suggestion": "Use the eigenvectors of a distance-only moving average over the atoms, orthogonal to rigid motion and stretch (section 2).",
+  "suggestion": "Use a Gaussian process on Sobol points in the molecular frame, one vector per point, with shared fields and a few coefficients per crystal (sections 2 and 3).",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R6"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Agreement between draws of the Sobol points shows that the points are dense enough; it says nothing about whether the data determine the field.",
+  "suggestion": "Report spread over draws, ambiguity and sampling variation separately (section 6).",
   "status": "discussed",
   "commits": [],
   "receipts": [

@@ -16,3 +16,15 @@ Proposed the eigenvectors of a distance-only kernel over the atoms, with rigid m
 "Okay, write this up in a note and push that into that repo."
 ### agent
 Wrote `note.md` and `checks.py`. F1 to F3 discussed; the paper was not edited.
+### after 13:15 author
+Wants the warp as a series approximation with coefficients, so that it is not over-parameterised. Basis functions and coefficients are to be refined "independently, using crystal splits like we did in the past".
+### after 13:15 author
+Proposed landmarks, then "a Sobol set throughout my protein mask", placed in internal coordinates. The field has to hold up "against multiple random splits and multiple random instances of the Sobol points".
+### after 13:15 author
+On that spread: "I'm not sure if it's an uncertainty. It is a spread within whatever the data and the prior holds equal." Wants ambiguity and uncertainty told apart.
+### after 13:15 author
+Considered neural fields and chose a Gaussian process. Accepted one plain vector per point; the flow field "can only be done at a later stage".
+### 13:32 author
+Agreed to add the Sobol points and vectors to the note. Wants to discuss how the series is set up.
+### agent
+Rewrote sections 2 and 3, extended section 6, added check 7. The check corrects a statement made in the conversation: draws of the points agree as soon as the points are dense, also when the field is wrong (F4). The order displacement first, density later is a proposal, not decided.

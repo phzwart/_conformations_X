@@ -10,6 +10,11 @@ Note, 28 December 2026. Starting point: the appendices "Displacement fields and 
 4. The warp is a vector field written as a series, so that its components can be inspected one by one.
 5. The basis of that series is orthogonal and explicitly free of restraints. Normal modes of the protein are excluded. Moving averages over the known atoms are acceptable.
 6. The warp is integrated out of the likelihood of every crystal.
+7. The warp is a Gaussian process carried by Sobol points in the internal coordinates of the molecule. Each point has a plain vector with an $x$, $y$ and $z$ component. Neural fields are set aside.
+8. Basis fields and expansion coefficients are refined separately, with splits of the crystals.
+9. A field has to hold up against several random splits and several draws of the Sobol points.
+10. The spread of fields that data and prior hold equal is reported apart from the uncertainty.
+11. Reading the warp as a flow, and ordering the crystals along a path, come at a later stage.
 
 The equations below are a proposal that follows from these decisions.
 
@@ -72,10 +77,10 @@ They are evaluated per crystal. Density components belong in the same frame, as 
 ## 2. The field as a series
 
 $$
-u_n(x) = \sum_{j=1}^{6} e_{nj}\, \sigma_j(x) + \sum_{q=1}^{Q} b_{nq}\, \psi_q(x)
+u_n(x) = \sum_{j=1}^{6} e_{nj}\, \sigma_j(x) + w_n(x)
 $$
 
-The $\sigma_j$ are the six linear stretch fields, and the $\psi_q$ are the warp.
+The $\sigma_j$ are the six linear stretch fields, and $w_n$ is the warp.
 
 **Metric.** Orthogonality is defined over the atoms, with a weight $m_i$ per atom, for example its number of electrons:
 
@@ -83,41 +88,76 @@ $$
 \langle \phi, \phi' \rangle = \sum_i m_i\, \phi(x_i)\cdot\phi'(x_i)
 $$
 
-**Moving average.** The kernel uses distance between atoms of the common structure and nothing else:
+**Control points.** Sobol points (Sobol', 1967) fill the box around the molecule evenly, and those inside the protein mask are kept: $g_1,\dots,g_P$, within a few ångström of an atom. They are fixed in the molecular frame, so every crystal uses the same set. The sequence is nested, and a finer set contains the coarser one. Each point carries a vector:
 
 $$
-S_{ij} = \exp\!\left( -\lVert x_i - x_j\rVert^2 / 2 r_c^2 \right)
+v_p = ( v_{px}, v_{py}, v_{pz} )
 $$
 
-**Basis.** Let $M$ hold the weights, let $A$ hold the three translations, three rotations and six stretch fields, and let $\Pi$ project orthogonally to $M^{1/2}A$. The warp fields are the leading eigenvectors of
+**Carrying the vectors to the atoms.** The kernel uses distance and nothing else:
 
 $$
-\Pi\, M^{1/2} (S \otimes I_3)\, M^{1/2}\, \Pi\; v_q = \lambda_q v_q, \qquad \psi_q = M^{-1/2} v_q
+k(x, x') = \exp\left( -\lVert x - x'\rVert^2 / 2 r_c^2 \right)
 $$
 
-The resulting set has these properties ✓:
+$$
+w(x) = \Pi \sum_{p,q} k(x, g_p)\, (K_{gg}^{-1})_{pq}\, v_q
+$$
 
-- the stretch and warp fields are orthogonal to each other and to rigid motion, so none of the three can stand in for another in the coordinates;
-- $\lambda_q$ orders the warp from smooth to rough;
+Here $K_{gg}$ is the kernel between the points, and $\Pi$ removes rigid motion and the six stretch fields over the atoms, in the metric above. This is interpolation from landmarks, as with thin-plate splines (Bookstein, 1989), and the mean of a sparse Gaussian process whose inducing points are the $g_p$ (Titsias, 2009). The field has these properties:
+
+- it is linear in the $v_p$, so the perturbative form is kept;
+- it is orthogonal to rigid motion and stretch ✓;
+- the same kernel serves $x$, $y$ and $z$, so the orientation of the axes has no effect;
+- tangents and curvature follow by differentiating the kernel, and need no parameters;
 - bonds, angles, contacts and energies play no part.
 
-One modelling choice remains, the length $r_c$ with the cut-off $Q$. It sets how fine a warp can be seen. Results are to be reported for several values.
+**How many points.** The spacing has to match $r_c$. For cyclophilin A, with a volume near 22 000 Å$^3$ and $r_c$ = 7 Å, one point per $r_c^3$ gives about 64. In the synthetic check, on a ball of that volume, 120 points were needed before the choice of points stopped mattering (section 6). The cost grows with the cube of the number of points and is small at this size.
 
-Neighbouring $\lambda_q$ can lie close together, and single $\psi_q$ are then arbitrary up to a rotation. The $\psi_q$ are therefore a coordinate system. The components to be interpreted are learned from the crystals (section 3).
+## 3. The series
 
-## 3. Shared components
+**The parameters.** A free set of vectors per crystal would cost $3P$ parameters each time. The series shares the vectors and leaves each crystal a few numbers:
 
-Collect the coefficients of crystal $n$ in $c_n = (e_n, b_n, a_n)$, with $a_n$ the density coefficients. Their mean is zero, since a common displacement belongs to the common structure. One distribution serves the series:
+$$
+w_n(x) = \sum_{k=1}^{K} \alpha_{nk}\, \phi_k(x) + \delta_n(x)
+$$
+
+$$
+\phi_k(x) = \Pi \sum_{p,q} k(x, g_p)\, (K_{gg}^{-1})_{pq}\, V_{qk}
+$$
+
+Component $\phi_k$ is one vector field, given by a vector $V_{qk}$ at every control point. The number $\alpha_{nk}$ states how far crystal $n$ has moved along it. With 120 points and two components, 720 numbers are shared by the series and two belong to each crystal.
+
+The shared vectors carry the same Gaussian-process prior, with covariance $K_{gg} \otimes I_3$. A short series cannot determine 720 free numbers, and this prior keeps the effective number lower. The shares of section 6 are therefore reported for the shared fields as well.
+
+The term $\delta_n$ is a Gaussian process of amplitude $\kappa$ on the same points, for warp that belongs to one crystal alone. It is integrated out, and it stops a peculiarity of one crystal from being forced into a shared component.
+
+**Fixing the freedom.** The product of coefficients and fields has a free rotation, scale and sign. The $\phi_k$ are taken orthonormal over the atoms and ordered by variance, and the coefficients have zero mean over the crystals, since a common displacement belongs to the common structure.
+
+**The distribution.** Collect the coefficients of crystal $n$ in $c_n = (e_n, v_n, a_n)$: stretch, control-point values of the warp, and density.
 
 $$
 c_n \sim \mathcal{N}(0, \Sigma)
 $$
 
 $$
-\Sigma_{bb} = C C^{\top} + \kappa^2 \Lambda
+\Sigma_{vv} = V\, \Psi\, V^{\top} + \kappa^2\, K_{gg} \otimes I_3
 $$
 
-The columns of $C$ are the shared warp components, in the $\psi$ basis. Put back on the atoms, and ordered by variance, they are the series of vector fields to look at. The second term, with $\Lambda = \mathrm{diag}(\lambda_q)$, is the warp that belongs to one crystal alone. The stretch block has its own broad variance, so the smoothing prior of the warp cannot shrink it. A block between stretch and warp, or between displacement and density, is added when the series is long enough to determine it. Six crystals are too few.
+$\Psi$ is the diagonal matrix of the variances of the $\alpha_{nk}$. Stretch has its own broad variance, so the smoothing prior cannot shrink it. Blocks between stretch and warp, or displacement and density, are added when the series is long enough to determine them. Six crystals are too few.
+
+**Learning the fields and the coefficients apart.**
+
+1. Draw a split of the crystals and a set of Sobol points.
+2. On the first part, learn the common structure, $V$, $\Psi$ and $\kappa$.
+3. Freeze them. On the crystals of the second part, fit pose, scale, stretch and $\alpha$ from half of the reflections.
+4. Score on the other half, then exchange the halves.
+5. Compare with random fields drawn from the same prior and treated alike.
+6. Repeat over splits and draws.
+
+$K$ grows from zero, one component at a time, as long as the crystals left out gain. Six crystals allow six splits of five and one, or ten of three and three, so each split is thin.
+
+**Proposed order, to be discussed.** Displacement first: stretch and warp, with what remains held by the error variances of each crystal. Density components are added once the warp has passed the tests above. A change of occupancy can pass for movement in that first stage, so its fields are read as provisional.
 
 ## 4. The likelihood
 
@@ -159,7 +199,7 @@ $$
 \Sigma \leftarrow \frac1N \sum_n \left( \hat c_n \hat c_n^{\top} + P_n \right)
 $$
 
-followed by the fit of $C$ and $\kappa$. The present modes use the first term alone. In a synthetic series with weak data and true variances from 1.0 down to 0.02, best values from one pass under a fixed prior reorder the components: the largest variance, 1.0, comes back as 0.23, and the smallest, 0.02, as 0.20. With the second term they return as 1.05 and 0.02, and the four between them keep their order ✓.
+followed by the fit of $V$, $\Psi$ and $\kappa$. The present modes use the first term alone. In a synthetic series with weak data and true variances from 1.0 down to 0.02, best values from one pass under a fixed prior reorder the components: the largest variance, 1.0, comes back as 0.23, and the smallest, 0.02, as 0.20. With the second term they return as 1.05 and 0.02, and the four between them keep their order ✓.
 
 ## 6. Which motion is evidence
 
@@ -175,9 +215,36 @@ $$
 \frac{\gamma_{nj}}{1 + \gamma_{nj}}
 $$
 
-A share near one means the data determine that direction. A share near zero returns the prior, and no motion is read from it. $H_n$ is in general not diagonal in the $\psi$ basis, so the comparison is made along these eigenvectors and then carried over to the components.
+A share near one means the data determine that direction. A share near zero returns the prior, and no motion is read from it. $H_n$ mixes the coefficients, so the comparison is made along these eigenvectors and then carried over to the components.
 
 A high share shows that the data could see a motion. Whether it is present is decided on data left out: gain on crystals and reflections outside the fit, against random fields drawn from the same basis.
+
+**Resolved and unresolved.** A direction counts as resolved when the data contribute more than the prior, a share above one half. The rest is reported as unresolved. All directions stay in the fit, where the prior already holds the weak ones back. Removing them per crystal would give each crystal a basis of its own and break the comparison between them.
+
+### Spread and uncertainty
+
+Fields are compared at the atoms, because the vectors at the control points change meaning with every draw. Three sources of variation are kept apart.
+
+| Source | How it is seen | What it says |
+|---|---|---|
+| Position and number of the points | new Sobol draws, same data | whether the points are dense enough |
+| What data and prior hold equal | posterior spread along unresolved directions; change with $r_c$ and $\kappa$ | ambiguity |
+| Which crystals were measured | random splits | sampling variation |
+
+The first source is numerical, and it vanishes when points are added. Synthetic data, field of unit size, eight draws ✓:
+
+| Observations | Points | Spread over draws | Posterior spread, one draw | Error against truth |
+|---|---|---|---|---|
+| 60 | 15 | 0.42 | 0.27 | 0.85 |
+| 60 | 60 | 0.08 | 0.50 | 0.69 |
+| 60 | 120 | 0.01 | 0.55 | 0.69 |
+| 1000 | 15 | 0.41 | 0.07 | 0.62 |
+| 1000 | 60 | 0.11 | 0.13 | 0.23 |
+| 1000 | 120 | 0.03 | 0.16 | 0.18 |
+
+With 60 observations and 120 points the draws agree to 0.01 while the field is wrong by 0.69. Agreement between draws is thus required, and it is no evidence that a field is right. With few points the posterior spread is too small as well. The ambiguity shows in the posterior spread once the points are dense enough, and in the change with $r_c$ and $\kappa$.
+
+The separation of what the data cannot distinguish from sampling error is established. Partial identification reports the set of values that data and assumptions allow (Manski, 1990). Breiman (2001) described the many models that fit equally well.
 
 ## 7. The unit cell as a check
 
@@ -194,13 +261,30 @@ Disagreement has several readings: a molecule that turns or shifts in its packin
 ## 8. Order of work
 
 1. **Four atoms.** The integral can be computed exactly there. A static structure must return zero spread, and the imposed shear of 0.055 Å must return at its size, with Laplace and exact integration side by side.
-2. **Rigid molecule, changed cells.** Simulated from the cyclophilin model with the six real cells and orientations. Stretch and warp must return zero.
-3. **Cyclophilin A.** Refit with internal coordinates, the new basis and the integrated likelihood. Compare the shared components with the present two modes, and the held-out gains with 0.0178 for strain and 0.0048 for the modes.
+2. **Rigid molecule, changed cells.** Simulated from the cyclophilin model with the six real cells and orientations. Stretch and warp must return zero, for several draws of the points.
+3. **Cyclophilin A.** Refit with internal coordinates, Sobol points and the integrated likelihood, over splits and draws. Compare the shared components with the present two modes, and the held-out gains with 0.0178 for strain and 0.0048 for the modes.
 4. **Mac1 or the main protease series.** Enough crystals to estimate $\Sigma$, and cells that vary more.
 
 ## Open
 
 - Weight per atom in the metric: electrons, or one per atom.
 - Warp on all atoms, or on residues moved as units as now.
+- Density components from the start, or after the warp has passed its tests.
+- Stretch as six free numbers per crystal, or as part of the shared series.
 - Whether $\kappa$ is common to all crystals or set per crystal.
 - Bulk solvent follows the displaced molecule. Its derivative is left out at present.
+
+## Later stage
+
+The vectors at the control points can be read as velocities and integrated, which gives a flow without folding for large motions, as in diffeomorphic registration (Beg et al., 2005). Points, kernel and components carry over. Whether the crystals lie along one path in the space of the $\alpha_n$ is a question for that stage.
+
+## References
+
+- Beg, M. F., Miller, M. I., Trouvé, A. & Younes, L. (2005). Int. J. Comput. Vis. 61, 139–157.
+- Bookstein, F. L. (1989). IEEE Trans. Pattern Anal. Mach. Intell. 11, 567–585. doi 10.1109/34.24792
+- Breiman, L. (2001). Stat. Sci. 16, 199–231. doi 10.1214/ss/1009213726
+- Manski, C. F. (1990). Am. Econ. Rev. 80, 319–323.
+- Sobol', I. M. (1967). USSR Comput. Math. Math. Phys. 7, 86–112. doi 10.1016/0041-5553(67)90144-9
+- Titsias, M. (2009). Proc. AISTATS, PMLR 5, 567–574.
+
+Existence and titles were checked; the papers were cited from general knowledge and not reread.
