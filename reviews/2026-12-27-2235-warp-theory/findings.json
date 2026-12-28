@@ -51,10 +51,70 @@
   "severity": "minor",
   "where": "general",
   "quote": "",
-  "finding": "The appendix defines a joint target. The calculation done in the session runs in stages, and in the window step a single field with a 15 A correlation length carried strain and warp together.",
+  "finding": "The appendix defines a joint target, and at first the calculation ran in stages. The joint fit has now been run; the window scan of the wild-type series still uses a staged removal with a 15 A field, as its Limits paragraph says.",
   "suggestion": "Run the joint fit as written, or state the staged version with the results. Marked with a TODO in the text.",
+  "status": "edited",
+  "commits": [
+   "cef65b8621b63e29d69da93a77804496c80174de"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F4",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Motion, strain and smooth displacement were treated as separate terms per crystal, and the change of sampling with the cell was not stated.",
+  "suggestion": "Write all displacement as one series beside the density series, with one coefficient distribution, and write a cell change as a known linear field.",
+  "status": "edited",
+  "commits": [
+   "b4f4db62e8ece570fd2240b2938a45eb35ee0499"
+  ],
+  "receipts": [
+   "R1"
+  ]
+ },
+ {
+  "id": "F5",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The theory had no worked example.",
+  "suggestion": "Add the cyclophilin A series and mutants as an appendix, with controls and limits.",
+  "status": "edited",
+  "commits": [
+   "9cc0e3e3943c131f90d71c6e0da4cf96616d1c6f"
+  ],
+  "receipts": [
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R30",
+   "R31",
+   "R32",
+   "R33",
+   "R34",
+   "R35",
+   "R36"
+  ]
+ },
+ {
+  "id": "F6",
+  "severity": "minor",
+  "where": "main.tex:138",
+  "quote": "separating the lattice sampling of the molecular transform from structural change is the main next step",
+  "finding": "The appendix now writes this separation down and applies it to one series with nearly equal cells.",
+  "suggestion": "Reword the sentence once the place of the example in the main text is decided.",
   "status": "open",
   "commits": [],
-  "receipts": []
+  "receipts": [
+   "R1"
+  ]
  }
 ]

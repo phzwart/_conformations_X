@@ -1,0 +1,7 @@
+fr (0, 2, 3, 4, 5) Q0_K3 97s {1: np.float64(0.9291)} warp coef (A rms) {1: []}
+fr (1, 2, 3, 4, 5) Q0_K3 102s {0: np.float64(1.0312)} warp coef (A rms) {0: []}
+fr (0, 1, 3, 4, 5) Q0_K3 102s {2: np.float64(0.2682)} warp coef (A rms) {2: []}
+fr (0, 1, 2, 4, 5) Q0_K3 104s {3: np.float64(0.4419)} warp coef (A rms) {3: []}
+fr (0, 1, 2, 3, 5) Q0_K3 115s {4: np.float64(0.3926)} warp coef (A rms) {4: []}
+fr (0, 1, 2, 3, 4) Q0_K3 111s {5: np.float64(0.5898)} warp coef (A rms) {5: []}
+DONE

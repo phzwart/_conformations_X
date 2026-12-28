@@ -14,3 +14,17 @@ Started from `main`. Checked nine statements numerically (`checks.py` in this fo
 Added the appendix. Commit f1bea5e (F1). Changed the model to density carried by the displacement. Recorded F2 and F3, not edited.
 ### agent, last step
 Moved the new references up in the file so that this branch merges with the open review branch of 23 December (F1).
+### 22:43 author
+Agreed to the joint fit and the mutants.
+### 23:11 author
+"Can we do a ppca series with these movement modes and warps?"
+### 23:17 author
+"The movement stretch and warp should be a series as well, so that we have both components when we have a load of crystals".
+### 23:18 author
+Noted that this also takes up cell differences and changes in sampling reciprocal space.
+### 23:44 author
+Asked whether rotations share a fixed point, and for a picture of how the fields change the structure.
+### 23:52 author
+"Finish the analyses and add it to the notes / supplement for the paper. This is all valuable info and we need it to incorporate this into the outline we have to draft".
+### 01:34 agent
+Added the two-series theory (b4f4db6, F4), the cyclophilin A appendix (9cc0e3e, F5) and the text on the joint fit (cef65b8, F3). Recorded F6, not edited.

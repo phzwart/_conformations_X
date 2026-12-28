@@ -1,0 +1,31 @@
+6BTA mutated residues taken out: [(96, 20.6), (113, 19.4), (95, 15.9), (97, 14.9), (112, 14.7), (114, 14.1), (94, 10.2), (62, 9.0), (111, 8.7), (115, 8.7), (98, 8.6), (63, 8.4), (61, 7.8), (92, 5.5)]
+   single windows, centre residue: [(95, 20.1), (96, 21.4), (97, 17.8), (98, 23.9), (99, 19.0), (100, 21.9), (101, 3.1)] [(110, -0.5), (111, 4.1), (112, 21.6), (113, 18.1), (114, 56.2), (115, 48.3), (116, 53.6), (117, 1.1), (118, -0.5)]
+5WC7 mutated residues taken out: [(113, 20.4), (112, 15.7), (96, 15.6), (114, 15.3), (95, 14.1), (94, 10.2), (111, 9.9), (97, 9.3), (115, 9.3), (62, 8.9), (63, 8.7), (61, 7.6), (93, 6.6), (92, 5.8)]
+   single windows, centre residue: [(95, 17.5), (96, 27.4), (97, 20.0), (98, 28.3), (99, 20.6), (100, 24.4), (101, 5.0)] [(110, 1.1), (111, 4.6), (112, 21.4), (113, 18.0), (114, 56.3), (115, 49.1), (116, 53.1), (117, 1.2), (118, 0.4)]
+3K0N max 2.8 at 98
+5F66 max 2.8 at 98
+5KUZ max 3.8 at 142
+6U5C max 4.0 at 35
+6U5D max 2.2 at 22
+6U5E max 5.8 at 157
+6BTA moved chain 1 max 1.2
+5WC7 moved chain 1 max 1.6
+6BTA moved chain 2 max 22.2
+5WC7 moved chain 2 max 19.8
+6BTA moved chain 3 max 8.9
+5WC7 moved chain 3 max 8.9
+6BTA moved chain 4 max 4.1
+5WC7 moved chain 4 max 4.5
+6BTA moved chain 5 max 3.8
+5WC7 moved chain 5 max 4.3
+6BTA moved chain 6 max 15.6
+5WC7 moved chain 6 max 16.0
+6BTA moved chain 7 max 1.4
+5WC7 moved chain 7 max 1.3
+6BTA moved chain 8 max 2.4
+5WC7 moved chain 8 max 2.3
+6BTA moved chain 9 max 5.8
+5WC7 moved chain 9 max 4.2
+6BTA moved chain 10 max 7.8
+5WC7 moved chain 10 max 7.1
+DONE
