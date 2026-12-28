@@ -28,3 +28,9 @@ Asked whether rotations share a fixed point, and for a picture of how the fields
 "Finish the analyses and add it to the notes / supplement for the paper. This is all valuable info and we need it to incorporate this into the outline we have to draft".
 ### 01:34 agent
 Added the two-series theory (b4f4db6, F4), the cyclophilin A appendix (9cc0e3e, F5) and the text on the joint fit (cef65b8, F3). Recorded F6, not edited.
+### 05:46 author
+Noted that the mutant scan is seen from a difference map as well, and prefers to show this on native data first.
+### 05:48 author
+"if we can show collective motion that is plausible thats ok"
+### agent
+Compared the native modes with normal modes and with ten other crystals, made ordinary difference maps, and found the Cys52 site. Commit 9660a18 (F7).

@@ -116,5 +116,25 @@
   "receipts": [
    "R1"
   ]
+ },
+ {
+  "id": "F7",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The example rested on the mutants, which an ordinary difference map shows as well, and gave no independent support for the shared motion of the native crystals. It also said that no residue changes between native crystals, while a difference map shows a site at Cys52 in 6U5E.",
+  "suggestion": "Lead with the native motion and test its plausibility; keep the mutants as control; state the Cys52 site and the blind spot of the window scan.",
+  "status": "edited",
+  "commits": [
+   "9660a18a5b3501420134e56eba6ff76d82963ee4"
+  ],
+  "receipts": [
+   "R37",
+   "R38",
+   "R39",
+   "R40",
+   "R41",
+   "R42"
+  ]
  }
 ]
