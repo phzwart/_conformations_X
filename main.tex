@@ -92,7 +92,7 @@ where $F_0$ comes from a fixed reference model with a shared ground-state correc
 \subsection{A low-rank model of Nsp3 macrodomain ground-state crystals}
 \label{sec:res_mac1}
 
-The ground-state set comprises \chk{34} DMSO-only soaks of Mac1 from a public fragment campaign \citep{gahbauer2023}, analysed to \chk{2.5}\,\AA\ against a single reference model, with about \chk{10\,000} reflections per crystal. The fit reported here uses the density part of the series; movement and stretch between these crystals remain to be separated. Only intensities and one reference model enter the fit, so the modelling choices that separate deposited models of the same crystals do not reach the series. \todo{Check that the coefficients do not separate the clusters of deposited models for these crystals.}
+The ground-state set comprises \chk{34} DMSO-only soaks of Mac1 from a public fragment campaign \citep{gahbauer2023}, analysed to \chk{2.5}\,\AA\ against a single reference model, with about \chk{10\,000} reflections per crystal. \Tabref{tab:mac1} sets the rank with the density part of the series alone; movement enters below, at 2.0\,\AA. Only intensities and one reference model enter the fit, so the modelling choices that separate deposited models of the same crystals do not reach the series. \todo{Check that the coefficients do not separate the clusters of deposited models for these crystals.}
 
 \begin{table}[t]
 \caption{Low-rank model of the Mac1 ground-state crystals. Gain in log-likelihood per observation over the ground state alone ($K=0$).}
@@ -116,12 +116,16 @@ A rank of three is supported on both held-out partitions; a rank of eight overfi
 
 \begin{figure}[t]
 \centering
-\figplaceholder{4.2cm}{Figure 2. (a) Difference maps of the three components and the series standard deviation, contoured on the reference model near the regions of largest variation. (b) Per-residue series standard deviation along the chain for both molecules of the asymmetric unit, with refined $B$ factors and residues modelled in alternative conformations marked. (c) Coefficients of the 34 held-out crystals on components 1 and 2.}
-\caption{The Mac1 series in real space. \todo{Generate panels.}}
+\includegraphics[width=0.86\linewidth]{figures/mac1_shared_axes.png}
+\caption{Shared movement in 34 Mac1 crystals. (a) Displacement along mode 1 for the two molecules of the asymmetric unit, at the rms coefficient of the series. (b) Share of each mode within the 20 lowest normal modes of an elastic network, one point per molecule, for the measured crystals and for simulated ones that carry only the fitted density changes or only the fitted movement; band, 95\% range of random smooth fields. (c) Three density components fitted without movement, rotated onto the two modes. (d) Coefficient of mode 1 against cell length $c$.}
 \label{fig:maps}
 \end{figure}
 
-\paragraph{Maps.} The series components, synthesised along the model phases, are shown in \Figref{fig:maps}. \todo{Describe localisation: which residues, whether variation follows $B$ factors or departs from them, and overlap with deposited alternative conformations. Preliminary maps suggest the region B98--106 and the A129--A134 loop; check before writing.} Because each map comes from intensities alone, a region of high series variance with low refined $B$ factors indicates variation that per-crystal refinement absorbed elsewhere.
+\paragraph{Movement shared by the crystals.} The full series separates how the molecule moves from how its density changes. With 28 or 29 crystals to learn from, two smooth modes improve the prediction of all 34 held-out crystals, by 0.0174 per reflection beyond rigid motion and stretch, while random smooth fields add nothing (0.0000, 14 of 34; \Tabref{tab:mac1_layers}). The displacements are small, 0.005 and 0.004\,\AA\ rms, and reproducible: modes from the six folds overlap with those from all crystals by 0.96 to 1.00. Between 22 and 39\% of each mode lies within the 20 lowest normal modes of the fold, against 4 to 16\% for 95\% of random smooth fields (\Figref{fig:maps}b), so the motion is plausible for this protein. The two molecules of the asymmetric unit move differently ($r = 0.08$ and 0.06, $p = 0.26$ and 0.37), and mode 1 follows cell length $c$ ($r = -0.73$), which points to an influence of packing.
+
+\paragraph{Density and movement change together.} The density components found without movement carry this motion. Their coefficients place the crystals along the same directions as the two modes (principal cosines 1.00 and at least 0.99 in every fold; \Figref{fig:maps}c), and 27 to 35\% of the variance of each component lies within movement. Simulations tell the two apart: crystals that differ in density alone yield no such modes, and crystals that differ in movement alone leave no density components (\Appref{app:mac1}). Both changes are therefore present, and they accompany each other. For prediction alone the gain is modest. Movement with three density components exceeds three density components in 29 of 34 crystals, by 0.0210 per reflection, and matches five (14 of 34); its value lies in assigning part of the variation to a displacement of the molecule.
+
+\paragraph{Maps.} Beside movement, the density components concentrate at few places in the protein. The strongest run of peaks is the loop B99--B106, followed by B131--B133 and the surroundings of A105--A107; 317 of 336 residues carry no peak above five standard deviations. Averaged over volume, protein and solvent vary alike. Because each map comes from intensities alone, a region of high series variance with low refined $B$ factors indicates variation that per-crystal refinement absorbed elsewhere.
 
 \paragraph{Perturbed crystals read against the series.} Twelve fragment-bound crystals from the same campaign are fitted as held-out crystals against the low-rank model of the ground-state crystals, with a site occupancy at each deposited ligand pose. Every hit gives a site likelihood ratio of \chk{205--780}, against a maximum of \chk{6.9} over the 34 held-out ground-state crystals; fitted occupancies rank the hits in the order of their deposited values (Spearman \chk{0.96}) at about \chk{0.40} of the deposited occupancy (\Appref{app:hits}). The low-rank model of the ground-state crystals therefore provides a calibrated reference for perturbations as small as \chk{0.05} occupancy.
 
@@ -135,7 +139,7 @@ A second collection of more than 1400 crystals of the SARS-CoV-2 main protease \
 
 Crystal series offer many measurements of one molecule under controlled perturbations, and their value depends on counting the evidence correctly. Refined models are coupled by restraints and by shared protocols, so the spread of a model population and its apparent significance report how the models were made. Intensities of separate crystals stay independent, and their measurement errors supply a reference for noise; on that side, dependence between crystals can be modelled and tested. The low-rank likelihood is one such model, and map-based decompositions or multi-crystal refinement with explicit coupling are others to compare against it. Models re-enter at the second step: a generative ensemble, or a hypothesis from simulation, is expressed in structure-factor space and judged by the support it gains in the data. For a generative model such as BioEmu \citep{lewis2025}, samples for the protein sequence would be placed in the crystal, converted to structure factors with the bulk-solvent model of the reference, and reduced to their leading components; held fixed as a basis, these components would be scored by the likelihood gain on held-out crystals, against the learned series and a random basis of the same rank. Lattice contacts constrain the crystal and such models sample a solution ensemble, so agreement is expected where the crystal leaves the protein free. Joint refinement across crystals, with an anchor model refined against all data and only perturbative components free to vary, would carry the same order of work into model building.
 
-The approach has limits. A stretch of the molecule and an error in the recorded cell constants give the same signal, so the two are told apart by external knowledge of the cell. Evidence for a collective motion therefore rests on prediction of crystals left out and on agreement with what the fold permits. The series is linear in structure factors, so large changes need several components; the distribution of coefficients over many crystals is the natural place to learn the manifold they occupy. Fitted occupancies are biased low, site tests need a pose, and results so far cover one perturbed system.
+The approach has limits. A stretch of the molecule and an error in the recorded cell constants give the same signal, so the two are told apart by external knowledge of the cell. Evidence for a collective motion therefore rests on prediction of crystals left out and on agreement with what the fold permits. The series is linear in structure factors, so large changes need several components; the distribution of coefficients over many crystals is the natural place to learn the manifold they occupy. Fitted occupancies are biased low, site tests need a pose, and results so far cover one perturbed system. In Mac1, movement and density vary along the same directions between crystals, so their common cause, with cell length and overall $B$ as candidates, has to be sought in series where these are controlled.
 
 \section*{Reproducibility statement}
 All data are public (\citealp{gahbauer2023}; \citealp{lane_mpro}). The software provides intensity-likelihood evaluation with per-crystal nuisance fitting, estimation of the low-rank series with random coefficients, jackknife basis-uncertainty modes, cross-fitting over crystal folds and reflection partitions, real-space synthesis of components, site likelihood-ratio tests with empirical nulls, and conversion of external structural ensembles into fixed bases. Code will be released with the de-anonymised version.
@@ -413,6 +417,45 @@ Two controls bear on this reading. The atom changes of S99T and C115S, added alo
 
 \textbf{Limits.} Six crystals from four studies differ in temperature, cell, source and dose at once, so the cause of the shared displacement within this series stays open. The modes are estimated about an atomic model, and waters, solvent and unmodelled conformations keep their positions. Windows, difference maps and the mutant scan rest on an earlier staged removal of strain and smooth displacement, before the errors of the crystals were estimated from the marginal likelihood; the shared modes of the two fits overlap by 0.96. The windows of the wild-type series used one field of 15\,\AA\ correlation length. The joint covariance of displacement and density coefficients asks for a longer series.
 
+\section{Movement in the Mac1 crystals}
+\label{app:mac1}
+
+A longer series allows shared movement and shared density to be estimated side by side. The 34 ground-state crystals of \Secref{sec:res_mac1} are fitted to 2.0\,\AA\ (20\,979 reflections) with the model of \Appref{app:warp}. One reference model serves all crystals. Rigid motion, strain and the smooth field are separate for the two molecules of the asymmetric unit; the field has a prior amplitude of 0.03\,\AA\ and a correlation length of 4\,\AA. Modes, components and common structure come from the crystals outside a fold. For a held-out crystal the coefficients are fitted on half of its reflections and scored on the other half with the full intensity likelihood, and the halves then change roles.
+
+\begin{table}[h]
+\caption{Gain per reflection on held-out Mac1 crystals, over 34 crystals in six folds, at 2.0\,\AA.}
+\label{tab:mac1_layers}
+\centering
+\small
+\begin{tabular}{p{6.6cm}ccc}
+\toprule
+Layer & Mean gain & Median gain & Crystals improved \\
+\midrule
+Rigid motion, over scale and $B$ & 0.0493 & 0.0436 & 34/34 \\
+Uniform strain, added & 0.0217 & 0.0175 & 34/34 \\
+Two smooth modes, added to strain & 0.0174 & 0.0147 & 34/34 \\
+Four smooth modes, added to strain & 0.0209 & 0.0191 & 34/34 \\
+Four random smooth fields, added to strain & 0.0000 & 0.0000 & 14/34 \\
+Three density components, added to four modes & 0.2290 & 0.1874 & 34/34 \\
+Four modes, added to strain and three components & 0.0352 & 0.0275 & 34/34 \\
+\midrule
+Three components without movement, over scale and $B$ & 0.3042 & 0.2667 & 34/34 \\
+Movement and three components, against three alone & 0.0210 & 0.0178 & 29/34 \\
+Movement and three components, against five alone & 0.0017 & $-0.0046$ & 14/34 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Cell constants.} Stretch and an error of the recorded cell enter the intensities alike, and this series shows it. Started at constant Cartesian shape in each recorded cell, both molecules acquire a strain along $a$ and $b$ that matches the difference in cell length with a slope of 0.95 to 1.00, and 0.52 to 0.56 along $c$. A protein that follows its lattice completely along two axes is less likely than an error in the recorded lengths. The results reported here therefore start from constant fractional coordinates, where the slope along $a$ and $b$ falls to between $-0.03$ and 0.02 and that along $c$ to $-0.39$ and $-0.43$. The modes barely depend on this choice: the overlap is 0.94 and the coefficients correlate at 0.999.
+
+\textbf{Shared modes.} The first two modes hold 34 and 23\% of the variance of the smooth field, and the third 9\%. Their rms displacements over the crystals are 0.0053 and 0.0044\,\AA, with largest values of 0.009 and 0.015\,\AA. The largest displacements of mode 1 are at residues 3, 4, 28, 101 and 102 of molecule A and 1, 9, 70, 71, 76, 90, 101--103 and 106 of molecule B. Mode 1 correlates with cell length $c$ ($r = -0.73$) and with overall $B$ (0.73), and shows no relation to signal-to-noise ratio ($-0.05$). Two crystals define much of mode 2; it correlates with overall $B$ ($-0.62$) and shows no relation to $c$ (0.11). Neither mode follows cell length $a$ ($-0.10$ and $-0.06$).
+
+\textbf{Simulated controls.} Two sets of 34 crystals were simulated with the fitted errors of the measured ones and passed through the same fit. One carries only the density changes, the other only the movement. With density alone, the leading smooth modes hold 8 and 6\% of the field, overlap with the measured pair by 0.01, and lie within the normal modes by at most 0.07. With movement alone, the pair is recovered (0.97), and the density components beside it have one hundredth of the variance found in the measured crystals. Agreement between the molecules on how the crystals are arranged carries no weight as evidence of movement, since the density simulation also produces it for the first direction (0.92).
+
+\textbf{Density beside movement.} Including movement lowers the variance of the density components by 34\%. The three components that remain hold 52 peaks above five standard deviations; maps with random signs reach 5.2 at most. In molecule B they lie nearest to residues 2, 30, 42, 99, 100, 102, 103, 104, 106, 131, 132, 133, 139, 160 and 163, and in molecule A to residues 3, 105, 107 and 150. The other 317 residues have none. The strongest peak near A107 is 3.6\,\AA\ from the nearest atom. About half of the peaks, 27 of 52, sit nearest to water positions, and the variance per volume in protein, first hydration layer and bulk differs from the cell average by at most 15\%.
+
+\textbf{Limits.} Waters keep their positions in the model, so a water that travels with the protein appears as density. Movement and density share the crystal directions, which leaves the cause open: cell length, hydration and dose may all vary together. The analysis stops at 2.0\,\AA, where the displacements remain far below the resolution and are measured through many atoms at once.
+
 \section{Ligand-bound crystals}
 \label{app:hits}
 
@@ -437,7 +480,7 @@ A planted-ligand experiment on held-out ground-state crystals gives a minimum li
 \section{Data}
 \label{app:data}
 
-\textbf{Mac1.} \chk{34} DMSO-only soaks and \chk{12} fragment-bound crystals with deposited poses and occupancies \citep{gahbauer2023}, from the associated deposit (Zenodo, doi:10.5281/zenodo.6974665); resolution limit \chk{2.5}\,\AA; reference model \todo{PDB ID}; six crystal folds; two random partitions of 10\% held-out reflections.
+\textbf{Mac1.} \chk{34} DMSO-only soaks and \chk{12} fragment-bound crystals with deposited poses and occupancies \citep{gahbauer2023}, from the associated deposit (Zenodo, doi:10.5281/zenodo.6974665); resolution limit \chk{2.5}\,\AA\ for the density series and 2.0\,\AA\ for the series with movement; reference model \todo{PDB ID}; six crystal folds; two random partitions of 10\% held-out reflections.
 
 \textbf{Deposited Mac1 models.} Entries were collected from RCSB PDB by full-text searches for the macrodomain restricted to the SARS-CoV-2 replicase polyprotein (UniProt P0DTD1) and X-ray diffraction, which returned 1302 entries (searched 19 December 2026); 1187 are in space group $P4_3$. For each entry, a residue of chain A scores one when any of its atoms carries an alternative-location label; residues 5 to 169, present in at least 90\% of entries, form a profile of 165 values. The share of variance of the centred profile matrix explained by a label is one minus the within-group sum of squares over the total; levels with fewer than ten entries are left out, and the null is 200 permutations of the label. Clusters are found by Ward linkage of the profiles; the silhouette at two groups is 0.55, against 0.003 for profiles shuffled per residue. The effective rank is the participation ratio of the singular-value spectrum. PDB-REDO final models \citep{joosten2014} exist for all 1187 entries and are processed identically. The two groups explain 10\% of the variance of per-residue $B$ factors relative to each entry's mean.
 
