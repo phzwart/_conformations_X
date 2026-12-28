@@ -1,0 +1,17 @@
+rigid              over none               [0.0168, 0.0236, 0.0317, 0.0072, 0.0079, 0.0091] mean 0.0161 6 of 6
+stretch            over rigid              [0.0412, 0.0328, 0.02, 0.0017, 0.0014, 0.01] mean 0.0178 6 of 6
+modes              over stretch            [0.0064, 0.009, 0.0036, 0.0043, 0.0017, 0.0037] mean 0.0048 6 of 6
+mode1              over stretch            [0.0, 0.0034, 0.0005, 0.0002, -0.0002, 0.0003] mean 0.0007 5 of 6
+random0            over stretch            [0.0002, 0.0009, -0.0002, 0.0, 0.0004, -0.0001] mean 0.0002 4 of 6
+random1            over stretch            [0.0, 0.0022, 0.0015, -0.0005, -0.0002, 0.0007] mean 0.0006 4 of 6
+random2            over stretch            [0.0002, 0.0001, 0.0006, -0.0001, 0.0, 0.0] mean 0.0001 5 of 6
+density1           over modes              [-0.0151, 0.0267, 0.0068, 0.001, 0.0051, 0.0016] mean 0.0043 5 of 6
+density1_no_modes  over stretch            [-0.0147, 0.0262, 0.007, 0.0029, 0.005, 0.0015] mean 0.0046 5 of 6
+density1           over density1_no_modes  [0.006, 0.0095, 0.0034, 0.0025, 0.0018, 0.0037] mean 0.0045 6 of 6
+density2           over modes              [-0.0024, 0.0062, 0.0093, -0.0001, 0.006, 0.0025] mean 0.0036 4 of 6
+0 errors [0.0038, 0.0152, 0.0005, 0.0012, 0.0049] density loadings [[0.51, -0.83, -0.0, 0.16, 0.16]] left-out coefficient [0.05, 0.06]
+1 errors [0.0031, 0.0136, 0.0003, 0.001, 0.0086] density loadings [[0.49, -0.28, 0.1, 0.4, -0.71]] left-out coefficient [-0.27, -0.26]
+2 errors [0.0041, 0.0039, 0.0005, 0.0009, 0.0073] density loadings [[0.44, -0.15, 0.18, 0.33, -0.8]] left-out coefficient [0.1, 0.08]
+3 errors [0.0038, 0.004, 0.0141, 0.0014, 0.007] density loadings [[0.49, -0.16, 0.2, 0.26, -0.79]] left-out coefficient [0.05, 0.05]
+4 errors [0.004, 0.0039, 0.0136, 0.0007, 0.0064] density loadings [[0.54, -0.08, 0.24, 0.09, -0.79]] left-out coefficient [0.28, 0.31]
+5 errors [0.0021, 0.0057, 0.0144, 0.0007, 0.0011] density loadings [[0.42, -0.03, 0.58, -0.41, -0.57]] left-out coefficient [-0.48, -0.48]
