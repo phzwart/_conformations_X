@@ -40,8 +40,10 @@
   "quote": "Unit-cell differences are absorbed by the per-crystal nuisance terms",
   "finding": "The Method still says that nuisance terms absorb cell differences, and nothing in the main text points to the new appendix.",
   "suggestion": "Add one sentence with a reference to the appendix once its results are in the paper.",
-  "status": "open",
-  "commits": [],
+  "status": "edited",
+  "commits": [
+   "d429a1fea164f6853a6d84c9d295b5dd76498926"
+  ],
   "receipts": [
    "R2"
   ]
@@ -111,8 +113,10 @@
   "quote": "separating the lattice sampling of the molecular transform from structural change is the main next step",
   "finding": "The appendix now writes this separation down and applies it to one series with nearly equal cells.",
   "suggestion": "Reword the sentence once the place of the example in the main text is decided.",
-  "status": "open",
-  "commits": [],
+  "status": "edited",
+  "commits": [
+   "36c4d8ac0fbf4a2eae540952c256e3cea9ee0253"
+  ],
   "receipts": [
    "R1"
   ]
@@ -135,6 +139,63 @@
    "R40",
    "R41",
    "R42"
+  ]
+ },
+ {
+  "id": "F8",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Crystal errors and common structure were estimated together, and the error of one crystal fell to nearly zero, so the common structure moved onto it. The layer table and the statement on separate coefficients rested on that fit.",
+  "suggestion": "Estimate the errors from the marginal likelihood, refit all layers, score with the full intensity likelihood.",
+  "status": "edited",
+  "commits": [
+   "fb2843e9536c3dc1a7a2f6e035fd5f97aab3aefc",
+   "c5f77e76bd4ef0f75c4463bae0b96dec1d58ef8a",
+   "f97d1d1db7469f0170911dc2998b33943d99e4ff"
+  ],
+  "receipts": [
+   "R45",
+   "R46",
+   "R47",
+   "R48",
+   "R49",
+   "R50",
+   "R51",
+   "R52"
+  ]
+ },
+ {
+  "id": "F9",
+  "severity": "major",
+  "where": "main.tex:81",
+  "quote": "",
+  "finding": "The Method held the density series alone, while the example rests on movement.",
+  "suggestion": "Write one series with two parts, movement and density.",
+  "status": "edited",
+  "commits": [
+   "d429a1fea164f6853a6d84c9d295b5dd76498926",
+   "7b49fc1f469686b3933037fb338297cd257987d7"
+  ],
+  "receipts": [
+   "R47"
+  ]
+ },
+ {
+  "id": "F10",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The four-atom example did not show the two-part series that the paper now uses.",
+  "suggestion": "Fit it to the four atoms, with the occupancy case as limit.",
+  "status": "edited",
+  "commits": [
+   "0aaf891fa60f4479efa7a128d55b229c25a99110",
+   "e84b019217bece6e94cf130fe5691c5009c9bee2"
+  ],
+  "receipts": [
+   "R43",
+   "R44"
   ]
  }
 ]

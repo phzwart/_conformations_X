@@ -34,3 +34,13 @@ Noted that the mutant scan is seen from a difference map as well, and prefers to
 "if we can show collective motion that is plausible thats ok"
 ### agent
 Compared the native modes with normal modes and with ten other crystals, made ordinary difference maps, and found the Cys52 site. Commit 9660a18 (F7).
+### 06:31 author
+"The goal here is to get to collective motion and explaining data across multiple crystals"
+### 06:40 author
+Asked whether the intensity target is used throughout. Some scores used a quadratic approximation; they were redone with the full likelihood.
+### 06:42 author
+"What we did now needs to be squared away with the 4 atom example as well."
+### 07:15 author
+Agreed to three steps: estimate crystal errors properly and refit; put the two-part series into the four-atom example; rewrite Method, appendix and outline around shared motion.
+### 08:50 agent
+Done as F8, F9, F10, F6, F2. Found that the crystals resemble each other beyond movement, with no place in the molecule; source open.
