@@ -195,7 +195,7 @@ In the spiked covariance model with $p$ variables, $n$ samples and unit noise va
 \section{Displacement fields and local frames}
 \label{app:warp}
 
-A component of the series becomes informative about shape once displacements have been described. A shift, a rotation, a change of cell or a breathing motion of a few hundredths of an \aa ngstr\"om alters every reflection, by an amount that grows linearly with $1/d$ \citep{crick1956}, and a series fitted in structure-factor space records it as a component. This appendix extends the model of \Secref{sec:method} with a displacement field for each crystal, and reads the remaining variation in frames that travel with each stretch of the chain. Smooth deformation of a model into density has precedent in crystallography \citep{terwilliger2013}, and one density carried by a deformation per image underlies flexible refinement in cryo-EM \citep{punjani2023}. \todo{Results of this construction on a wild-type series go to the Results.}
+A component of the series becomes informative about shape once displacements have been described. A shift, a rotation, a change of cell or a breathing motion of a few hundredths of an \aa ngstr\"om alters every reflection, by an amount that grows linearly with $1/d$ \citep{crick1956}, and a series fitted in structure-factor space records it as a component. This appendix extends the model of \Secref{sec:method} with a displacement field for each crystal, and reads the remaining variation in frames that travel with each stretch of the chain. Smooth deformation of a model into density has precedent in crystallography \citep{terwilliger2013}, and one density carried by a deformation per image underlies flexible refinement in cryo-EM \citep{punjani2023}. \Appref{app:cypa} applies the construction to cyclophilin A.
 
 \textbf{Model.} Let $\rho_0$ be the density of the ground state, $t_1,\dots,t_K$ the real-space components, and $\vu_n(\vx)$ the displacement field of crystal $n$. Write $\vs$ for the reciprocal-lattice vector of reflection $\vh$ in the cell of crystal $n$. The model structure factor is
 $$
@@ -214,15 +214,27 @@ The operator $\mathcal{L}$ is the Fourier transform of $-\nabla\cdot(\rho_0\vu)$
 $$
 \vu_n(\vx) = \vd_n + \boldsymbol{\xi}_n \times (\vx - \bar{\vx}) + \mE_n(\vx - \bar{\vx}) + \vw_n(\vx),
 $$
-with $\bar{\vx}$ the centroid of the ground state and $\mE_n$ symmetric. The strain relates the molecule to its lattice. Let $\mO_n$ convert fractional to Cartesian coordinates in crystal $n$. A molecule of constant Cartesian shape has $\mE_n = \mathbf{0}$, and a molecule that follows the lattice has $\mE_n$ equal to the symmetric part of $\mO_n\mO_0^{-1} - \mI$. An error in the recorded cell constants produces the same tensor, so a strain that tracks the cell has two explanations, and the diffraction data of the series weigh them equally. The remainder takes a Gaussian-process prior \citep{rasmussen2006},
+with $\bar{\vx}$ the centroid of the ground state and $\mE_n$ symmetric. The centroid serves as origin for the rotation; another choice changes $\vd_n$ and leaves $\boldsymbol{\xi}_n$ as it is. The strain relates the molecule to its lattice. Let $\mO_n$ convert fractional to Cartesian coordinates in crystal $n$. A molecule of constant Cartesian shape has $\mE_n = \mathbf{0}$, and a molecule that follows the lattice has $\mE_n$ equal to the symmetric part of $\mO_n\mO_0^{-1} - \mI$. An error in the recorded cell constants produces the same tensor, so a strain that tracks the cell has two explanations, and the diffraction data of the series weigh them equally. The remainder takes a Gaussian-process prior \citep{rasmussen2006},
 $$
 \vw_n \sim \mathcal{GP}\bigl(\mathbf{0},\; \tau^2 \exp(-\lVert\vx - \vx'\rVert^2 / 2 r_{\mathrm{c}}^2)\, \mI\bigr),
 $$
-evaluated at the C$\alpha$ atoms and applied to each residue as a unit. The amplitude $\tau$ sets the size of the field and $r_{\mathrm{c}}$ its correlation length: a small $r_{\mathrm{c}}$ lets residues move freely, and a large one approaches a common translation. Motion shared by the series is written as
+evaluated at the C$\alpha$ atoms and applied to each residue as a unit. The amplitude $\tau$ sets the size of the field and $r_{\mathrm{c}}$ its correlation length: a small $r_{\mathrm{c}}$ lets residues move freely, and a large one approaches a common translation.
+
+\textbf{Cell differences.} Crystals with different cells sample the molecular transform at different points for the same $\vh$. With $\vs_n = \mO_n^{-\top}\vh$,
 $$
-\vw_n(\vx) = \sum_{j=1}^{Q} \alpha_{nj}\, \boldsymbol{\phi}_j(\vx),
+\vs_n\cdot\vx = \vs_0\cdot\bigl(\mO_0\mO_n^{-1}\vx\bigr),
 $$
-where the fields $\boldsymbol{\phi}_j$, evaluated at the atoms, are directions of coordinate displacement common to all crystals. The displacement modes are thus the smooth part of a coordinate series, and the $t_k$ hold what displacement leaves unexplained.
+so a change of sampling is itself a linear displacement field, of an amplitude known from the cell constants. It enters through $\vs_n$ in the model structure factor and costs no parameter. Packing enters as rigid motion of the molecule, and $\mE_n$ holds the stretch that remains. The fitted mean and the density components are tabulated on one common reciprocal lattice, which serves cells that agree to a fraction of a per cent. Larger differences, or several crystal forms, call for components held as densities within the molecular envelope and transformed at the $\vs_n$ of each crystal.
+
+\textbf{Two series.} Every part of the field takes the same form,
+$$
+\vu_n(\vx) = \sum_{j=1}^{12+Q} \alpha_{nj}\, \boldsymbol{\phi}_j(\vx) .
+$$
+Three translations, three rotations and six strains have a fixed shape; $Q$ smooth modes are learned from the crystals. Evaluated at the atoms, the $\boldsymbol{\phi}_j$ are directions of coordinate displacement common to the series, and the $t_k$ hold what displacement leaves unexplained. A crystal is thus described by two short lists of coefficients around one common structure, drawn from a single distribution,
+$$
+\begin{pmatrix} \boldsymbol{\alpha}_n \\ \va_n \end{pmatrix} \sim \mathcal{N}\!\left( \mathbf{0},\; \begin{pmatrix} \mPsi_{uu} & \mPsi_{ua} \\ \mPsi_{au} & \mPsi_{aa} \end{pmatrix} \right).
+$$
+The block $\mPsi_{uu}$ describes how motion, strain and smooth modes vary together, and $\mPsi_{ua}$ states whether changes of density accompany movement. With $\mPsi_{ua} = \mathbf{0}$ the two series are independent. A joint covariance of low rank gives components that carry both, with loading $\mathcal{L}[\boldsymbol{\phi}_k] + t_k$ and one coefficient per crystal. The modes are shared, so each further crystal adds only its coefficients, which can be regressed on temperature, cell or ligand. The off-diagonal block needs many crystals; a handful leaves it undetermined.
 
 \textbf{Linear form.} Let $z(\vh)$ be the common amplitude along the ground-state phase, on the normalised scale, and let $\ell'_n$ and $\ell''_n$ be the derivatives of $\log L_n(\vh)$ with respect to it (\Appref{app:likelihood}). One Newton step gives the deviation $y_n(\vh) = \ell'_n / W_n(\vh)$ with weight $W_n(\vh) = -\ell''_n$, held above a small positive floor. Stacked over reflections,
 $$
