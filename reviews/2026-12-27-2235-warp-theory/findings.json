@@ -115,7 +115,8 @@
   "suggestion": "Reword the sentence once the place of the example in the main text is decided.",
   "status": "edited",
   "commits": [
-   "36c4d8ac0fbf4a2eae540952c256e3cea9ee0253"
+   "36c4d8ac0fbf4a2eae540952c256e3cea9ee0253",
+   "6b9646b21ed0408fdf4503e481a15121694b0321"
   ],
   "receipts": [
    "R1"
@@ -191,7 +192,8 @@
   "status": "edited",
   "commits": [
    "0aaf891fa60f4479efa7a128d55b229c25a99110",
-   "e84b019217bece6e94cf130fe5691c5009c9bee2"
+   "e84b019217bece6e94cf130fe5691c5009c9bee2",
+   "6b9646b21ed0408fdf4503e481a15121694b0321"
   ],
   "receipts": [
    "R43",

@@ -44,3 +44,7 @@ Asked whether the intensity target is used throughout. Some scores used a quadra
 Agreed to three steps: estimate crystal errors properly and refit; put the two-part series into the four-atom example; rewrite Method, appendix and outline around shared motion.
 ### 08:50 agent
 Done as F8, F9, F10, F6, F2. Found that the crystals resemble each other beyond movement, with no place in the molecule; source open.
+### 10:31 author
+"for the 4 atom case, we had a clean case individual refinement looks like motion,. what happened"
+### agent
+The occupancy test had pushed the clean comparison aside. Passage, figure and Discussion changed; agreed at 10:32.

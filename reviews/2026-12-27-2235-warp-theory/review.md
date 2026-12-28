@@ -20,7 +20,7 @@ The theory developed in the session was written as a new appendix, "Displacement
 Movement predicts crystals left out in every layer: rigid motion with B, strain, and two shared smooth modes. The modes agree with the low normal modes of the fold and with the variation of ten other crystals; mode 1 follows temperature there. The crystals also resemble each other beyond movement, by about as much, and that part spreads evenly through the cell.
 
 ### Four atoms
-At 2.0 A an occupancy change of one atom lies to first order entirely within scale and displacement. Movement is assigned by convention there, and the text says so.
+Refined one by one, datasets of an unchanging structure show a shear in 20 of 20 replicates. Fitted together without restraints they show movement in 2 of 20, and in 20 of 20 when a shear is imposed. One sentence in the appendix records that an occupancy change of one atom is described as movement at 2.0 A.
 
 ### Receipt numbers
 The messages of commits 0aaf891, fb2843e and c5f77e7 name receipts one lower than their final numbers: R42 to R51 there are R43 to R52 here.
