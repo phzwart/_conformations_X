@@ -6,3 +6,7 @@
 On the levels of the Sobol hierarchy: "pick whatever you think is reasonable. Minimum one, maximum three."
 ### agent
 Chose three levels, 20, 14 and 10 A. Ran two draws and six splits, then the same fit from a common cell after the recorded cells were seen to lower the prediction. The paper was not edited.
+### 15:13 author
+Asked how the warp modes are localised, whether that matches anything known, and what the density maps show.
+### agent
+Tested both against random fields and random-sign maps, and against the three flexible loops named in the literature (F5).

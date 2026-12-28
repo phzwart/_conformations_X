@@ -50,5 +50,19 @@
   "receipts": [
    "R1"
   ]
+ },
+ {
+  "id": "F5",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The density components concentrate on the Lys102 and Ile131 loops of molecule B; the warp is spread over the molecule.",
+  "suggestion": "Use the published loops as the comparison that needs no ligand; add the P2(1) crystal form.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R5",
+   "R6"
+  ]
  }
 ]

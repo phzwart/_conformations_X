@@ -33,6 +33,22 @@ Gain per reflection on held-out crystals, mean, and number of crystals improved.
 
 Either everything in the crystal, solvent included, scales with the lattice along a and b, or the recorded lengths carry errors of this size. These data cannot tell the two apart. In both cases a rigid molecule in the recorded cell is a poor starting point for this series.
 
+## Where it sits
+
+**Warp.** Size of the two shared fields per residue, against 2000 random planes with the same variance per level. No residue and no window of five passes the 5% limit for searching the whole asymmetric unit (largest residue p = 0.10). The largest values are at the chain ends, B70 to B72, B90 and B101 to B103. The size follows the model B factor (rank r 0.61, random 0.33, p = 0.001), and packing contacts explain nothing beyond random (0.29 against 0.27). Of the ADP-ribose site, the phosphate loop and the glycine loop, none stands out in either molecule.
+
+**Density.** Power of the three components per residue, against 200 maps with random signs. Residues above the search limit, common cell: A3, A4, A105, B99, B100, B103 to B106, B132, B133. The recorded-cell fit gives nine of its eleven residues within the same stretches. The ADP-ribose site as a whole is at or below random (0.85 and 0.94 of the mean).
+
+**Against published flexibility.** Room-temperature work across crystal forms names three variable loops: Lys102, Ile131 and Phe156 (Correy et al. 2022, doi:10.1126/sciadv.abo5083, read in the preprint version). Windows of seven residues around them were tested.
+
+| Loop | Density, molecule A | Density, molecule B | Warp, molecule B |
+|---|---|---|---|
+| Lys102, 99-105 | 1.16 (p 0.010) | 1.77 (p < 0.005) | 1.54 (p 0.06) |
+| Ile131, 128-134 | 0.85 (p 1.0) | 1.35 (p < 0.005) | 1.17 (p 0.12) |
+| Phe156, 154-160 | 1.02 (p 0.31) | 1.03 (p 0.24) | 1.15 (p 0.16) |
+
+The density part finds two of the three loops in molecule B. The Phe156 loop is silent in both molecules. The warp has at most a weak preference for the loops in B (three together, p = 0.03, one of twelve tests).
+
 ## Limits
 
 - The variances of the 14 and 10 Å levels hardly moved from their starting value, so the data at 2.5 Å may not determine them.
