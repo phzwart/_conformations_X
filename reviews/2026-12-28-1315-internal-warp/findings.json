@@ -1,0 +1,46 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The shared modes come from one best warp per crystal, already smoothed by its prior, and the uncertainty of the warp is lost.",
+  "suggestion": "Integrate the warp out of each crystal's likelihood and estimate the modes with that uncertainty (note.md, sections 4 and 5).",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R3",
+   "R4",
+   "R6"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Displacements are expressed in the crystal frame, with derivatives from one cell, and the text gives strain a lattice reading.",
+  "suggestion": "Write stretch and warp in internal coordinates and carry them out by rotation and translation; keep the cell as a check (sections 1 and 7).",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R1",
+   "R2",
+   "R5",
+   "R6"
+  ]
+ },
+ {
+  "id": "F3",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "The warp needs a series of components that is orthogonal and free of restraints.",
+  "suggestion": "Use the eigenvectors of a distance-only moving average over the atoms, orthogonal to rigid motion and stretch (section 2).",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R6"
+  ]
+ }
+]
