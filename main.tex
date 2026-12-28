@@ -320,12 +320,12 @@ and a block of high $\kappa_{ij}$ marks residues whose changes follow one patter
 \section{Worked example: cyclophilin A}
 \label{app:cypa}
 
-A small series with known perturbations shows what each layer of \Appref{app:warp} contributes. Six crystals of wild-type cyclophilin A (CypA), measured between 273 and 291\,K in one lattice, define the series; two mutants measured at 273\,K are read against it (\Appref{app:data}). One atomic model, the major conformation of entry 3K0N, serves every crystal, and 20\,266 reflections to 1.7\,\AA\ seen in all six enter the fit. Every gain below is a log-likelihood per reflection on data that had no part in the estimate: modes, maps and mean come from five crystals, the coefficients of the sixth are fitted on half of its reflections and scored on the other half, and the two halves then change roles.
+A small series with known perturbations shows what each layer of \Appref{app:warp} contributes. Six crystals of wild-type cyclophilin A (CypA), measured between 273 and 291\,K in one lattice, define the series; two mutants measured at 273\,K are read against it (\Appref{app:data}). One atomic model, the major conformation of entry 3K0N, serves every crystal, and 20\,266 reflections to 1.7\,\AA\ seen in all six enter the fit. Every gain below is a log-likelihood per reflection on data that had no part in the estimate: modes, components and common structure come from five crystals, the coefficients of the sixth are fitted on half of its reflections and scored on the other half, and the two halves then change roles.
 
-\textbf{Layers of the model.} Uniform strain and smooth displacement each improve the prediction of a crystal left out (\Tabref{tab:cypa_layers}). With the mean held fixed, two smooth modes learned from five crystals gain 0.0043 per reflection on the sixth, and two random smooth fields gain at most 0.0006 in any of four draws. Density maps carry the larger share, and the two series add to each other: in the joint fit the modes contribute a further 0.0063 beside two maps and 0.0076 beside three. A shared coefficient for displacement and density is the more economical model; separate coefficients predict better in all six crystals. Refining the mean for additional rounds lowers the score of the crystal left out by 0.005, so models are compared after equal numbers of rounds.
+\textbf{Layers of the model.} Movement is the part of the series that can be read as structure (\Tabref{tab:cypa_layers}). Rigid motion with $B$, uniform strain and two smooth modes each improve the prediction of the crystal left out, in all six cases, by 0.0387 per reflection together. The two smooth modes, learned from five crystals, contribute 0.0048; two random smooth fields contribute at most 0.0006 on average in any of three draws. The modes act as a pair: the leading one alone gains 0.0007.
 
 \begin{table}[h]
-\caption{Gain per reflection on the wild-type crystal left out, mean over six crystals. Rows within a block share a reference: rigid motion, scale and $B$ for the first row, and the same model with strain for all others.}
+\caption{Gain per reflection on the wild-type crystal left out, mean over six crystals. The first three layers are added in order; every other row is added to those three, unless stated. Crystal errors are estimated from the marginal likelihood, and all scores use the full intensity likelihood.}
 \label{tab:cypa_layers}
 \centering
 \small
@@ -333,31 +333,31 @@ A small series with known perturbations shows what each layer of \Appref{app:war
 \toprule
 Layer & Gain & Crystals improved \\
 \midrule
-\multicolumn{3}{l}{\emph{Mean fixed}} \\
-Uniform strain & 0.0167 & 6 of 6 \\
-Two smooth modes & 0.0043 & 5 of 6 \\
-Two random smooth fields, four draws & 0.0001 to 0.0006 & \\
+\multicolumn{3}{l}{\emph{Movement}} \\
+Rigid motion and $B$, over scale alone & 0.0161 & 6 of 6 \\
+Uniform strain & 0.0178 & 6 of 6 \\
+Two smooth modes & 0.0048 & 6 of 6 \\
+\quad two random smooth fields in their place, three draws & 0.0001 to 0.0006 & \\
 \midrule
-\multicolumn{3}{l}{\emph{Mean fixed, loadings from the linear form}} \\
-Two components, displacement only & 0.0054 & 5 of 6 \\
-Two components, density only & 0.0074 & 5 of 6 \\
-Displacement and density, shared coefficients & 0.0078 & 6 of 6 \\
-Displacement and density, separate coefficients & 0.0107 & 6 of 6 \\
+\multicolumn{3}{l}{\emph{Density}} \\
+One component, shared by the five crystals & 0.0043 & 5 of 6 \\
+Two components & 0.0036 & 4 of 6 \\
+Deviations of the five crystals as components & 0.0439 & 6 of 6 \\
 \midrule
-\multicolumn{3}{l}{\emph{Joint fit}} \\
-Two smooth modes & 0.0038 & 5 of 6 \\
-Two maps & 0.0242 & 5 of 6 \\
-Two smooth modes and two maps & 0.0304 & 5 of 6 \\
-Three maps & 0.0433 & 6 of 6 \\
-Two smooth modes and three maps & 0.0509 & 6 of 6 \\
+\multicolumn{3}{l}{\emph{The same deviations, cut by distance to the protein (molecule in place / placed at random)}} \\
+Within 1.6\,\AA & 0.0164 / 0.0153 & \\
+1.6 to 3.5\,\AA & 0.0213 / 0.0201 & \\
+Beyond 3.5\,\AA & 0.0192 / 0.0220 & \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Motion and strain.} Relative to the average crystal, the molecules shift by 0.01 to 0.05\,\AA\ and turn by 0.06 to 0.20\,$^\circ$ (\Tabref{tab:cypa_crystals}). Each crystal turns about an axis of its own. The point that moves least across the series still moves by 0.029\,\AA\ rms, against 0.031\,\AA\ for the centroid, and dealing the shifts to the wrong crystals does as well ($p = 0.73$), so a common pivot finds no support. The fitted strain follows the cell constants with a correlation of 0.67 and a slope of 0.44 over the three axes. The molecule may take up part of the lattice change, or the recorded cells may carry errors of this size.
+\textbf{What movement leaves.} The crystals resemble each other beyond movement. When the deviation of each of the five crystals from the common structure is offered as a component, the sixth is predicted better in all cases, by 0.0439 per reflection, as much as by all of the movement. A single shared component captures little of this, because the resemblance is between particular crystals: 6U5C and 6U5D, from one study, lean on each other with weights of 0.40 and 0.74. The resemblance has no place in the molecule. Cut in real space, the part within 1.6\,\AA\ of the protein gains 0.0164, against 0.0153 for the same cut around a molecule placed at random in the cell, and the gain of each region follows its volume. A change of the protein would gather at its atoms. Errors shared by measurements of one kind, or weights that favour some crystals in the common structure, spread evenly through the cell and are the more likely source; the two are left open here. The density part is thus kept as a description of what the crystals share, and no change of the protein is read from it.
+
+\textbf{Motion and strain.} Relative to the average crystal, the molecules shift by 0.01 to 0.05\,\AA\ and turn by 0.06 to 0.20\,$^\circ$ (\Tabref{tab:cypa_crystals}). Each crystal turns about an axis of its own. The point that moves least across the series still moves by 0.029\,\AA\ rms, against 0.031\,\AA\ for the centroid, and dealing the shifts to the wrong crystals does as well ($p = 0.73$), so a common pivot finds no support. The fitted strain follows the cell constants with a correlation of 0.75 and a slope of 0.55 over the three axes. The molecule may take up part of the lattice change, or the recorded cells may carry errors of this size.
 
 \begin{table}[h]
-\caption{Coefficients of the displacement series, in absolute size. Strain and smooth modes are rms displacements over the C$\alpha$ atoms, from the part that repeats in both halves of the reflections; modes are ordered by variance over all six crystals. $\Delta B$ is relative to the series average.}
+\caption{Coefficients of the displacement series, in absolute size. Strain and smooth modes are rms displacements over the C$\alpha$ atoms, from the fit of all six crystals; modes are ordered by variance. $\Delta B$ is relative to the series average.}
 \label{tab:cypa_crystals}
 \centering
 \small
@@ -366,17 +366,17 @@ Two smooth modes and three maps & 0.0509 & 6 of 6 \\
  & $T$ & Shift & Turn & $\Delta B$ & Strain & Mode 1 & Mode 2 & Mode 3 \\
 Entry & (K) & (\AA) & ($^\circ$) & (\AA$^2$) & \multicolumn{4}{c}{($10^{-3}$\,\AA)} \\
 \midrule
-3K0N & 288 & 0.014 & 0.10 & $+0.5$ & 12.9 & 1.2 & 2.9 & 0.2 \\
-5F66 & 273 & 0.049 & 0.06 & $-2.7$ & 11.7 & 4.4 & 1.5 & 3.8 \\
-5KUZ & 278 & 0.037 & 0.06 & $-1.6$ & 18.5 & 10.0 & 0.3 & 1.5 \\
-6U5C & 291 & 0.011 & 0.07 & $+0.1$ & 5.2 & 0.0 & 4.3 & 3.3 \\
-6U5D & 291 & 0.022 & 0.09 & $-0.2$ & 5.8 & 3.0 & 2.3 & 0.0 \\
-6U5E & 291 & 0.033 & 0.20 & $+4.0$ & 12.3 & 1.1 & 7.8 & 2.4 \\
+3K0N & 288 & 0.014 & 0.10 & $+0.5$ & 15.4 & 0.1 & 5.8 & 0.3 \\
+5F66 & 273 & 0.049 & 0.06 & $-2.7$ & 14.8 & 8.7 & 2.9 & 5.5 \\
+5KUZ & 278 & 0.037 & 0.06 & $-1.6$ & 21.2 & 13.2 & 4.9 & 2.4 \\
+6U5C & 291 & 0.011 & 0.07 & $+0.1$ & 6.0 & 1.9 & 6.2 & 3.2 \\
+6U5D & 291 & 0.022 & 0.09 & $-0.2$ & 5.7 & 2.3 & 4.8 & 0.0 \\
+6U5E & 291 & 0.033 & 0.20 & $+4.0$ & 12.9 & 4.2 & 8.9 & 5.1 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{Smooth modes.} The field that remains after strain has a correlation length of 7 to 10\,\AA\ and an amplitude below 0.013\,\AA, as rms over the crystals. Four copies of the chain placed at random in the cell gain nothing from such a field. The leading mode moves residues 41--46 and 103--107 apart by 0.031\,\AA, at its size in 5KUZ; the second moves residues 13--15 and 68--74 apart by 0.026\,\AA, at its size in 6U5E (\Figref{fig:cypa_modes}a, b). These pairs of segments are 19 and 15\,\AA\ apart. Displacements this small become measurable because each mode is estimated from many atoms that move together.
+\textbf{Smooth modes.} The field that remains after strain has a correlation length of 7 to 10\,\AA\ and an rms amplitude of 0.007 to 0.014\,\AA\ per crystal, 80\% of its variance in two modes. Four copies of the chain placed at random in the cell gain nothing from such a field. The leading mode moves residues 41--46 and 103--107 apart by 0.039\,\AA, at its size in 5KUZ; the second moves residues 13--15 and 68--74 apart by 0.026\,\AA, at its size in 6U5E (\Figref{fig:cypa_modes}a, b). These pairs of segments are 19 and 15\,\AA\ apart. Displacements this small become measurable because each mode is estimated from many atoms that move together.
 
 \begin{figure}[h]
 \centering
@@ -385,9 +385,9 @@ Entry & (K) & (\AA) & ($^\circ$) & (\AA$^2$) & \multicolumn{4}{c}{($10^{-3}$\,\A
 \label{fig:cypa_modes}
 \end{figure}
 
-\textbf{Plausibility of the shared motion.} Two comparisons use information that had no part in finding the modes. The first is with the normal modes of the fold. An elastic network on the C$\alpha$ atoms \citep{tirion1996,atilgan2001}, which knows the shape of the protein and nothing of the data, orders motions by their cost, and the lowest modes often describe observed conformational changes \citep{tama2001}. The 20 lowest modes hold 0.45 of the two shared modes, against a mean of 0.23 and a largest value of 0.41 in 2000 pairs of random smooth fields with the same correlation length (\Figref{fig:cypa_modes}c). Six versions of the network, with contacts to 10, 13 or 15\,\AA\ and with or without the crystal neighbours, give 0.39 to 0.51 against 0.19 to 0.24. Mode 1 carries most of the agreement; mode 2 alone exceeds random fields in some of the versions.
+\textbf{Plausibility of the shared motion.} Two comparisons use information that had no part in finding the modes. The first is with the normal modes of the fold. An elastic network on the C$\alpha$ atoms \citep{tirion1996,atilgan2001}, which knows the shape of the protein and nothing of the data, orders motions by their cost, and the lowest modes often describe observed conformational changes \citep{tama2001}. The 20 lowest modes hold 0.43 of the two shared modes, against a mean of 0.23 and a largest value of 0.41 in 2000 pairs of random smooth fields with the same correlation length (\Figref{fig:cypa_modes}c). Six versions of the network, with contacts to 10, 13 or 15\,\AA\ and with or without the crystal neighbours, give 0.37 to 0.51 against 0.19 to 0.24. Mode 1 carries most of the agreement; mode 2 alone exceeds random fields in some of the versions.
 
-The second comparison is with ten crystals measured between 100 and 310\,K \citep{keedy2015}, refined independently and absent from the series. Their C$\alpha$ coordinates vary along mode 1 five times as much as along a random smooth field, and along mode 2 eleven times as much ($p = 0.01$ and $p < 0.001$). Both positions rise with temperature, and along mode 2 the three crystals below 200\,K separate from the seven above (\Figref{fig:cypa_modes}d). Many directions in these coordinates follow temperature, so the evidence rests on the amount of variation along the modes. Together the comparisons support a collective motion that the fold permits and that other crystals of the protein show as well.
+The second comparison is with ten crystals measured between 100 and 310\,K \citep{keedy2015}, refined independently and absent from the series. Their C$\alpha$ coordinates vary along mode 1 nine times as much as along a random smooth field, and along mode 2 eleven times as much ($p < 0.001$ for both). The position along mode 1 rises with temperature (rank correlation 0.95), and along mode 2 the three crystals below 200\,K separate from the seven above (\Figref{fig:cypa_modes}d). Many directions in these coordinates follow temperature, so the evidence rests on the amount of variation along the modes. The coordinates come from restrained refinement, which favours soft directions as well (\Figref{fig:approach}); a fit of the modes to the intensities of these crystals would remove that reservation. Together the comparisons support a collective motion that the fold permits and that other crystals of the protein show as well.
 
 \textbf{Shape within local windows.} With displacement removed, windows of three residues are scored for changes of shape across the six crystals. The threshold is the largest score of ten chains placed at random, 3.6. No residue passes it; the highest score is 3.5 at residue 156 (\Figref{fig:cypa_windows}). Planting a second side-chain position at 12 random residues, with an occupancy that varies between crystals by 0.11 (standard deviation), brings 9 of the 12 above the threshold. A change of that size would thus have been found at most sites. The planted density follows the assumed shapes exactly, which makes this sensitivity an upper bound. The windows respond to atoms that move or appear, while a loss of scattering at one atom is absorbed by its $B$ factor; the ordinary difference map covers that case.
 
@@ -411,7 +411,7 @@ Two controls bear on this reading. The atom changes of S99T and C115S, added alo
 \label{fig:cypa_mutants}
 \end{figure}
 
-\textbf{Limits.} Six crystals from four studies differ in temperature, cell, source and dose at once, so the cause of the shared displacement within this series stays open. The modes are estimated about an atomic model, and waters, solvent and unmodelled conformations keep their positions. Windows were scored after a staged removal of strain and smooth displacement, with one field of 15\,\AA\ correlation length for the wild-type series. The joint covariance of displacement and density coefficients asks for a longer series.
+\textbf{Limits.} Six crystals from four studies differ in temperature, cell, source and dose at once, so the cause of the shared displacement within this series stays open. The modes are estimated about an atomic model, and waters, solvent and unmodelled conformations keep their positions. Windows, difference maps and the mutant scan rest on an earlier staged removal of strain and smooth displacement, before the errors of the crystals were estimated from the marginal likelihood; the shared modes of the two fits overlap by 0.96. The windows of the wild-type series used one field of 15\,\AA\ correlation length. The joint covariance of displacement and density coefficients asks for a longer series.
 
 \section{Ligand-bound crystals}
 \label{app:hits}
