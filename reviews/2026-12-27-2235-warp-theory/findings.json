@@ -1,0 +1,59 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "main.tex:195",
+  "quote": "\\section{Ligand-bound crystals}",
+  "finding": "The paper has no account of displacement, cell strain or local frames, so a component of the series cannot be told apart from a change of position.",
+  "suggestion": "Add an appendix with the displacement field, its separation from density, and the windowed local components.",
+  "status": "edited",
+  "commits": [
+   "f1bea5e472b7e5d30ceadad59b20f1f754dcdd22"
+  ],
+  "receipts": [
+   "R1",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "minor",
+  "where": "main.tex:81",
+  "quote": "Unit-cell differences are absorbed by the per-crystal nuisance terms",
+  "finding": "The Method still says that nuisance terms absorb cell differences, and nothing in the main text points to the new appendix.",
+  "suggestion": "Add one sentence with a reference to the appendix once its results are in the paper.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F3",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "The appendix defines a joint target. The calculation done in the session runs in stages, and in the window step a single field with a 15 A correlation length carried strain and warp together.",
+  "suggestion": "Run the joint fit as written, or state the staged version with the results. Marked with a TODO in the text.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
+ }
+]
