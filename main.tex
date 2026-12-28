@@ -192,6 +192,102 @@ One reference model with a 0.02\,\AA\ rms internal coordinate error and a form-f
 
 In the spiked covariance model with $p$ variables, $n$ samples and unit noise variance, a population eigenvalue $1+\theta$ yields a sample eigenvalue that separates from the noise bulk when $\theta > \sqrt{p/n}$ \citep{baik2005}. A component carrying a fraction $\rho$ of the noise variance on each of $p$ reflections has $\theta = p\rho$, so separation requires $n p \rho^2 > 1$. The statement assumes Gaussian, complete and homoscedastic data analysed by PCA; the threshold serves as a guide, and the crystal count at which each component is recovered is measured directly.
 
+\section{Displacement fields and local frames}
+\label{app:warp}
+
+A component of the series becomes informative about shape once displacements have been described. A shift, a rotation, a change of cell or a breathing motion of a few hundredths of an \aa ngstr\"om alters every reflection, by an amount that grows linearly with $1/d$ \citep{crick1956}, and a series fitted in structure-factor space records it as a component. This appendix extends the model of \Secref{sec:method} with a displacement field for each crystal, and reads the remaining variation in frames that travel with each stretch of the chain. Smooth deformation of a model into density has precedent in crystallography \citep{terwilliger2013}, and one density carried by a deformation per image underlies flexible refinement in cryo-EM \citep{punjani2023}. \todo{Results of this construction on a wild-type series go to the Results.}
+
+\textbf{Model.} Let $\rho_0$ be the density of the ground state, $t_1,\dots,t_K$ the real-space components, and $\vu_n(\vx)$ the displacement field of crystal $n$. Write $\vs$ for the reciprocal-lattice vector of reflection $\vh$ in the cell of crystal $n$. The model structure factor is
+$$
+F^{\mathrm{c}}_n(\vh) = \int \Bigl[\rho_0(\vx) + \sum_{k=1}^{K} a_{nk}\, t_k(\vx)\Bigr] \exp\bigl\{2\pi i\, \vs\cdot\bigl(\vx + \vu_n(\vx)\bigr)\bigr\}\, \mathrm{d}\vx ,
+$$
+with the sum over symmetry operators implied. Density travels with the displacement, so every atom keeps its electrons. To first order in $\vu_n$ and $\va_n$,
+$$
+F^{\mathrm{c}}_n(\vh) \approx F_0(\vh) + \mathcal{L}[\vu_n](\vh) + \sum_{k=1}^{K} a_{nk}\, U_k(\vh),
+$$
+$$
+\mathcal{L}[\vu](\vh) = 2\pi i \int \rho_0(\vx)\, \vs\cdot\vu(\vx)\, \exp(2\pi i\, \vs\cdot\vx)\, \mathrm{d}\vx .
+$$
+The operator $\mathcal{L}$ is the Fourier transform of $-\nabla\cdot(\rho_0\vu)$; for an atomic ground state it is the derivative of the structure factor with respect to the coordinates, contracted with the displacements of the atoms. The relative error of the linear form is proportional to $\lVert\vu\rVert/d$, so the expansion serves displacements well below $d/2\pi$.
+
+\textbf{Displacement field.} The field has a rigid part, a homogeneous strain and a smooth remainder,
+$$
+\vu_n(\vx) = \vd_n + \boldsymbol{\xi}_n \times (\vx - \bar{\vx}) + \mE_n(\vx - \bar{\vx}) + \vw_n(\vx),
+$$
+with $\bar{\vx}$ the centroid of the ground state and $\mE_n$ symmetric. The strain relates the molecule to its lattice. Let $\mO_n$ convert fractional to Cartesian coordinates in crystal $n$. A molecule of constant Cartesian shape has $\mE_n = \mathbf{0}$, and a molecule that follows the lattice has $\mE_n$ equal to the symmetric part of $\mO_n\mO_0^{-1} - \mI$. An error in the recorded cell constants produces the same tensor, so a strain that tracks the cell has two explanations, and the diffraction data of the series weigh them equally. The remainder takes a Gaussian-process prior \citep{rasmussen2006},
+$$
+\vw_n \sim \mathcal{GP}\bigl(\mathbf{0},\; \tau^2 \exp(-\lVert\vx - \vx'\rVert^2 / 2 r_{\mathrm{c}}^2)\, \mI\bigr),
+$$
+evaluated at the C$\alpha$ atoms and applied to each residue as a unit. The amplitude $\tau$ sets the size of the field and $r_{\mathrm{c}}$ its correlation length: a small $r_{\mathrm{c}}$ lets residues move freely, and a large one approaches a common translation. Motion shared by the series is written as
+$$
+\vw_n(\vx) = \sum_{j=1}^{Q} \alpha_{nj}\, \boldsymbol{\phi}_j(\vx),
+$$
+where the fields $\boldsymbol{\phi}_j$, evaluated at the atoms, are directions of coordinate displacement common to all crystals. The displacement modes are thus the smooth part of a coordinate series, and the $t_k$ hold what displacement leaves unexplained.
+
+\textbf{Linear form.} Let $z(\vh)$ be the common amplitude along the ground-state phase, on the normalised scale, and let $\ell'_n$ and $\ell''_n$ be the derivatives of $\log L_n(\vh)$ with respect to it (\Appref{app:likelihood}). One Newton step gives the deviation $y_n(\vh) = \ell'_n / W_n(\vh)$ with weight $W_n(\vh) = -\ell''_n$, held above a small positive floor. Stacked over reflections,
+$$
+\vy_n = \mR_n \boldsymbol{\nu}_n + \mL\, \vw_n + \mT\, \va_n + \boldsymbol{\varepsilon}_n , \qquad \boldsymbol{\varepsilon}_n \sim \mathcal{N}\bigl(\mathbf{0},\; v_n \mW_n^{-1}\bigr),
+$$
+where $\mR_n$ holds the scale per resolution shell, the overall $B$ terms, the rigid motion and the strain; $\mL$ is $\mathcal{L}$ applied to each residue; $\mT$ holds the components; $\mW_n$ is the diagonal matrix of the weights; and $v_n$ is a dispersion factor estimated from the residual. Only the part of a change that lies along the ground-state phase enters $\vy_n$. For acentric reflections this restores half the height of a feature on average, and acentric coefficients are doubled when a component is synthesised as a map.
+
+\textbf{Identifiability.} A smooth field $\boldsymbol{\phi}$ and a density component proportional to $-\nabla\cdot(\rho_0\boldsymbol{\phi})$ are the same object to first order, so the division between them is a convention. Whatever a displacement can explain is assigned to displacement. With $\bar{\mW} = \sum_n \mW_n$ and $\boldsymbol{\Phi}$ the matrix of modes $\boldsymbol{\phi}_j$ sampled at the residues, the components satisfy
+$$
+(\mL\boldsymbol{\Phi})^{\top} \bar{\mW}\, \mT = \mathbf{0}, \qquad \sum_{n} \mR_n^{\top} \mW_n\, \mT = \mathbf{0}.
+$$
+The convention is conservative for changes of shape: a change of occupancy whose map resembles a shift is counted as displacement. Within $\mT$, and within $\boldsymbol{\Phi}$, a rotation remains free and is fixed by ordering on variance, as in principal component analysis.
+
+\textbf{Estimation.} The target adds the prior on the field to the log-likelihood of \Appref{app:estimation},
+$$
+\ell = \sum_{n}\sum_{\vh} \log L_n(\vh) - \tfrac12 \sum_{n} \vw_n^{\top} \mK^{-1} \vw_n + \sum_{n} \log \mathcal{N}(\va_n; \mathbf{0}, \mPsi),
+$$
+with $\mK$ the prior covariance of $\vw_n$. It is approached in stages: motion, strain and scale; then the field; then density. At each stage the earlier columns are eliminated by weighted least squares, which gives the later block its joint estimate \citep{frisch1933,lovell1963}. For the field,
+$$
+\mG_n = \mL^{\top}\mW_n\mL - \mL^{\top}\mW_n\mR_n (\mR_n^{\top}\mW_n\mR_n)^{-1} \mR_n^{\top}\mW_n\mL ,
+$$
+$$
+\vg_n = \mL^{\top}\mW_n\vy_n - \mL^{\top}\mW_n\mR_n (\mR_n^{\top}\mW_n\mR_n)^{-1} \mR_n^{\top}\mW_n\vy_n ,
+$$
+$$
+\hat{\vw}_n = (\mG_n + v_n\mK^{-1})^{-1} \vg_n .
+$$
+The amplitude $\tau$ and the correlation length $r_{\mathrm{c}}$ maximise the gain on reflections left out of the fit. For a field estimated on half $A$ of the reflections, the gain on half $B$ is
+$$
+\Delta_n^{A \to B} = \frac{1}{v_n} \Bigl( \hat{\vw}_n^{A\top} \vg_n^{B} - \tfrac12\, \hat{\vw}_n^{A\top} \mG_n^{B} \hat{\vw}_n^{A} \Bigr),
+$$
+and the two directions are added. \todo{Iterate the stages to a joint fit of the field and the density components.}
+
+\textbf{Shared displacement.} Modes are shared when they predict a crystal that had no part in their estimation. The mean and the leading singular vectors of the $\hat{\vw}_n$ come from $N-1$ crystals; the coefficients of the remaining crystal are fitted on one half of its reflections, beside its own rigid motion and strain, and scored on the other. The reference is the gain of the same number of fields drawn from the prior, treated identically. The mean has to exclude the crystal being scored: deviations from a mean that includes it sum to zero under equal weights, and the other crystals then predict it in part by construction.
+
+\textbf{Local frames.} A window $\omega$ of consecutive residues is given a frame of its own by moving its six rigid-body parameters into the columns to be eliminated. Let $\mR_{n\omega}$ hold $\mR_n$, the field $\mL$ with its prior, the rigid motion of the window and the $B$ factors of its residues. Let $\mS_\omega$ hold changes of shape inside the window: displacements of residues relative to each other, displacements and rotations of side chains relative to the backbone, and density at alternative side-chain positions. Its columns are scaled so that unit variance corresponds to a plausible change. Elimination of $\mR_{n\omega}$ as above gives $\mG_{n\omega}$ and $\vg_{n\omega}$, now for $\mS_\omega$ and divided by $v_n$, and
+$$
+\hat{\vb}_{n\omega} = (\mG_{n\omega} + \mI)^{-1} \vg_{n\omega} .
+$$
+A displacement that lies in the frame of the window leaves $\hat{\vb}_{n\omega}$ unchanged.
+
+\textbf{Covariance between crystals.} With few crystals, the natural object is the $N \times N$ covariance between them, which carries the same components as the covariance over density \citep{tipping1999}. Let the rows of $\hat{\mB}_\omega^{A}$ and $\hat{\mB}_\omega^{B}$ be the estimates $\hat{\vb}_{n\omega}$ from the two halves of the reflections, $\bar{\mG}_\omega$ the mean of the $\mG_{n\omega}$, and $\mP = \mI - \tfrac1N \mathbf{1}\mathbf{1}^{\top}$. Then
+$$
+\mM_\omega = \tfrac12\, \mP \Bigl( \hat{\mB}_\omega^{A} \bar{\mG}_\omega \hat{\mB}_\omega^{B\top} + \hat{\mB}_\omega^{B} \bar{\mG}_\omega \hat{\mB}_\omega^{A\top} \Bigr) \mP .
+$$
+Given the model, measurement errors in the two halves are independent, so noise adds nothing to the expectation of $\mM_\omega$; cross-validated distances in neuroimaging rest on the same property \citep{walther2016}. The leading eigenvectors of $\mM_\omega$ are the local coefficients $\va_{n\omega}$, and $\mathrm{tr}\,\mM_\omega$ divided by its standard deviation under noise, $s_\omega$, scores the change within the window.
+
+\textbf{Stitching.} Local components carry an arbitrary rotation, and $\mM_\omega$ is free of it. Windows advance by one residue, and the windows $\Omega_i$ that contain residue $i$ are averaged directly,
+$$
+\bar{\mM}_i = \frac{1}{|\Omega_i|} \sum_{\omega \in \Omega_i} \frac{\mM_\omega}{s_\omega} .
+$$
+The product of coefficients and loadings is free of the rotation as well, so a continuous map follows from weights $\chi_\omega(\vx)$ that sum to one at every point,
+$$
+\Delta\rho_n(\vx) = \sum_{\omega} \chi_\omega(\vx)\, \sum_{k} a_{n\omega k}\, t_{\omega k}(\vx) .
+$$
+The crystals are the axes common to all windows, which makes distant residues comparable. Their similarity is the RV coefficient \citep{robert1976},
+$$
+\kappa_{ij} = \frac{\mathrm{tr}(\bar{\mM}_i \bar{\mM}_j)}{\sqrt{\mathrm{tr}(\bar{\mM}_i^2)\, \mathrm{tr}(\bar{\mM}_j^2)}} ,
+$$
+and a block of high $\kappa_{ij}$ marks residues whose changes follow one pattern across the crystals. Centring leaves $N-1$ directions, so similarity by chance is high in a short series and needs a reference of its own.
+
+\textbf{Reference distribution.} The reference comes from the same intensities and a displaced chain. The chain is placed in the cell at a random position and orientation, and passes through every step above. The largest score along each displaced chain gives a threshold that holds over all windows at once \citep{nichols2002}; $R$ placements resolve a probability of $1/(R+1)$. The sensitivity of the test is measured by planting changes of known occupancy in the intensities. Residues below the threshold are then reported with the size of change that would have been found.
+
+\textbf{Scope.} Shared displacement describes how crystals vary together. Packing, cell constants, temperature and the protein's own plasticity can each drive it, and telling them apart calls for a series in which they vary independently. Phases stay at those of the ground state throughout, so an error of that model enters all crystals alike and is reduced by centring.
+
 \section{Ligand-bound crystals}
 \label{app:hits}
 
