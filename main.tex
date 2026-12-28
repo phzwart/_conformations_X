@@ -300,6 +300,96 @@ and a block of high $\kappa_{ij}$ marks residues whose changes follow one patter
 
 \textbf{Scope.} Shared displacement describes how crystals vary together. Packing, cell constants, temperature and the protein's own plasticity can each drive it, and telling them apart calls for a series in which they vary independently. Phases stay at those of the ground state throughout, so an error of that model enters all crystals alike and is reduced by centring.
 
+\section{Worked example: cyclophilin A}
+\label{app:cypa}
+
+A small series with known perturbations shows what each layer of \Appref{app:warp} contributes. Six crystals of wild-type cyclophilin A (CypA), measured between 273 and 291\,K in one lattice, define the series; two mutants measured at 273\,K are read against it (\Appref{app:data}). One atomic model, the major conformation of entry 3K0N, serves every crystal, and 20\,266 reflections to 1.7\,\AA\ seen in all six enter the fit. Every gain below is a log-likelihood per reflection on data that had no part in the estimate: modes, maps and mean come from five crystals, the coefficients of the sixth are fitted on half of its reflections and scored on the other half, and the two halves then change roles.
+
+\textbf{Layers of the model.} Uniform strain and smooth displacement each improve the prediction of a crystal left out (\Tabref{tab:cypa_layers}). With the mean held fixed, two smooth modes learned from five crystals gain 0.0043 per reflection on the sixth, and two random smooth fields gain at most 0.0006 in any of four draws. Density maps carry the larger share, and the two series add to each other: in the joint fit the modes contribute a further 0.0063 beside two maps and 0.0076 beside three. A shared coefficient for displacement and density is the more economical model; separate coefficients predict better in all six crystals. Refining the mean for additional rounds lowers the score of the crystal left out by 0.005, so models are compared after equal numbers of rounds.
+
+\begin{table}[h]
+\caption{Gain per reflection on the wild-type crystal left out, mean over six crystals. Rows within a block share a reference: rigid motion, scale and $B$ for the first row, and the same model with strain for all others.}
+\label{tab:cypa_layers}
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Layer & Gain & Crystals improved \\
+\midrule
+\multicolumn{3}{l}{\emph{Mean fixed}} \\
+Uniform strain & 0.0167 & 6 of 6 \\
+Two smooth modes & 0.0043 & 5 of 6 \\
+Two random smooth fields, four draws & 0.0001 to 0.0006 & \\
+\midrule
+\multicolumn{3}{l}{\emph{Mean fixed, loadings from the linear form}} \\
+Two components, displacement only & 0.0054 & 5 of 6 \\
+Two components, density only & 0.0074 & 5 of 6 \\
+Displacement and density, shared coefficients & 0.0078 & 6 of 6 \\
+Displacement and density, separate coefficients & 0.0107 & 6 of 6 \\
+\midrule
+\multicolumn{3}{l}{\emph{Joint fit}} \\
+Two smooth modes & 0.0038 & 5 of 6 \\
+Two maps & 0.0242 & 5 of 6 \\
+Two smooth modes and two maps & 0.0304 & 5 of 6 \\
+Three maps & 0.0433 & 6 of 6 \\
+Two smooth modes and three maps & 0.0509 & 6 of 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Motion and strain.} Relative to the average crystal, the molecules shift by 0.01 to 0.05\,\AA\ and turn by 0.06 to 0.20\,$^\circ$ (\Tabref{tab:cypa_crystals}). Each crystal turns about an axis of its own. The point that moves least across the series still moves by 0.029\,\AA\ rms, against 0.031\,\AA\ for the centroid, and dealing the shifts to the wrong crystals does as well ($p = 0.73$), so a common pivot finds no support. The fitted strain follows the cell constants with a correlation of 0.67 and a slope of 0.44 over the three axes. The molecule may take up part of the lattice change, or the recorded cells may carry errors of this size.
+
+\begin{table}[h]
+\caption{Coefficients of the displacement series, in absolute size. Strain and smooth modes are rms displacements over the C$\alpha$ atoms, from the part that repeats in both halves of the reflections; modes are ordered by variance over all six crystals. $\Delta B$ is relative to the series average.}
+\label{tab:cypa_crystals}
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+ & $T$ & Shift & Turn & $\Delta B$ & Strain & Mode 1 & Mode 2 & Mode 3 \\
+Entry & (K) & (\AA) & ($^\circ$) & (\AA$^2$) & \multicolumn{4}{c}{($10^{-3}$\,\AA)} \\
+\midrule
+3K0N & 288 & 0.014 & 0.10 & $+0.5$ & 12.9 & 1.2 & 2.9 & 0.2 \\
+5F66 & 273 & 0.049 & 0.06 & $-2.7$ & 11.7 & 4.4 & 1.5 & 3.8 \\
+5KUZ & 278 & 0.037 & 0.06 & $-1.6$ & 18.5 & 10.0 & 0.3 & 1.5 \\
+6U5C & 291 & 0.011 & 0.07 & $+0.1$ & 5.2 & 0.0 & 4.3 & 3.3 \\
+6U5D & 291 & 0.022 & 0.09 & $-0.2$ & 5.8 & 3.0 & 2.3 & 0.0 \\
+6U5E & 291 & 0.033 & 0.20 & $+4.0$ & 12.3 & 1.1 & 7.8 & 2.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Smooth modes.} The field that remains after strain has a correlation length of 7 to 10\,\AA\ and an amplitude below 0.013\,\AA, as rms over the crystals. Four copies of the chain placed at random in the cell gain nothing from such a field. The leading mode moves residues 41--46 and 103--107 apart by 0.031\,\AA, at its size in 5KUZ; the second moves residues 13--15 and 68--74 apart by 0.026\,\AA, at its size in 6U5E (\Figref{fig:cypa_modes}). These pairs of segments are 19 and 15\,\AA\ apart. Displacements this small become measurable because each mode is estimated from many atoms that move together.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.86\linewidth]{figures/cypa_warp_modes.png}
+\caption{The two leading smooth modes of the wild-type series. (a, b) C$\alpha$ trace with the displacement magnified 200 times; the segments that move most are drawn in blue. (c, d) Change in the distance between every pair of C$\alpha$ atoms.}
+\label{fig:cypa_modes}
+\end{figure}
+
+\textbf{Shape within local windows.} With displacement removed, windows of three residues are scored for changes of shape across the six crystals. The threshold is the largest score of ten chains placed at random, 3.6. No residue passes it; the highest score is 3.5 at residue 156 (\Figref{fig:cypa_windows}). Planting a second side-chain position at 12 random residues, with an occupancy that varies between crystals by 0.11 (standard deviation), brings 9 of the 12 above the threshold. A change of that size would thus have been found at most sites. The planted density follows the assumed shapes exactly, which makes this sensitivity an upper bound.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.86\linewidth]{figures/cypa_local_windows.png}
+\caption{Wild-type series along the chain. (a) Size of the smooth displacement, rms over the six crystals. (b) Score for change of shape in stitched windows of three residues; dashed line, largest score of ten randomly placed chains. (c) The same analysis with changes planted at 12 residues.}
+\label{fig:cypa_windows}
+\end{figure}
+
+\textbf{Mutants read against the wild-type series.} The mutants S99T/C115S and I97V/S99T/C115S are described first by the wild-type mean, their own motion, strain, scale and $B$, and the two wild-type modes; what is left is scored in the same windows. The scan is given no knowledge of the mutations and peaks at residue 115 in both, with a second maximum at residues 97 to 99 (\Figref{fig:cypa_mutants}). The mutated residues are then fitted and taken out. Three segments stay above the threshold in both mutants: residues 61--63, 94--97 and 111--115, with peak scores of 9.0, 20.6 and 19.4 in the double mutant and 8.9, 15.6 and 20.4 in the triple mutant. Residue 98 passes in the double mutant alone. The other 150 residues stay below in both, Arg55 among them with scores of 0.0 and $-0.3$. The threshold of 7.2 is the largest score of any wild-type crystal left out, with the chain in place or displaced.
+
+Two controls bear on this reading. The atom changes of S99T and C115S, added alone to the intensities of three wild-type crystals, leave a largest score of 3.7 once the mutated residues are taken out, and at most 2.7 in the three segments; spill-over from the mutated sites is thus too small to account for them. The two mutants are separate crystals and agree. Both carry S99T and C115S, so the response cannot be assigned to one of the two. Propagation of these mutations through the active site has been described from room-temperature structures and NMR \citep{otten2018}; here it is read from the intensities, with one common model and no refinement of the mutants. The wild-type modes add 0.0003 and $-0.0002$ per reflection to the prediction of the two mutants, so the displacement shared by the wild type carries little information about them.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.86\linewidth]{figures/cypa_mutant_scan.png}
+\caption{Two mutants read against the wild-type series, averaged over six wild-type models. (a) Score of what the wild-type series leaves unexplained. (b) The same with the mutated residues fitted and taken out; dashed line, largest score of any wild-type crystal; dotted line, the atom changes alone planted in wild-type data.}
+\label{fig:cypa_mutants}
+\end{figure}
+
+\textbf{Limits.} Six crystals from four studies differ in temperature, cell, source and dose at once, so the shared displacement has no assigned cause. The modes are estimated about an atomic model, and waters, solvent and unmodelled conformations keep their positions. Windows were scored after a staged removal of strain and smooth displacement, with one field of 15\,\AA\ correlation length for the wild-type series. The joint covariance of displacement and density coefficients asks for a longer series.
+
 \section{Ligand-bound crystals}
 \label{app:hits}
 
@@ -327,6 +417,8 @@ A planted-ligand experiment on held-out ground-state crystals gives a minimum li
 \textbf{Mac1.} \chk{34} DMSO-only soaks and \chk{12} fragment-bound crystals with deposited poses and occupancies \citep{schuller2021}; resolution limit \chk{2.5}\,\AA; reference model \todo{PDB ID}; six crystal folds; two random partitions of 10\% held-out reflections.
 
 \textbf{Deposited Mac1 models.} Entries were collected from RCSB PDB by full-text searches for the macrodomain restricted to the SARS-CoV-2 replicase polyprotein (UniProt P0DTD1) and X-ray diffraction, which returned 1302 entries (searched 19 December 2026); 1187 are in space group $P4_3$. For each entry, a residue of chain A scores one when any of its atoms carries an alternative-location label; residues 5 to 169, present in at least 90\% of entries, form a profile of 165 values. The share of variance of the centred profile matrix explained by a label is one minus the within-group sum of squares over the total; levels with fewer than ten entries are left out, and the null is 200 permutations of the label. Clusters are found by Ward linkage of the profiles; the silhouette at two groups is 0.55, against 0.003 for profiles shuffled per residue. The effective rank is the participation ratio of the singular-value spectrum. PDB-REDO final models \citep{joosten2014} exist for all 1187 entries and are processed identically. The two groups explain 10\% of the variance of per-residue $B$ factors relative to each entry's mean.
+
+\textbf{Cyclophilin A.} Deposited intensities of eight entries in space group $P2_12_12_1$, all with one molecule in the asymmetric unit and cells within 0.5\%. Wild type: 3K0N \citep{fraser2009}, 5F66 \citep{vanbenschoten2016}, 5KUZ, the first set of a dose series \citep{russi2017}, and 6U5C, 6U5D and 6U5E, measured by serial femtosecond crystallography \citep{wolff2020}. Mutants: 6BTA (S99T/C115S) and 5WC7 (I97V/S99T/C115S) \citep{otten2018}. Reflections between 20 and 1.7\,\AA\ are used, in ten resolution shells.
 
 \textbf{Mpro.} \chk{More than 1400} datasets \citep{lane_mpro}. Strata: \todo{session, unit-cell bins, resolution bins as available}. Locked confirmation set: stratified \chk{30\%}. Subsample sizes 25 to 800 crystals, \todo{replicates per size}.
 
