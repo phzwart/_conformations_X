@@ -1,0 +1,12 @@
+step constant L = 518.8
+
+crystal 0: choosing lambda on held-out reflections
+  lam  0.02   held-out SS 53.41964  (no map 53.30572, drop -0.21%)  nonzero  339556 of 1889568  peak 0.0184
+  lam  0.05   held-out SS 53.64862  (no map 53.30572, drop -0.64%)  nonzero  182164 of 1889568  peak 0.0285
+  lam  0.10   held-out SS 53.92286  (no map 53.30572, drop -1.16%)  nonzero  104732 of 1889568  peak 0.0304
+  lam  0.20   held-out SS 54.05439  (no map 53.30572, drop -1.40%)  nonzero   52232 of 1889568  peak 0.0259
+  lam  0.40   held-out SS 53.62472  (no map 53.30572, drop -0.60%)  nonzero   10124 of 1889568  peak 0.0168
+  lam  0.80   held-out SS 53.30572  (no map 53.30572, drop  0.00%)  nonzero       0 of 1889568  peak 0.0000
+  lam  1.60   held-out SS 53.30572  (no map 53.30572, drop  0.00%)  nonzero       0 of 1889568  peak 0.0000
+
+best lambda 0.80
