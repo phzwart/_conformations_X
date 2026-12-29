@@ -19,3 +19,4 @@ The leading warps place the crystals as the earlier modes did, although frame, p
 - [ ] `general` **Low-occupancy ligands.** The frozen series leaves the ligand as the strongest feature in eight of eight crystals (F17, `low_occupancy.md`).
 - [ ] `general` **Crystals PanDDA called empty.** Three outcomes: 7 quiet and inside, 13 outside on cell alone, 2 carrying their own compound (F18, `pandda_negative.md`).
 - [ ] `general` **Mixed native and ligand series.** Shared warp keeps the native directions but measures cell; no ligand signature, no density clusters (F19, `mixed_series.md`).
+- [ ] `general` **The warp's first field is the cell.** Fit it as a driven directional stretch, amplitude from the measured cell (F20, `strain_driven.md`).

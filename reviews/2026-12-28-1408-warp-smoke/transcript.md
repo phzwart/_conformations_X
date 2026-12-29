@@ -103,3 +103,8 @@ See what a native and ligand series mixed together yield for the protein part; t
 Treat it as an iterative scheme: all crystals share the warp and stretch, sub-cluster on the density.
 ### agent
 62 crystals, one shared displacement model, density clustered. The warp keeps the native directions but tracks cell; no ligand signature survives cell, and no density cluster beats a random split of the same sizes (F19, mixed_series.md).
+
+### 23:02 author
+The cell parameters are determined by the geometry of the molecule, not the other way around. It should be a directional stretching that we fit.
+### agent
+Confirmed on the authors' own models: one molecule takes up 0.23 of the lattice strain along c (r 0.83). Our warp 1 is predicted by the measured cell at R2 0.91, warp 2 and 3 not at all. Proposed a driven directional stretch (F20, strain_driven.md). Flagged a sign fault in the strain-tensor readout.

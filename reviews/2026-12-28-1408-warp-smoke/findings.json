@@ -256,5 +256,18 @@
   "receipts": [
    "R29"
   ]
+ },
+ {
+  "id": "F20",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The first warp field is a function of the measured cell (leave-one-out R2 0.91); warp 2 and 3 carry none of it. In the authors' own models the molecule follows the lattice along c at slope +0.23 for a single molecule.",
+  "suggestion": "Fit the cell response as a driven directional stretch, one shared field per independent lattice strain with the amplitude read from the measured cell, rather than regressing the cell out.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R30"
+  ]
  }
 ]
