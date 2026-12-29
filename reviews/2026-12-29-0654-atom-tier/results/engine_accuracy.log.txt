@@ -1,0 +1,10 @@
+grid f     quality  grid            rms rel diff   seconds
+0.3333     100      (120, 120, 50)     2.004e-03        4.3
+0.2500     100      (150, 150, 72)     5.617e-04        0.6
+0.2000     100      (192, 192, 90)     5.270e-04        1.0
+0.2000     500      (192, 192, 90)     5.270e-04        1.2
+0.1667     500      (225, 225, 100)    5.270e-04        1.6
+0.1250     1000     (300, 300, 135)    5.270e-04        4.0
+
+gauss_newton_blocks vs gauss_newton_hvp at nonzero residual:
+  hvp 5.514096e-04, block 5.411923e-04, difference 1.0217e-05 = 1.85% (test tolerance 1%)
