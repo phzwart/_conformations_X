@@ -1,0 +1,49 @@
+crystals 34
+shell limits [2.3, 2.16, 2.04, 1.95, 1.87, 1.8, 1.74, 1.69, 1.64, 1.6]
+  rigid                      over scale and B                mean  0.0555 median  0.0448 improved 34/34  smallest 0.0041 largest 0.1793 | by shell [0.054, 0.054, 0.053, 0.054, 0.054, 0.05, 0.052, 0.065, 0.061, 0.059]
+  stretch                    over rigid                      mean  0.0267 median  0.0208 improved 34/34  smallest 0.0015 largest 0.0850 | by shell [0.026, 0.023, 0.03, 0.025, 0.025, 0.028, 0.029, 0.028, 0.029, 0.025]
+  warp                       over stretch                    mean  0.0093 median  0.0089 improved 31/34  smallest -0.0079 largest 0.0270 | by shell [0.013, 0.01, 0.009, 0.01, 0.012, 0.01, 0.007, 0.005, 0.011, 0.006]
+  random warp                over stretch                    mean  0.0001 median  0.0001 improved 20/34  smallest -0.0013 largest 0.0009 | by shell [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.0, 0.0, -0.0]
+  warp                       over random warp                mean  0.0092 median  0.0089 improved 30/34  smallest -0.0082 largest 0.0267 | by shell [0.013, 0.01, 0.009, 0.01, 0.012, 0.01, 0.007, 0.005, 0.011, 0.006]
+  molecule B                 over warp                       mean  0.0013 median  0.0003 improved 19/34  smallest -0.0044 largest 0.0244 | by shell [0.002, 0.002, 0.002, 0.001, 0.001, 0.001, 0.0, 0.001, 0.002, 0.002]
+  B field                    over molecule B                 mean  0.0024 median  0.0014 improved 20/34  smallest -0.0105 largest 0.0250 | by shell [0.009, 0.008, 0.007, 0.005, 0.002, 0.0, -0.0, 0.001, -0.001, -0.007]
+  random B field             over molecule B                 mean  0.0011 median  0.0002 improved 19/34  smallest -0.0015 largest 0.0126 | by shell [0.002, 0.001, 0.001, 0.001, 0.0, 0.002, 0.001, 0.002, 0.0, 0.001]
+  B field                    over random B field             mean  0.0013 median  0.0009 improved 20/34  smallest -0.0116 largest 0.0159 | by shell [0.007, 0.007, 0.006, 0.004, 0.002, -0.002, -0.001, -0.001, -0.002, -0.008]
+  B field                    over scale and B                mean  0.0952 median  0.0964 improved 34/34  smallest 0.0103 largest 0.2248 | by shell [0.104, 0.096, 0.1, 0.095, 0.095, 0.089, 0.088, 0.099, 0.103, 0.084]
+  no density, last fit       over scale and B                mean  0.0868 median  0.0589 improved 32/34  smallest -0.0314 largest 0.2483 | by shell [0.106, 0.1, 0.105, 0.106, 0.1, 0.1, 0.103, -0.053, 0.108, 0.093]
+  density                    over no density, last fit       mean  0.1789 median  0.1591 improved 34/34  smallest 0.0189 largest 0.5873 | by shell [0.222, 0.188, 0.209, 0.218, 0.218, 0.225, 0.229, -0.142, 0.222, 0.201]
+  density shuffled 0         over no density, last fit       mean -0.0070 median -0.0028 improved 14/34  smallest -0.0844 largest 0.0507 | by shell [-0.011, -0.009, -0.005, -0.008, -0.005, -0.007, -0.009, -0.003, -0.006, -0.006]
+  density shuffled 1         over no density, last fit       mean  0.0007 median  0.0060 improved 23/34  smallest -0.1030 largest 0.0773 | by shell [0.001, 0.0, 0.004, 0.002, 0.004, -0.0, 0.001, -0.004, -0.001, -0.0]
+  density                    over scale and B                mean  0.2657 median  0.2448 improved 34/34  smallest 0.0182 largest 0.7580 | by shell [0.328, 0.288, 0.313, 0.324, 0.318, 0.325, 0.333, -0.195, 0.33, 0.294]
+size in the unseen data of what was predicted, rigid+stretch weighted mean 0.89 median 0.88 quartiles 0.82 0.96 positive 34/34 more than 2 errors above 0 in 34
+size in the unseen data of what was predicted, warp weighted mean 0.70 median 0.68 quartiles 0.63 0.75 positive 34/34 more than 2 errors above 0 in 34
+size in the unseen data of what was predicted, B field with molecule term weighted mean 0.54 median 0.52 quartiles 0.46 0.59 positive 34/34 more than 2 errors above 0 in 34
+
+variance of a crystal about the common structure (measurement error taken out); share explained
+  20-2.5 A, numbers fitted on the same data
+    scale and B            typical difference in amplitude 2.35% of the rms amplitude | share explained: pooled 0.00, median crystal 0.00, quartiles 0.00 0.00 by shell [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+    rigid                  typical difference in amplitude 2.20% of the rms amplitude | share explained: pooled 0.15, median crystal 0.12, quartiles 0.06 0.17 by shell [0.14, 0.16, 0.16, 0.19, 0.16, 0.13, 0.16, 0.13, 0.12, 0.15]
+    stretch                typical difference in amplitude 2.09% of the rms amplitude | share explained: pooled 0.19, median crystal 0.18, quartiles 0.11 0.24 by shell [0.14, 0.23, 0.25, 0.24, 0.19, 0.18, 0.2, 0.17, 0.17, 0.19]
+    warp                   typical difference in amplitude 2.04% of the rms amplitude | share explained: pooled 0.24, median crystal 0.20, quartiles 0.13 0.30 by shell [0.16, 0.25, 0.28, 0.28, 0.24, 0.22, 0.26, 0.23, 0.22, 0.23]
+    molecule B             typical difference in amplitude 2.03% of the rms amplitude | share explained: pooled 0.24, median crystal 0.20, quartiles 0.14 0.31 by shell [0.16, 0.26, 0.29, 0.28, 0.24, 0.24, 0.26, 0.23, 0.23, 0.23]
+    B field                typical difference in amplitude 1.97% of the rms amplitude | share explained: pooled 0.27, median crystal 0.23, quartiles 0.14 0.35 by shell [0.16, 0.27, 0.31, 0.29, 0.27, 0.27, 0.29, 0.27, 0.27, 0.26]
+    no density, last fit   typical difference in amplitude 1.97% of the rms amplitude | share explained: pooled 0.27, median crystal 0.23, quartiles 0.15 0.36 by shell [0.16, 0.26, 0.31, 0.3, 0.26, 0.26, 0.29, 0.27, 0.26, 0.26]
+    density                typical difference in amplitude 1.53% of the rms amplitude | share explained: pooled 0.56, median crystal 0.49, quartiles 0.31 0.65 by shell [0.25, 0.4, 0.55, 0.59, 0.57, 0.59, 0.59, 0.55, 0.56, 0.58]
+  2.5-1.6 A, predicted
+    scale and B            typical difference in amplitude 3.46% of the rms amplitude | share explained: pooled 0.00, median crystal 0.00, quartiles 0.00 0.00 by shell [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+    rigid                  typical difference in amplitude 3.18% of the rms amplitude | share explained: pooled 0.16, median crystal 0.11, quartiles 0.06 0.18 by shell [0.12, 0.13, 0.14, 0.13, 0.15, 0.14, 0.15, 0.2, 0.21, 0.18]
+    stretch                typical difference in amplitude 3.09% of the rms amplitude | share explained: pooled 0.20, median crystal 0.17, quartiles 0.09 0.26 by shell [0.16, 0.16, 0.19, 0.19, 0.19, 0.19, 0.2, 0.25, 0.26, 0.24]
+    warp                   typical difference in amplitude 3.01% of the rms amplitude | share explained: pooled 0.23, median crystal 0.19, quartiles 0.10 0.28 by shell [0.19, 0.19, 0.21, 0.2, 0.21, 0.21, 0.22, 0.27, 0.3, 0.27]
+    molecule B             typical difference in amplitude 3.01% of the rms amplitude | share explained: pooled 0.23, median crystal 0.20, quartiles 0.10 0.28 by shell [0.2, 0.19, 0.21, 0.2, 0.22, 0.22, 0.22, 0.27, 0.31, 0.27]
+    B field                typical difference in amplitude 3.01% of the rms amplitude | share explained: pooled 0.23, median crystal 0.20, quartiles 0.09 0.30 by shell [0.21, 0.2, 0.22, 0.21, 0.23, 0.21, 0.22, 0.27, 0.31, 0.25]
+    random warp            typical difference in amplitude 3.08% of the rms amplitude | share explained: pooled 0.21, median crystal 0.17, quartiles 0.09 0.26 by shell [0.17, 0.17, 0.19, 0.19, 0.19, 0.19, 0.2, 0.25, 0.27, 0.24]
+    random B field         typical difference in amplitude 3.01% of the rms amplitude | share explained: pooled 0.23, median crystal 0.20, quartiles 0.10 0.28 by shell [0.2, 0.19, 0.22, 0.2, 0.22, 0.22, 0.22, 0.27, 0.31, 0.27]
+    no density, last fit   typical difference in amplitude 3.02% of the rms amplitude | share explained: pooled 0.24, median crystal 0.18, quartiles 0.07 0.31 by shell [0.21, 0.2, 0.21, 0.22, 0.23, 0.22, 0.24, 0.28, 0.3, 0.25]
+    density                typical difference in amplitude 2.17% of the rms amplitude | share explained: pooled 0.58, median crystal 0.52, quartiles 0.32 0.68 by shell [0.53, 0.49, 0.53, 0.54, 0.56, 0.57, 0.61, 0.65, 0.67, 0.65]
+measurement error in amplitude, median 0.87% 20-2.5
+measurement error in amplitude, median 1.34% 2.5-1.6
+
+atomic reference model against the common structure, R factor by shell
+   20-2.5 R 0.172 rms difference 19.2% of rms amplitude r 0.9183 [0.169, 0.152, 0.144, 0.156, 0.167, 0.181, 0.195, 0.182, 0.186, 0.187]
+   2.5-1.6 R 0.184 rms difference 20.5% of rms amplitude r 0.9023 [0.187, 0.179, 0.179, 0.183, 0.187, 0.186, 0.188, 0.188, 0.177, 0.182]
+component variance beyond 2.5 A by shell (sum of three) [356.0, 360.0, 426.0, 486.0, 503.0, 495.0, 535.0, 553.0, 537.0, 573.0]

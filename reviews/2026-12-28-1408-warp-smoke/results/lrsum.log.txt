@@ -1,0 +1,33 @@
+crystals 34
+  rigid              over scale and B        mean   0.0473 median   0.0449 improved 34/34
+  stretch            over rigid              mean   0.0220 median   0.0197 improved 33/34
+  warp 1             over stretch            mean   0.0068 median   0.0063 improved 28/34
+  warp 2             over warp 1             mean   0.0057 median   0.0024 improved 32/34
+  warp 3             over warp 2             mean   0.0023 median   0.0020 improved 31/34
+  warp 4             over warp 3             mean   0.0009 median   0.0002 improved 24/34
+  warp 2             over stretch            mean   0.0124 median   0.0104 improved 32/34
+  warp 4             over stretch            mean   0.0157 median   0.0139 improved 34/34
+  random 2           over stretch            mean   0.0001 median  -0.0000 improved 16/34
+  random 4           over stretch            mean  -0.0000 median  -0.0000 improved 16/34
+  warp 4             over scale and B        mean   0.0849 median   0.0764 improved 34/34
+  density, warp 4    over warp 4             mean   0.2434 median   0.2035 improved 34/34
+  density, warp 4    over density, no warp   mean   0.0395 median   0.0319 improved 34/34
+  density, warp 4    over density, warp 2    mean   0.0048 median   0.0035 improved 31/34
+  density alone      over scale and B        mean   0.1878 median   0.1705 improved 34/34
+  density, warp 4    over density alone      mean   0.1405 median   0.1006 improved 34/34
+  density, warp 4    over scale and B        mean   0.3283 median   0.2849 improved 34/34
+  low rank 'warp 4' against free warp per crystal: mean 0.0025 better 22/34
+  low rank 'density, warp 4' against free warp per crystal: mean 0.0121 better 31/34
+field size rms A over atoms [0.006, 0.0044, 0.0029, 0.0019]
+first 1 fields: overlap draw 0 with draw 1 1.0000 | folds [np.float64(0.94), np.float64(0.97), np.float64(0.95), np.float64(0.87), np.float64(0.91), np.float64(0.97)] | random smooth fields mean 0.004, 97.5% 0.019
+first 2 fields: overlap draw 0 with draw 1 1.0000 | folds [np.float64(0.95), np.float64(0.92), np.float64(0.94), np.float64(0.86), np.float64(0.94), np.float64(0.97)] | random smooth fields mean 0.008, 97.5% 0.019
+first 4 fields: overlap draw 0 with draw 1 1.0000 | folds [np.float64(0.72), np.float64(0.88), np.float64(0.92), np.float64(0.79), np.float64(0.88), np.float64(0.9)] | random smooth fields mean 0.016, 97.5% 0.029
+density numbers against warp numbers over crystals, principal cosines [1.   1.   0.98]
+numbers per crystal against cell a, c [(-0.13, -0.69), (0.0, -0.31), (0.1, 0.13), (-0.35, 0.05)]
+largest numbers [[('083', -1.7), ('110', -1.6), ('096', -1.6)], [('102', 3.5), ('113', 3.1), ('073', 1.7)], [('091', -3.0), ('077', 1.9), ('080', 1.5)], [('100', 2.7), ('088', 1.7), ('091', 1.6)]]
+field 1 search limit z 4.4, above: [] largest ['A3', 'B1', 'B76', 'A4', 'A76', 'B70', 'B90', 'A163', 'A107', 'A31'] share in B 0.54 loops {'ALys102': 0.392, 'AIle131': 0.804, 'APhe156': 0.296, 'BLys102': 0.338, 'BIle131': 0.092, 'BPhe156': 0.378}
+field 2 search limit z 4.3, above: [] largest ['B169', 'B1', 'A5', 'B3', 'A4', 'B102', 'B72', 'B71', 'B55', 'B7'] share in B 0.58 loops {'ALys102': 0.906, 'AIle131': 0.967, 'APhe156': 0.508, 'BLys102': 0.065, 'BIle131': 0.241, 'BPhe156': 0.552}
+field 3 search limit z 4.3, above: [('B42', 4.3)] largest ['B169', 'A3', 'B42', 'B167', 'A107', 'B166', 'B101', 'B107', 'B69', 'A110'] share in B 0.58 loops {'ALys102': 0.834, 'AIle131': 0.663, 'APhe156': 0.287, 'BLys102': 0.102, 'BIle131': 0.052, 'BPhe156': 0.665}
+field 4 search limit z 4.3, above: [('A28', 4.8)] largest ['A3', 'A28', 'A29', 'A44', 'B169', 'A131', 'B67', 'A163', 'A165', 'A159'] share in B 0.42 loops {'ALys102': 0.24, 'AIle131': 0.018, 'APhe156': 0.042, 'BLys102': 0.546, 'BIle131': 0.067, 'BPhe156': 0.816}
+field all four search limit z 4.0, above: [('A4', 5.4), ('A3', 5.0)] largest ['A3', 'B1', 'B169', 'A4', 'B76', 'A76', 'A107', 'A5', 'B102', 'B90'] share in B 0.55 loops {'ALys102': 0.808, 'AIle131': 0.953, 'APhe156': 0.23, 'BLys102': 0.074, 'BIle131': 0.015, 'BPhe156': 0.567}
+size against B factor rank r 0.70, random 0.49

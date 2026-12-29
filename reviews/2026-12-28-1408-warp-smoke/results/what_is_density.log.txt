@@ -1,0 +1,10 @@
+component 1 {'scale per shell x E': -0.002, 'direction x E (absorption, anisotropy)': -0.001, 'E^3 and E^5 (detector, extinction)': 0.0, 'index l, slabs x E': -0.001, 'centric or not': 0.002, 'constant per shell': 0.001} all together -0.001
+component 2 {'scale per shell x E': -0.001, 'direction x E (absorption, anisotropy)': -0.001, 'E^3 and E^5 (detector, extinction)': 0.017, 'index l, slabs x E': -0.002, 'centric or not': -0.0, 'constant per shell': -0.0} all together 0.007
+component 3 {'scale per shell x E': 0.002, 'direction x E (absorption, anisotropy)': 0.006, 'E^3 and E^5 (detector, extinction)': 0.017, 'index l, slabs x E': -0.001, 'centric or not': 0.024, 'constant per shell': 0.016} all together 0.011
+reference, random component -0.003
+rms of the components by size of E, weakest to strongest [[12.1, 10.4, 9.3, 8.1, 8.6, 8.2], [8.1, 7.0, 6.8, 6.3, 6.2, 7.0], [10.0, 7.2, 5.6, 4.7, 4.9, 4.8]] mean E [0.22, 0.44, 0.69, 1.0, 1.35, 1.87]
+volume {'protein': 0.34, 'waters': 0.08, 'rest near': 0.39, 'bulk': 0.18}
+power per volume, component 1 {'protein': 0.91, 'waters': 1.26, 'rest near': 1.02, 'bulk': 1.02}
+power per volume, component 2 {'protein': 0.96, 'waters': 1.26, 'rest near': 1.0, 'bulk': 0.95}
+power per volume, component 3 {'protein': 0.96, 'waters': 1.17, 'rest near': 1.01, 'bulk': 0.97}
+made-up changes for comparison: every protein atom shifts by itself {'protein': 1.69, 'waters': 0.6, 'rest near': 0.71, 'bulk': 0.51} | every B by itself {'protein': 1.65, 'waters': 0.62, 'rest near': 0.73, 'bulk': 0.53} | waters, occupancy {'protein': 0.53, 'waters': 5.64, 'rest near': 0.6, 'bulk': 0.58} | noise {'protein': 0.99, 'waters': 1.01, 'rest near': 1.0, 'bulk': 1.01}

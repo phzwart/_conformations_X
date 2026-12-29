@@ -1,0 +1,16 @@
+limit from the 34 DMSO crystals 6.5
+P1968 at the pose of 5SQN A: this crystal 7.6 | other 18 PanDDA-negative crystals at the same place: median 2.9, largest 9.6 (1833) | the 8 ligand crystals there 3.6 to 24.2 | its own blind maximum anywhere 7.6
+P1833 at the pose of 5SPP A: this crystal 9.6 | other 18 PanDDA-negative crystals at the same place: median 2.9, largest 7.6 (1968) | the 8 ligand crystals there 4.9 to 24.2 | its own blind maximum anywhere 9.6
+P2143 at the pose of 5SRT A: this crystal 5.2 | other 18 PanDDA-negative crystals at the same place: median 3.3, largest 9.6 (1833) | the 8 ligand crystals there 4.9 to 24.2 | its own blind maximum anywhere 5.2
+P1809 at the pose of 5SPX A: this crystal 4.5 | other 18 PanDDA-negative crystals at the same place: median 2.9, largest 5.8 (1833) | the 8 ligand crystals there 4.9 to 12.5 | its own blind maximum anywhere 4.6
+P2064 at the pose of 5SQ2 A: this crystal 3.2 | other 18 PanDDA-negative crystals at the same place: median 2.9, largest 9.6 (1833) | the 8 ligand crystals there 2.8 to 24.2 | its own blind maximum anywhere 3.7
+P1708 at the pose of 5SPJ A: this crystal 4.2 | other 18 PanDDA-negative crystals at the same place: median 3.3, largest 9.6 (1833) | the 8 ligand crystals there 4.9 to 24.2 | its own blind maximum anywhere 4.2
+P1835 at the pose of 5SPI A: this crystal 2.5 | other 18 PanDDA-negative crystals at the same place: median 3.1, largest 9.6 (1833) | the 8 ligand crystals there 4.8 to 24.2 | its own blind maximum anywhere 3.7
+   pose of 5SPJ A lies 2.5 A from the adenosine site of molecule A
+   pose of 5SPX A lies 2.0 A from the adenosine site of molecule A
+   pose of 5SPP A lies 2.1 A from the adenosine site of molecule A
+   pose of 5SPI A lies 2.7 A from the adenosine site of molecule A
+   pose of 5SQN A lies 1.0 A from the adenosine site of molecule A
+   pose of 5SQ2 A lies 2.4 A from the adenosine site of molecule A
+   pose of 5SRT A lies 2.5 A from the adenosine site of molecule A
+DONE

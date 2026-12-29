@@ -1,0 +1,17 @@
+one cluster: cluster components, rms loading [1.0, 1.0, 1.0, 1.0], rms component [0.01211, 0.01314, 0.02488, 0.00917]
+  shared block owns columns [0, 1] cluster block [2, 3]
+ligand against the rest      held-out -70435.632319 (one cluster -70250.794544) | rms of each cluster's own loading [np.float64(1.0715), np.float64(2.7839)]
+native, ligand, soaked       held-out -70435.632319 (one cluster -70250.794544) | rms of each cluster's own loading [np.float64(1.3504), np.float64(2.7839), np.float64(1.7607)]
+short cell against long      held-out -70435.632319 (one cluster -70250.794544) | rms of each cluster's own loading [np.float64(1.1026), np.float64(2.3741)]
+
+where the shared displacement fields act (rms displacement per residue, A per unit number)
+  warp 1: size 0.019 A | strongest [('B1', 0.08), ('A3', 0.06), ('B71', 0.06), ('B102', 0.06), ('B2', 0.05), ('B67', 0.05), ('A102', 0.04), ('A169', 0.04)] | at the adenosine site 0.017 against 0.019 elsewhere
+  warp 2: size 0.006 A | strongest [('B102', 0.02), ('B131', 0.02), ('B105', 0.02), ('B103', 0.02), ('B101', 0.02), ('B1', 0.01), ('B7', 0.01), ('B3', 0.01)] | at the adenosine site 0.005 against 0.006 elsewhere
+  warp 3: size 0.004 A | strongest [('B169', 0.01), ('B167', 0.01), ('A3', 0.01), ('A29', 0.01), ('B166', 0.01), ('A5', 0.01), ('B42', 0.01), ('B1', 0.01)] | at the adenosine site 0.003 against 0.004 elsewhere
+
+where the density components act
+  component 1 (shared): power at the adenosine site 0.98, elsewhere outside the protein 1.03, on protein atoms 0.96
+  component 2 (shared): power at the adenosine site 1.01, elsewhere outside the protein 0.99, on protein atoms 1.04
+  component 3 (cluster): power at the adenosine site 1.09, elsewhere outside the protein 1.03, on protein atoms 0.95
+  component 4 (cluster): power at the adenosine site 1.04, elsewhere outside the protein 1.04, on protein atoms 0.95
+DONE

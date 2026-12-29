@@ -1,0 +1,16 @@
+one cluster                  G=1 held-out over crystals -51.2116 | crystals put in their own group nan
+ligand against the rest      G=2 held-out over crystals -50.8385 | crystals put in their own group 0.84
+     gain over one cluster, per group: {0: 0.36, 1: 0.02}
+native, ligand, soaked       G=3 held-out over crystals -49.7637 | crystals put in their own group 0.53
+     gain over one cluster, per group: {0: 0.52, 1: 0.46, 2: 0.47}
+short cell against long      G=2 held-out over crystals -52.1499 | crystals put in their own group 0.71
+     gain over one cluster, per group: {0: -0.19, 1: -0.75}
+random 8 against the rest    G=2 held-out over crystals -51.1323 | crystals put in their own group 0.82
+random 8 against the rest    G=2 held-out over crystals -52.0508 | crystals put in their own group 0.82
+random 8 against the rest    G=2 held-out over crystals -51.9459 | crystals put in their own group 0.76
+random 8 against the rest    G=2 held-out over crystals -50.7573 | crystals put in their own group 0.84
+random 8 against the rest    G=2 held-out over crystals -52.3422 | crystals put in their own group 0.79
+random 8 against the rest    G=2 held-out over crystals -50.1151 | crystals put in their own group 0.81
+
+random splits of the same size: -52.3422 to -50.1151, one cluster -51.2116
+DONE 115s

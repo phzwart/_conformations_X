@@ -1,0 +1,39 @@
+profile r between fits {'z0r0': 0.85, 'z0r1': 0.79, 'r0r1': 0.92} folds against all, z0 [0.98, 0.98, 0.99, 0.96, 0.98, 0.99]
+shared-plane size per residue, median 0.0043 max 0.0171 A; look-elsewhere 5% limit z 3.9, largest z 3.7 (p 0.102)
+above the limit []
+largest 30 residues ['A3', 'A4', 'A44', 'A103', 'A107', 'A166', 'A169', 'B1', 'B3', 'B4', 'B7', 'B8', 'B33', 'B67', 'B70', 'B71', 'B72', 'B76', 'B90', 'B101', 'B102', 'B103', 'B120', 'B130', 'B131', 'B158', 'B159', 'B162', 'B168', 'B169'] of which in the top 30 of r0, r1 [21, 17]
+windows of five: limit 3.7, largest 3.0, above []
+strongest windows [('A5', 3.0), ('B90', 2.9), ('B5', 2.8), ('B88', 2.7), ('B89', 2.6), ('B91', 2.6), ('B100', 2.3), ('B3', 2.2), ('B31', 2.2), ('B6', 2.2), ('B92', 2.1), ('B32', 2.1), ('B101', 2.0), ('B138', 2.0)]
+warp, molecule A
+  Lys102 loop 99-105                 n   7 size relative to mean 1.17, random 1.13 (0.75-1.59), p high 0.397 low 0.604
+  Ile131 loop 128-134                n   7 size relative to mean 0.83, random 0.87 (0.58-1.25), p high 0.533 low 0.467
+  Phe156 loop 154-160                n   7 size relative to mean 0.90, random 1.02 (0.70-1.39), p high 0.725 low 0.276
+  three loops together               n  21 size relative to mean 0.98, random 1.02 (0.79-1.26), p high 0.612 low 0.389
+warp, molecule B
+  Lys102 loop 99-105                 n   7 size relative to mean 1.54, random 1.18 (0.79-1.67), p high 0.062 low 0.938
+  Ile131 loop 128-134                n   7 size relative to mean 1.17, random 0.94 (0.60-1.34), p high 0.118 low 0.881
+  Phe156 loop 154-160                n   7 size relative to mean 1.15, random 0.98 (0.68-1.32), p high 0.156 low 0.844
+  three loops together               n  21 size relative to mean 1.30, random 1.05 (0.82-1.30), p high 0.027 low 0.973
+warp, molecule AB
+  Lys102 loop 99-105                 n  14 size relative to mean 1.37, random 1.16 (0.89-1.47), p high 0.094 low 0.906
+  Ile131 loop 128-134                n  14 size relative to mean 1.02, random 0.92 (0.70-1.16), p high 0.189 low 0.811
+  Phe156 loop 154-160                n  14 size relative to mean 1.03, random 1.00 (0.79-1.24), p high 0.378 low 0.622
+  three loops together               n  42 size relative to mean 1.15, random 1.04 (0.89-1.19), p high 0.070 low 0.929
+density z0 power per residue: limit z 4.3; above [('B104', 10.6), ('B99', 8.3), ('A3', 7.7), ('A105', 5.4), ('A4', 5.4), ('B133', 5.4), ('B100', 5.3), ('B106', 5.2), ('B105', 5.1), ('B132', 5.1), ('B103', 4.6)]
+   A Lys102 loop 99-105     power 1.16, random signs 1.01 (97.5% 1.12) p 0.010
+   A Ile131 loop 128-134    power 0.85, random signs 1.01 (97.5% 1.13) p 1.000
+   A Phe156 loop 154-160    power 1.02, random signs 1.00 (97.5% 1.10) p 0.310
+   A ADP-ribose site        power 0.85, random signs 1.00 (97.5% 1.06) p 1.000
+   B Lys102 loop 99-105     power 1.77, random signs 1.00 (97.5% 1.11) p 0.000
+   B Ile131 loop 128-134    power 1.35, random signs 1.01 (97.5% 1.15) p 0.000
+   B Phe156 loop 154-160    power 1.03, random signs 1.00 (97.5% 1.11) p 0.240
+   B ADP-ribose site        power 0.94, random signs 1.00 (97.5% 1.07) p 0.985
+density r0 power per residue: limit z 4.3; above [('B104', 10.8), ('A3', 7.8), ('B99', 7.6), ('B105', 6.3), ('B133', 5.5), ('B100', 5.1), ('A107', 5.0), ('B103', 4.7), ('A4', 4.6), ('B102', 4.4), ('B166', 4.3)]
+   A Lys102 loop 99-105     power 1.13, random signs 1.00 (97.5% 1.12) p 0.020
+   A Ile131 loop 128-134    power 0.80, random signs 1.02 (97.5% 1.14) p 1.000
+   A Phe156 loop 154-160    power 0.99, random signs 1.00 (97.5% 1.10) p 0.575
+   A ADP-ribose site        power 0.82, random signs 1.00 (97.5% 1.06) p 1.000
+   B Lys102 loop 99-105     power 1.79, random signs 1.00 (97.5% 1.10) p 0.000
+   B Ile131 loop 128-134    power 1.31, random signs 1.01 (97.5% 1.13) p 0.000
+   B Phe156 loop 154-160    power 0.97, random signs 1.00 (97.5% 1.11) p 0.700
+   B ADP-ribose site        power 0.92, random signs 1.00 (97.5% 1.06) p 1.000

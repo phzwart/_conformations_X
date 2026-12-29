@@ -1,0 +1,16 @@
+reference cell a 88.70 c 39.56 | measured a 88.45 to 88.88, c 38.62 to 39.65
+
+lattice strain against the molecule's own affine strain, over 62 crystals
+  along a and b  lattice -0.0029 to +0.0020 | molecule takes up -0.10 of it (r -0.28)
+  along c        lattice -0.0239 to +0.0023 | molecule takes up -0.58 of it (r -0.95)
+  cross terms: molecule strain along c against lattice strain along a, slope -1.58; along a against lattice c, slope -0.03
+
+size of the fitted displacement, rms per atom: affine part 0.030 A, the rest 0.017 A
+  the non-affine part against lattice strain along c, rank r -0.85
+
+warp numbers predicted by the measured cell alone, one crystal left out each time: R2 [0.91, -0.11, -0.13]
+  same for the B-field numbers [0.72, -0.07, -0.09], for rigid and stretch 0.35
+  with the strain squared as well: warp R2 [0.93, -0.04, -0.12]
+
+ligand against soaked on what the strain does not explain: T2 3.03 p 0.443
+DONE

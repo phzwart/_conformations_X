@@ -1,0 +1,112 @@
+draw 0 columns 474 {'rigid A': 6, 'stretch A': 6, 'level0 A': 33, 'level1 A': 66, 'level2 A': 123, 'rigid B': 6, 'stretch B': 6, 'level0 B': 33, 'level1 B': 69, 'level2 B': 126} 3s
+draw 1 columns 474 {'rigid A': 6, 'stretch A': 6, 'level0 A': 33, 'level1 A': 66, 'level2 A': 123, 'rigid B': 6, 'stretch B': 6, 'level0 B': 33, 'level1 B': 69, 'level2 B': 126} 5s
+derivatives 1
+derivatives 0
+derivatives 2
+derivatives 3
+derivatives 4
+derivatives 5
+derivatives 6
+derivatives 7
+derivatives 8
+derivatives 9
+derivatives 10
+derivatives 11
+derivatives 12
+derivatives 13
+derivatives 14
+derivatives 15
+derivatives 16
+derivatives 17
+derivatives 18
+derivatives 19
+derivatives 20
+derivatives 21
+derivatives 22
+derivatives 23
+derivatives 24
+derivatives 25
+derivatives 26
+derivatives 27
+derivatives 28
+derivatives 29
+derivatives 30
+derivatives 31
+derivatives 32
+derivatives 33
+derivatives done 278s
+draw 0 fold all round 4 stretch 0.0030 level sd [0.00334, 0.0031, 0.00341] field size [0.10585, 0.07536, 0.04646, 0.03317] resolved share [1.08, 1.06, 1.08, 1.07] density 2.93e-04
+draw 1 fold all round 4 stretch 0.0030 level sd [0.00334, 0.0031, 0.00341] field size [0.10587, 0.07535, 0.04645, 0.03317] resolved share [1.08, 1.06, 1.08, 1.07] density 2.93e-04
+draw 0 fold all round 9 stretch 0.0030 level sd [0.00334, 0.0031, 0.0034] field size [0.10544, 0.07559, 0.04627, 0.03323] resolved share [1.08, 1.06, 1.08, 1.07] density 2.91e-04
+draw 1 fold all round 9 stretch 0.0030 level sd [0.00334, 0.00309, 0.0034] field size [0.10545, 0.07559, 0.04626, 0.03323] resolved share [1.08, 1.06, 1.08, 1.07] density 2.91e-04
+draw 0 fold all round 14 stretch 0.0030 level sd [0.00335, 0.0031, 0.0034] field size [0.10545, 0.07575, 0.0463, 0.03321] resolved share [1.08, 1.06, 1.08, 1.07] density 2.91e-04
+draw 1 fold all round 14 stretch 0.0030 level sd [0.00335, 0.0031, 0.0034] field size [0.10545, 0.07574, 0.04629, 0.03321] resolved share [1.08, 1.06, 1.08, 1.07] density 2.91e-04
+draw 0 fold all round 15 stretch 0.0030 level sd [0.00335, 0.0031, 0.0034] field size [0.10544, 0.07578, 0.0463, 0.03321] resolved share [1.08, 1.06, 1.08, 1.07] density 2.91e-04
+draw 0 fold all fit 196s
+draw 1 fold all round 15 stretch 0.0030 level sd [0.00335, 0.0031, 0.0034] field size [0.10545, 0.07577, 0.04629, 0.03321] resolved share [1.08, 1.06, 1.08, 1.07] density 2.91e-04
+draw 1 fold all fit 204s
+draw 0 fold 0 round 4 stretch 0.0031 level sd [0.00324, 0.00308, 0.00336] field size [0.10477, 0.07872, 0.04152, 0.02909] resolved share [1.1, 1.07, 1.1, 1.06] density 2.92e-04
+draw 0 fold 1 round 4 stretch 0.0032 level sd [0.00337, 0.00307, 0.00335] field size [0.10776, 0.06809, 0.04865, 0.03348] resolved share [1.1, 1.08, 1.11, 1.1] density 2.90e-04
+draw 0 fold 0 round 9 stretch 0.0031 level sd [0.00325, 0.00308, 0.00337] field size [0.10476, 0.07893, 0.04156, 0.02935] resolved share [1.1, 1.07, 1.1, 1.06] density 2.92e-04
+draw 0 fold 1 round 9 stretch 0.0032 level sd [0.00338, 0.00307, 0.00336] field size [0.10787, 0.0683, 0.04897, 0.03376] resolved share [1.1, 1.08, 1.1, 1.11] density 2.90e-04
+draw 0 fold 0 round 14 stretch 0.0031 level sd [0.00325, 0.00308, 0.00337] field size [0.10473, 0.0791, 0.0416, 0.02936] resolved share [1.1, 1.07, 1.1, 1.06] density 2.92e-04
+draw 0 fold 0 round 15 stretch 0.0031 level sd [0.00325, 0.00309, 0.00337] field size [0.10473, 0.07913, 0.04161, 0.02936] resolved share [1.1, 1.07, 1.1, 1.06] density 2.92e-04
+draw 0 fold 0 fit 175s
+draw 0 fold 1 round 14 stretch 0.0032 level sd [0.00338, 0.00307, 0.00336] field size [0.10786, 0.06841, 0.04898, 0.03377] resolved share [1.1, 1.08, 1.1, 1.11] density 2.90e-04
+draw 0 fold 1 round 15 stretch 0.0032 level sd [0.00338, 0.00307, 0.00336] field size [0.10786, 0.06844, 0.04899, 0.03377] resolved share [1.1, 1.08, 1.1, 1.11] density 2.90e-04
+draw 0 fold 1 fit 182s
+UCSF-P0070 199s {'scale and B': 2.0785, 'rigid': 2.1373, 'stretch': 2.1435, 'warp 1': 2.1465, 'warp 2': 2.1525, 'warp 3': 2.1546, 'warp 4': 2.1547, 'random 4': 2.1442, 'random 2': 2.1435, 'density, warp 4': 2.311, 'density, warp 2': 2.309, 'density, no warp': 2.288, 'density alone': 2.2223}
+UCSF-P0113 207s {'scale and B': 1.5014, 'rigid': 1.5651, 'stretch': 1.5716, 'warp 1': 1.5711, 'warp 2': 1.5963, 'warp 3': 1.603, 'warp 4': 1.6028, 'random 4': 1.5713, 'random 2': 1.5711, 'density, warp 4': 2.0691, 'density, warp 2': 2.0598, 'density, no warp': 1.9838, 'density alone': 1.8481}
+UCSF-P0079 225s {'scale and B': 1.9025, 'rigid': 1.984, 'stretch': 2.0112, 'warp 1': 2.0207, 'warp 2': 2.0299, 'warp 3': 2.0364, 'warp 4': 2.0365, 'random 4': 2.0109, 'random 2': 2.0112, 'density, warp 4': 2.5506, 'density, warp 2': 2.5356, 'density, no warp': 2.4728, 'density alone': 2.2698}
+UCSF-P0111 235s {'scale and B': 1.6117, 'rigid': 1.6328, 'stretch': 1.6555, 'warp 1': 1.6671, 'warp 2': 1.6677, 'warp 3': 1.6691, 'warp 4': 1.6697, 'random 4': 1.6556, 'random 2': 1.6554, 'density, warp 4': 1.8547, 'density, warp 2': 1.8512, 'density, no warp': 1.8304, 'density alone': 1.7744}
+UCSF-P0100 252s {'scale and B': 1.5023, 'rigid': 1.5702, 'stretch': 1.5732, 'warp 1': 1.5784, 'warp 2': 1.5785, 'warp 3': 1.5787, 'warp 4': 1.5786, 'random 4': 1.5729, 'random 2': 1.5738, 'density, warp 4': 1.7198, 'density, warp 2': 1.719, 'density, no warp': 1.706, 'density alone': 1.622}
+UCSF-P0101 264s {'scale and B': 1.7636, 'rigid': 1.7786, 'stretch': 1.7802, 'warp 1': 1.7802, 'warp 2': 1.7803, 'warp 3': 1.7829, 'warp 4': 1.7828, 'random 4': 1.7805, 'random 2': 1.7803, 'density, warp 4': 1.8669, 'density, warp 2': 1.8604, 'density, no warp': 1.8584, 'density alone': 1.8378}
+UCSF-P0098 279s {'scale and B': 2.3502, 'rigid': 2.3571, 'stretch': 2.3569, 'warp 1': 2.3572, 'warp 2': 2.3574, 'warp 3': 2.359, 'warp 4': 2.3598, 'random 4': 2.357, 'random 2': 2.3567, 'density, warp 4': 2.4134, 'density, warp 2': 2.4105, 'density, no warp': 2.4058, 'density alone': 2.3954}
+UCSF-P0078 289s {'scale and B': 2.2155, 'rigid': 2.2556, 'stretch': 2.2736, 'warp 1': 2.2771, 'warp 2': 2.28, 'warp 3': 2.2801, 'warp 4': 2.2837, 'random 4': 2.2734, 'random 2': 2.2735, 'density, warp 4': 2.5156, 'density, warp 2': 2.5122, 'density, no warp': 2.486, 'density alone': 2.4294}
+UCSF-P0091 306s {'scale and B': 1.5181, 'rigid': 1.6402, 'stretch': 1.6501, 'warp 1': 1.6577, 'warp 2': 1.6579, 'warp 3': 1.6682, 'warp 4': 1.6685, 'random 4': 1.6515, 'random 2': 1.6516, 'density, warp 4': 1.9035, 'density, warp 2': 1.8825, 'density, no warp': 1.86, 'density alone': 1.6876}
+UCSF-P0088 314s {'scale and B': 2.088, 'rigid': 2.1038, 'stretch': 2.1041, 'warp 1': 2.1045, 'warp 2': 2.1061, 'warp 3': 2.1074, 'warp 4': 2.1086, 'random 4': 2.1032, 'random 2': 2.1038, 'density, warp 4': 2.1794, 'density, warp 2': 2.1734, 'density, no warp': 2.1673, 'density alone': 2.1573}
+UCSF-P0072 331s {'scale and B': 1.8263, 'rigid': 1.8839, 'stretch': 1.9316, 'warp 1': 1.9439, 'warp 2': 1.9453, 'warp 3': 1.9454, 'warp 4': 1.9502, 'random 4': 1.9316, 'random 2': 1.9322, 'density, warp 4': 2.2467, 'density, warp 2': 2.2444, 'density, no warp': 2.2016, 'density alone': 2.0548}
+UCSF-P0074 339s {'scale and B': 2.0176, 'rigid': 2.0398, 'stretch': 2.0465, 'warp 1': 2.0464, 'warp 2': 2.0537, 'warp 3': 2.0537, 'warp 4': 2.0533, 'random 4': 2.0462, 'random 2': 2.0464, 'density, warp 4': 2.2169, 'density, warp 2': 2.2112, 'density, no warp': 2.197, 'density alone': 2.167}
+draw 0 fold 2 round 4 stretch 0.0031 level sd [0.00345, 0.00317, 0.00348] field size [0.10347, 0.08229, 0.0501, 0.03359] resolved share [1.09, 1.07, 1.1, 1.07] density 3.20e-04
+draw 0 fold 3 round 4 stretch 0.0029 level sd [0.00282, 0.00269, 0.00284] field size [0.09104, 0.05445, 0.04736, 0.033] resolved share [1.14, 1.13, 1.15, 1.13] density 2.18e-04
+draw 0 fold 2 round 9 stretch 0.0031 level sd [0.00345, 0.00317, 0.00348] field size [0.10332, 0.08241, 0.05013, 0.03362] resolved share [1.09, 1.07, 1.1, 1.07] density 3.20e-04
+draw 0 fold 3 round 9 stretch 0.0029 level sd [0.00282, 0.0027, 0.00284] field size [0.09106, 0.05462, 0.0473, 0.03305] resolved share [1.14, 1.13, 1.15, 1.13] density 2.18e-04
+draw 0 fold 2 round 14 stretch 0.0031 level sd [0.00345, 0.00318, 0.00348] field size [0.10333, 0.08257, 0.0502, 0.03361] resolved share [1.09, 1.07, 1.1, 1.07] density 3.20e-04
+draw 0 fold 2 round 15 stretch 0.0031 level sd [0.00345, 0.00318, 0.00348] field size [0.10333, 0.0826, 0.05022, 0.03361] resolved share [1.09, 1.07, 1.1, 1.07] density 3.20e-04
+draw 0 fold 2 fit 172s
+draw 0 fold 3 round 14 stretch 0.0029 level sd [0.00282, 0.0027, 0.00285] field size [0.09108, 0.05499, 0.04734, 0.03307] resolved share [1.14, 1.13, 1.15, 1.13] density 2.19e-04
+draw 0 fold 3 round 15 stretch 0.0029 level sd [0.00282, 0.0027, 0.00285] field size [0.09109, 0.05509, 0.04735, 0.03308] resolved share [1.14, 1.13, 1.15, 1.13] density 2.19e-04
+draw 0 fold 3 fit 169s
+UCSF-P0092 198s {'scale and B': 1.8838, 'rigid': 1.8896, 'stretch': 1.8962, 'warp 1': 1.8949, 'warp 2': 1.904, 'warp 3': 1.9038, 'warp 4': 1.9046, 'random 4': 1.8963, 'random 2': 1.8961, 'density, warp 4': 1.9721, 'density, warp 2': 1.9726, 'density, no warp': 1.9612, 'density alone': 1.9468}
+UCSF-P0096 192s {'scale and B': 1.7331, 'rigid': 1.7968, 'stretch': 1.8335, 'warp 1': 1.8489, 'warp 2': 1.8485, 'warp 3': 1.8514, 'warp 4': 1.8517, 'random 4': 1.8335, 'random 2': 1.8337, 'density, warp 4': 2.1783, 'density, warp 2': 2.1749, 'density, no warp': 2.132, 'density alone': 1.9887}
+UCSF-P0103 221s {'scale and B': 1.8013, 'rigid': 1.8335, 'stretch': 1.862, 'warp 1': 1.8724, 'warp 2': 1.8756, 'warp 3': 1.8771, 'warp 4': 1.8777, 'random 4': 1.8611, 'random 2': 1.8614, 'density, warp 4': 2.032, 'density, warp 2': 2.0277, 'density, no warp': 2.0114, 'density alone': 1.9305}
+UCSF-P0080 216s {'scale and B': 1.7503, 'rigid': 1.781, 'stretch': 1.8042, 'warp 1': 1.8135, 'warp 2': 1.8135, 'warp 3': 1.8164, 'warp 4': 1.8174, 'random 4': 1.8041, 'random 2': 1.8043, 'density, warp 4': 1.9846, 'density, warp 2': 1.9773, 'density, no warp': 1.9594, 'density alone': 1.8919}
+UCSF-P0071 247s {'scale and B': 1.8235, 'rigid': 1.8296, 'stretch': 1.8426, 'warp 1': 1.8431, 'warp 2': 1.8432, 'warp 3': 1.8441, 'warp 4': 1.8444, 'random 4': 1.8427, 'random 2': 1.8426, 'density, warp 4': 1.8947, 'density, warp 2': 1.8917, 'density, no warp': 1.8911, 'density alone': 1.8644}
+UCSF-P0102 239s {'scale and B': 1.3679, 'rigid': 1.4772, 'stretch': 1.4854, 'warp 1': 1.4862, 'warp 2': 1.5242, 'warp 3': 1.5242, 'warp 4': 1.5237, 'random 4': 1.4858, 'random 2': 1.4857, 'density, warp 4': 2.1642, 'density, warp 2': 2.1642, 'density, no warp': 2.0378, 'density alone': 1.7624}
+UCSF-P0067 272s {'scale and B': 1.7729, 'rigid': 1.7786, 'stretch': 1.7903, 'warp 1': 1.7896, 'warp 2': 1.7939, 'warp 3': 1.7974, 'warp 4': 1.7973, 'random 4': 1.7897, 'random 2': 1.7899, 'density, warp 4': 1.9116, 'density, warp 2': 1.9078, 'density, no warp': 1.8968, 'density alone': 1.8758}
+UCSF-P0083 263s {'scale and B': 1.8345, 'rigid': 1.9293, 'stretch': 1.9855, 'warp 1': 2.0074, 'warp 2': 2.0091, 'warp 3': 2.0126, 'warp 4': 2.0228, 'random 4': 1.9855, 'random 2': 1.9851, 'density, warp 4': 2.4802, 'density, warp 2': 2.469, 'density, no warp': 2.3864, 'density alone': 2.1384}
+UCSF-P0076 296s {'scale and B': 2.1411, 'rigid': 2.1821, 'stretch': 2.2109, 'warp 1': 2.2197, 'warp 2': 2.2224, 'warp 3': 2.2245, 'warp 4': 2.2245, 'random 4': 2.2102, 'random 2': 2.2109, 'density, warp 4': 2.4717, 'density, warp 2': 2.4695, 'density, no warp': 2.4321, 'density alone': 2.3544}
+UCSF-P0075 286s {'scale and B': 1.9643, 'rigid': 2.0495, 'stretch': 2.0746, 'warp 1': 2.0855, 'warp 2': 2.0995, 'warp 3': 2.104, 'warp 4': 2.1077, 'random 4': 2.0761, 'random 2': 2.075, 'density, warp 4': 2.5366, 'density, warp 2': 2.5245, 'density, no warp': 2.4703, 'density alone': 2.2849}
+UCSF-P0086 319s {'scale and B': 2.0877, 'rigid': 2.1547, 'stretch': 2.1901, 'warp 1': 2.2029, 'warp 2': 2.2049, 'warp 3': 2.2055, 'warp 4': 2.2064, 'random 4': 2.1912, 'random 2': 2.1909, 'density, warp 4': 2.4132, 'density, warp 2': 2.4113, 'density, no warp': 2.3704, 'density alone': 2.2597}
+UCSF-P0073 311s {'scale and B': 1.76, 'rigid': 1.83, 'stretch': 1.8581, 'warp 1': 1.8695, 'warp 2': 1.8871, 'warp 3': 1.8868, 'warp 4': 1.8896, 'random 4': 1.8582, 'random 2': 1.8583, 'density, warp 4': 2.427, 'density, warp 2': 2.4235, 'density, no warp': 2.334, 'density alone': 2.1402}
+draw 0 fold 4 round 4 stretch 0.0028 level sd [0.00323, 0.00295, 0.00329] field size [0.0954, 0.07676, 0.05209, 0.03187] resolved share [1.09, 1.08, 1.12, 1.06] density 2.86e-04
+draw 0 fold 5 round 4 stretch 0.0031 level sd [0.00333, 0.00313, 0.00344] field size [0.10622, 0.07788, 0.04751, 0.03084] resolved share [1.1, 1.07, 1.1, 1.05] density 3.01e-04
+draw 0 fold 4 round 9 stretch 0.0028 level sd [0.00324, 0.00295, 0.00329] field size [0.09525, 0.07695, 0.05197, 0.03184] resolved share [1.09, 1.08, 1.12, 1.06] density 2.85e-04
+draw 0 fold 5 round 9 stretch 0.0031 level sd [0.00334, 0.00313, 0.00344] field size [0.10621, 0.07805, 0.04761, 0.03082] resolved share [1.1, 1.07, 1.1, 1.05] density 3.01e-04
+draw 0 fold 4 round 14 stretch 0.0028 level sd [0.00324, 0.00295, 0.00329] field size [0.09526, 0.07713, 0.05201, 0.03183] resolved share [1.09, 1.08, 1.12, 1.06] density 2.85e-04
+draw 0 fold 5 round 14 stretch 0.0031 level sd [0.00334, 0.00314, 0.00344] field size [0.10623, 0.07822, 0.04765, 0.0308] resolved share [1.1, 1.07, 1.1, 1.05] density 3.01e-04
+draw 0 fold 4 round 15 stretch 0.0028 level sd [0.00324, 0.00296, 0.00329] field size [0.09526, 0.07717, 0.05203, 0.03182] resolved share [1.09, 1.08, 1.12, 1.06] density 2.85e-04
+draw 0 fold 4 fit 168s
+draw 0 fold 5 round 15 stretch 0.0031 level sd [0.00334, 0.00314, 0.00344] field size [0.10624, 0.07826, 0.04766, 0.03079] resolved share [1.1, 1.07, 1.1, 1.05] density 3.01e-04
+draw 0 fold 5 fit 168s
+UCSF-P0087 191s {'scale and B': 1.8365, 'rigid': 1.8959, 'stretch': 1.9566, 'warp 1': 1.9728, 'warp 2': 1.9802, 'warp 3': 1.9836, 'warp 4': 1.9836, 'random 4': 1.9573, 'random 2': 1.9577, 'density, warp 4': 2.214, 'density, warp 2': 2.2084, 'density, no warp': 2.1702, 'density alone': 2.0074}
+UCSF-P0108 193s {'scale and B': 2.1586, 'rigid': 2.1789, 'stretch': 2.1856, 'warp 1': 2.1849, 'warp 2': 2.2051, 'warp 3': 2.2077, 'warp 4': 2.2077, 'random 4': 2.1868, 'random 2': 2.1864, 'density, warp 4': 2.4049, 'density, warp 2': 2.4014, 'density, no warp': 2.3706, 'density alone': 2.3401}
+UCSF-P0084 215s {'scale and B': 2.4062, 'rigid': 2.4232, 'stretch': 2.4391, 'warp 1': 2.4421, 'warp 2': 2.4431, 'warp 3': 2.4431, 'warp 4': 2.4446, 'random 4': 2.4389, 'random 2': 2.439, 'density, warp 4': 2.5283, 'density, warp 2': 2.5281, 'density, no warp': 2.5161, 'density alone': 2.491}
+UCSF-P0099 217s {'scale and B': 2.1864, 'rigid': 2.2179, 'stretch': 2.2191, 'warp 1': 2.2192, 'warp 2': 2.219, 'warp 3': 2.2215, 'warp 4': 2.2218, 'random 4': 2.2177, 'random 2': 2.2191, 'density, warp 4': 2.3183, 'density, warp 2': 2.3132, 'density, no warp': 2.3104, 'density alone': 2.2722}
+UCSF-P0107 241s {'scale and B': 1.7219, 'rigid': 1.7717, 'stretch': 1.794, 'warp 1': 1.8041, 'warp 2': 1.8059, 'warp 3': 1.8061, 'warp 4': 1.8062, 'random 4': 1.793, 'random 2': 1.7933, 'density, warp 4': 2.0868, 'density, warp 2': 2.0848, 'density, no warp': 2.0491, 'density alone': 1.9557}
+UCSF-P0068 240s {'scale and B': 1.873, 'rigid': 1.9218, 'stretch': 1.9565, 'warp 1': 1.9633, 'warp 2': 1.9637, 'warp 3': 1.9636, 'warp 4': 1.9634, 'random 4': 1.9566, 'random 2': 1.9562, 'density, warp 4': 2.2054, 'density, warp 2': 2.2062, 'density, no warp': 2.167, 'density alone': 2.071}
+UCSF-P0097 262s {'scale and B': 1.7343, 'rigid': 1.8138, 'stretch': 1.8699, 'warp 1': 1.8865, 'warp 2': 1.8954, 'warp 3': 1.8986, 'warp 4': 1.8989, 'random 4': 1.8695, 'random 2': 1.8698, 'density, warp 4': 2.1665, 'density, warp 2': 2.1611, 'density, no warp': 2.117, 'density alone': 1.9191}
+UCSF-P0085 263s {'scale and B': 1.8046, 'rigid': 1.8122, 'stretch': 1.8202, 'warp 1': 1.8199, 'warp 2': 1.82, 'warp 3': 1.8219, 'warp 4': 1.8216, 'random 4': 1.8189, 'random 2': 1.8201, 'density, warp 4': 1.931, 'density, warp 2': 1.9306, 'density, no warp': 1.9206, 'density alone': 1.9053}
+UCSF-P0077 285s {'scale and B': 1.5305, 'rigid': 1.5642, 'stretch': 1.5856, 'warp 1': 1.5915, 'warp 2': 1.5942, 'warp 3': 1.6002, 'warp 4': 1.6, 'random 4': 1.5855, 'random 2': 1.5857, 'density, warp 4': 1.8002, 'density, warp 2': 1.7908, 'density, no warp': 1.7782, 'density alone': 1.7004}
+UCSF-P0110 286s {'scale and B': 1.8122, 'rigid': 1.8883, 'stretch': 1.957, 'warp 1': 1.976, 'warp 2': 1.9803, 'warp 3': 1.9824, 'warp 4': 1.9825, 'random 4': 1.9579, 'random 2': 1.9566, 'density, warp 4': 2.5523, 'density, warp 2': 2.549, 'density, no warp': 2.4392, 'density alone': 2.1781}
+DONE 1421s

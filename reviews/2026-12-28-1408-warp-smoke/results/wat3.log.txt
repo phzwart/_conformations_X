@@ -1,0 +1,114 @@
+share of the pattern in scale and overall B terms [0.011, 0.013, 0.009]
+limits against the map's own background: gain or loss 4.3, shift 4.7, free peak 5.5 sd
+waters above the limit: gain or loss per component [6, 25, 8] any 32 | shift [6, 4, 3] any 13 | either 45 of 582
+  |z| above 2 gain or loss: observed [146, 159, 132] background [23.8, 22.6, 24.4]
+  |z| above 3 gain or loss: observed [56, 69, 50] background [1.4, 1.4, 1.2]
+mean z of gain or loss over all waters [0.23, -0.04, 0.52] rms [1.78, 2.02, 1.69] shift rms per direction [1.3, 1.18, 1.15]
+waters above the limit, strongest first: gain(+)/loss(-) as fraction of a water per unit number, then over the full range of crystals
+   HOH 376 B 30 A4 ND2 3.1 A | comp 2 -0.046 (range 0.21) z 7.9 | shift 0.004 A (range 0.02) z 1.1 | halves -0.040 -0.044
+   HOH 514 B 28 B102 O 3.9 A | comp 2 -0.046 (range 0.21) z 7.8 | shift 0.009 A (range 0.04) z 2.4 | halves -0.039 -0.044
+   HOH 318 B 30 A3 O 2.9 A | comp 2 -0.042 (range 0.19) z 7.3 | shift 0.009 A (range 0.04) z 2.5 | halves -0.034 -0.041
+   HOH 368 B 28 A4 N 3.0 A | comp 2 -0.035 (range 0.16) z 7.0 | shift 0.007 A (range 0.03) z 2.2 | halves -0.026 -0.036
+   HOH 482 B 29 A3 N 4.2 A | comp 2 -0.038 (range 0.17) z 6.8 | shift 0.013 A (range 0.06) z 3.8 | halves -0.033 -0.037
+   HOH 509 B 31 A4 O 3.2 A | comp 2 -0.037 (range 0.17) z 6.6 | shift 0.006 A (range 0.03) z 1.6 | halves -0.029 -0.037
+   HOH 317 B 34 A3 N 2.5 A | comp 2 -0.040 (range 0.19) z 6.4 | shift 0.019 A (range 0.09) z 4.7 | halves -0.031 -0.042
+   HOH 50 B 16 B104 OE1 2.8 A | comp 2 +0.026 (range 0.12) z 6.1 | shift 0.007 A (range 0.03) z 2.5 | halves +0.022 +0.023
+   HOH 507 B 31 B102 O 2.7 A | comp 2 +0.010 (range 0.05) z 1.6 | shift 0.023 A (range 0.11) z 6.6 | halves +0.011 +0.009
+   HOH 573 B 30 A104 O 3.0 A | comp 2 -0.033 (range 0.15) z 6.0 | shift 0.007 A (range 0.03) z 2.0 | halves -0.024 -0.032
+   HOH 303 B 29 A5 N 2.9 A | comp 1 +0.038 (range 0.12) z 5.9 | shift 0.009 A (range 0.03) z 2.1 | halves +0.035 +0.038
+   HOH 145 B 25 B105 N 2.8 A | comp 2 +0.028 (range 0.13) z 5.8 | shift 0.010 A (range 0.05) z 3.2 | halves +0.023 +0.026
+   HOH 414 B 29 A106 N 3.2 A | comp 3 -0.001 (range 0.00) z 0.3 | shift 0.019 A (range 0.05) z 6.1 | halves +0.005 -0.003
+   HOH 250 B 23 A55 NZ 2.9 A | comp 2 -0.027 (range 0.13) z 5.4 | shift 0.007 A (range 0.03) z 2.3 | halves -0.020 -0.028
+   HOH 544 B 30 A28 O 3.8 A | comp 1 -0.022 (range 0.07) z 3.0 | shift 0.025 A (range 0.08) z 5.8 | halves -0.016 -0.019
+   HOH 570 B 28 A104 O 3.0 A | comp 1 +0.006 (range 0.02) z 0.9 | shift 0.025 A (range 0.08) z 5.8 | halves +0.003 +0.010
+   HOH 425 B 30 A107 OE1 3.5 A | comp 2 -0.030 (range 0.14) z 5.3 | shift 0.004 A (range 0.02) z 1.0 | halves -0.021 -0.031
+   HOH 512 B 20 A156 N 4.6 A | comp 2 -0.024 (range 0.11) z 5.2 | shift 0.005 A (range 0.03) z 1.9 | halves -0.024 -0.022
+   HOH 310 B 26 B80 O 4.3 A | comp 3 +0.021 (range 0.06) z 5.2 | shift 0.005 A (range 0.01) z 1.6 | halves +0.013 +0.024
+   HOH 369 B 27 B135 OD2 2.6 A | comp 2 +0.013 (range 0.06) z 2.5 | shift 0.021 A (range 0.10) z 5.6 | halves +0.011 +0.012
+   HOH 397 B 32 A3 O 4.5 A | comp 2 -0.031 (range 0.14) z 5.1 | shift 0.008 A (range 0.04) z 2.3 | halves -0.023 -0.032
+   HOH 391 B 29 B104 OE2 3.5 A | comp 2 +0.026 (range 0.12) z 5.1 | shift 0.005 A (range 0.03) z 1.5 | halves +0.018 +0.026
+   HOH 439 B 29 A138 NE2 4.1 A | comp 2 -0.027 (range 0.12) z 5.0 | shift 0.011 A (range 0.05) z 3.0 | halves -0.020 -0.027
+   HOH 526 B 33 A55 NZ 4.8 A | comp 2 -0.032 (range 0.15) z 5.0 | shift 0.013 A (range 0.06) z 3.2 | halves -0.024 -0.033
+   HOH 546 B 34 A3 N 3.5 A | comp 2 -0.033 (range 0.15) z 4.9 | shift 0.010 A (range 0.04) z 2.6 | halves -0.030 -0.030
+   HOH 97 B 20 B20 N 2.8 A | comp 2 +0.021 (range 0.10) z 4.9 | shift 0.005 A (range 0.02) z 1.7 | halves +0.019 +0.019
+   HOH 466 B 24 B2 SD 4.0 A | comp 1 -0.028 (range 0.09) z 4.9 | shift 0.009 A (range 0.03) z 2.1 | halves -0.017 -0.027
+   HOH 581 B 31 A29 NZ 2.2 A | comp 1 +0.002 (range 0.01) z 0.2 | shift 0.026 A (range 0.08) z 5.3 | halves +0.007 +0.001
+   HOH 313 B 27 A157 OD1 3.6 A | comp 1 -0.015 (range 0.05) z 2.3 | shift 0.022 A (range 0.07) z 5.2 | halves -0.015 -0.011
+   HOH 371 B 25 A55 NZ 4.9 A | comp 2 -0.022 (range 0.10) z 4.8 | shift 0.008 A (range 0.04) z 2.4 | halves -0.022 -0.019
+   HOH 398 B 27 A82 O 5.1 A | comp 3 +0.012 (range 0.03) z 2.9 | shift 0.014 A (range 0.04) z 5.2 | halves +0.010 +0.012
+   HOH 542 B 26 A159 O 2.7 A | comp 1 -0.007 (range 0.02) z 1.1 | shift 0.022 A (range 0.07) z 5.0 | halves -0.006 -0.004
+   HOH 428 B 30 B6 O 4.6 A | comp 2 +0.004 (range 0.02) z 0.6 | shift 0.017 A (range 0.08) z 5.0 | halves +0.001 +0.005
+   HOH 288 B 29 B42 OH 4.3 A | comp 3 +0.019 (range 0.05) z 4.0 | shift 0.015 A (range 0.04) z 5.0 | halves +0.018 +0.016
+   HOH 102 B 17 A119 ND1 2.9 A | comp 2 +0.019 (range 0.09) z 4.5 | shift 0.003 A (range 0.01) z 1.0 | halves +0.016 +0.016
+   HOH 170 B 20 B82 N 4.7 A | comp 3 +0.018 (range 0.05) z 4.5 | shift 0.007 A (range 0.02) z 2.7 | halves +0.012 +0.022
+   HOH 442 B 28 B33 OG1 4.4 A | comp 3 +0.021 (range 0.06) z 4.5 | shift 0.004 A (range 0.01) z 1.1 | halves +0.015 +0.022
+   HOH 171 B 21 A14 OD2 2.9 A | comp 3 +0.018 (range 0.05) z 4.5 | shift 0.001 A (range 0.00) z 0.4 | halves +0.014 +0.019
+   HOH 389 B 29 B106 N 3.1 A | comp 2 +0.023 (range 0.11) z 4.5 | shift 0.008 A (range 0.04) z 2.4 | halves +0.017 +0.022
+   HOH 263 B 23 B77 N 2.9 A | comp 2 +0.022 (range 0.10) z 4.5 | shift 0.002 A (range 0.01) z 0.6 | halves +0.018 +0.020
+   HOH 200 B 21 B135 N 3.0 A | comp 2 +0.019 (range 0.09) z 4.4 | shift 0.005 A (range 0.02) z 1.5 | halves +0.014 +0.017
+   HOH 81 B 19 B76 NZ 3.4 A | comp 2 +0.004 (range 0.02) z 1.0 | shift 0.013 A (range 0.06) z 4.8 | halves +0.003 +0.004
+   HOH 558 B 28 A162 OD1 3.3 A | comp 1 -0.005 (range 0.02) z 0.8 | shift 0.023 A (range 0.07) z 4.8 | halves -0.006 -0.003
+   HOH 217 B 25 A31 O 2.9 A | comp 1 +0.027 (range 0.08) z 4.3 | shift 0.015 A (range 0.05) z 3.4 | halves +0.023 +0.027
+   HOH 456 B 28 B77 O 4.8 A | comp 3 +0.020 (range 0.06) z 4.3 | shift 0.006 A (range 0.02) z 2.1 | halves +0.015 +0.019
+by nearest residue [('A3', 5), ('A55', 3), ('A4', 3), ('B104', 2), ('B135', 2), ('B77', 2), ('B102', 2), ('A104', 2), ('B76', 1), ('B20', 1), ('A119', 1), ('B105', 1), ('B82', 1), ('A14', 1), ('A31', 1), ('B42', 1), ('A5', 1), ('B80', 1), ('A157', 1), ('B106', 1), ('A82', 1), ('A106', 1), ('A107', 1), ('B6', 1), ('A138', 1)]
+B of waters above the limit, median 28, others 24
+   Lys102 loop A waters 27 above the limit 4
+   Lys102 loop B waters 25 above the limit 6
+   Ile131 loop A waters 14 above the limit 0
+   Ile131 loop B waters 14 above the limit 2
+   Phe156 loop A waters 12 above the limit 3
+   Phe156 loop B waters 13 above the limit 0
+   start A waters 13 above the limit 9
+   start B waters 10 above the limit 2
+
+free peaks above 5.5 sd 37 Counter({'modelled water': 17, 'empty site, bonded': 6, 'protein': 6, 'beside protein': 5, 'beside a water': 2, 'empty, no partner': 1})
+share of the cell: at modelled waters 0.043, protein 0.222
+modelled water 17
+   comp 2 +8.3 sd +0.059 e/A3 | atom 2.5 B104 OE1 | water 0.3 HOH 50 | polar 2.5 B104 OE1 | [67.9, 86.0, 10.3]
+   comp 2 -8.0 sd -0.056 e/A3 | atom 3.7 B9 O | water 0.4 HOH 514 | polar 3.7 B9 O | [70.1, 85.2, 19.4]
+   comp 2 -6.8 sd -0.048 e/A3 | atom 2.8 A3 O | water 0.2 HOH 318 | polar 2.8 A3 O | [32.4, 21.7, 2.9]
+   comp 2 -6.8 sd -0.048 e/A3 | atom 2.9 A4 ND2 | water 0.3 HOH 376 | polar 2.9 A4 ND2 | [29.7, 23.1, 39.2]
+   comp 2 -6.5 sd -0.046 e/A3 | atom 3.6 A55 CE | water 0.5 HOH 482 | polar 4.2 A3 N | [63.0, 61.2, 21.0]
+   comp 2 -6.4 sd -0.045 e/A3 | atom 1.8 A3 N | water 0.7 HOH 317 | polar 1.8 A3 N | [24.4, 60.8, 11.5]
+   comp 2 -6.3 sd -0.045 e/A3 | atom 3.6 A3 N | water 0.3 HOH 546 | polar 3.6 A3 N | [24.4, 63.9, 11.5]
+   comp 2 -6.0 sd -0.042 e/A3 | atom 3.3 A160 CD2 | water 0.4 HOH 512 | polar 4.4 A156 N | [31.9, 46.6, 31.7]
+   comp 2 -5.8 sd -0.041 e/A3 | atom 3.1 A55 NZ | water 0.4 HOH 250 | polar 3.1 A55 NZ | [61.2, 28.4, 29.3]
+   comp 3 +5.8 sd +0.035 e/A3 | atom 3.7 B82 CG2 | water 0.3 HOH 170 | polar 4.7 B82 N | [3.5, 51.0, 29.3]
+   comp 2 -5.8 sd -0.041 e/A3 | atom 3.2 A4 N | water 0.3 HOH 368 | polar 3.2 A4 N | [60.3, 30.2, 30.9]
+   comp 2 -5.7 sd -0.040 e/A3 | atom 3.0 A106 CG2 | water 0.2 HOH 509 | polar 3.4 A4 O | [63.4, 33.3, 35.0]
+   comp 1 +5.6 sd +0.052 e/A3 | atom 2.6 A152 OH | water 0.4 HOH 127 | polar 2.6 A152 OH | [58.1, 59.0, 17.3]
+   comp 2 -5.6 sd -0.040 e/A3 | atom 2.2 B102 O | water 1.0 HOH 507 | polar 2.2 B102 O | [82.9, 17.3, 26.4]
+   comp 2 -5.6 sd -0.040 e/A3 | atom 3.0 A104 O | water 0.2 HOH 573 | polar 3.0 A104 O | [24.4, 51.0, 16.1]
+   comp 3 +5.6 sd +0.034 e/A3 | atom 4.3 B42 CE2 | water 0.7 HOH 288 | polar 4.4 B4 O | [86.5, 27.1, 27.2]
+empty site, bonded 6
+   comp 2 -6.8 sd -0.048 e/A3 | atom 3.0 A3 N | water 4.2 HOH 546 | polar 3.0 A3 N | [24.0, 62.5, 15.7]
+   comp 1 +6.5 sd +0.060 e/A3 | atom 2.3 A150 CB | water 2.5 HOH 334 | polar 2.5 A150 OD1 | [24.4, 59.4, 5.8]
+   comp 2 -6.1 sd -0.043 e/A3 | atom 2.3 A150 CB | water 2.5 HOH 334 | polar 2.5 A150 OD1 | [59.4, 64.3, 15.7]
+   comp 2 -5.9 sd -0.042 e/A3 | atom 2.5 A107 OE1 | water 2.7 HOH 425 | polar 2.5 A107 OE1 | [24.4, 61.2, 18.1]
+   comp 2 -5.9 sd -0.041 e/A3 | atom 3.7 A3 CG2 | water 2.8 HOH 526 | polar 4.8 A55 NZ | [26.2, 29.3, 2.9]
+   comp 2 -5.5 sd -0.039 e/A3 | atom 2.9 A105 CG | water 2.5 HOH 318 | polar 2.9 A105 OD1 | [32.8, 19.5, 4.1]
+beside a water 2
+   comp 2 -7.2 sd -0.051 e/A3 | atom 3.2 A80 O | water 1.5 HOH 65 | polar 3.2 A80 O | [79.4, 37.3, 14.4]
+   comp 2 -5.6 sd -0.040 e/A3 | atom 2.9 B90 O | water 1.2 HOH 547 | polar 2.9 B90 O | [81.2, 53.2, 21.8]
+beside protein 5
+   comp 2 -7.0 sd -0.049 e/A3 | atom 1.8 A107 OE1 | water 2.9 HOH 509 | polar 1.8 A107 OE1 | [57.2, 64.8, 26.8]
+   comp 2 -6.5 sd -0.046 e/A3 | atom 1.7 B104 CA | water 1.8 HOH 145 | polar 1.8 B105 N | [70.1, 80.3, 13.6]
+   comp 2 -5.9 sd -0.041 e/A3 | atom 1.3 A105 CA | water 3.1 HOH 414 | polar 1.9 A105 OD1 | [35.5, 20.8, 6.2]
+   comp 1 -5.8 sd -0.053 e/A3 | atom 1.8 A101 O | water 2.8 HOH 501 | polar 1.8 A101 O | [23.5, 42.6, 15.2]
+   comp 1 +5.8 sd +0.053 e/A3 | atom 2.0 A150 CB | water 3.5 HOH 334 | polar 2.8 A150 ND2 | [63.4, 29.3, 23.9]
+protein 6
+   comp 2 -5.9 sd -0.042 e/A3 | atom 0.9 A105 CB | water 3.5 HOH 464 | polar 2.2 A105 OD2 | [53.7, 69.6, 25.6]
+   comp 2 -5.8 sd -0.041 e/A3 | atom 1.2 A106 N | water 3.8 HOH 414 | polar 1.2 A106 N | [66.5, 34.6, 38.3]
+   comp 2 -5.8 sd -0.041 e/A3 | atom 0.5 B105 CB | water 3.5 HOH 145 | polar 2.4 B105 OD2 | [17.7, 12.0, 33.0]
+   comp 2 -5.7 sd -0.040 e/A3 | atom 0.5 B5 O | water 4.0 HOH 179 | polar 0.5 B5 O | [85.2, 65.2, 11.1]
+   comp 3 -5.7 sd -0.035 e/A3 | atom 0.9 B74 CB | water 4.6 HOH 214 | polar 1.8 B74 N | [0.0, 31.0, 24.3]
+   comp 2 +5.6 sd +0.040 e/A3 | atom 1.2 B134 N | water 3.1 HOH 320 | polar 1.2 B134 N | [77.6, 83.4, 6.6]
+empty, no partner 1
+   comp 2 -7.2 sd -0.051 e/A3 | atom 3.7 A107 CG | water 3.8 HOH 318 | polar 4.2 A3 O | [29.3, 20.0, 4.5]
+
+share of the pattern predicted on held-out reflections, components 1 to 3
+  modelled waters, gain, shift, B [0.031, 0.037, 0.007] (penalty 1.00, columns 2910)
+  modelled waters, gain only [0.015, 0.023, 0.009] (penalty 1.00, columns 582)
+  as many made-up waters at empty places [-0.01, -0.012, -0.009] (penalty 3.00, columns 2910)
+  protein atoms, shift and B [0.033, 0.055, 0.021] (penalty 3.00, columns 10168)
+  protein and waters [0.067, 0.113, 0.017] (penalty 1.00, columns 13078)

@@ -1,0 +1,16 @@
+frozen series ready 160s
+UCSF-P0102 setting, as is and swapped [0.982 0.109]
+UCSF-P0102 n 10914 cell [88.78, 39.54] I/s 66.8 k_sol 0.35 B_sol 37 B -0.5 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.055, 0.055] 4s
+    lo share of the reflections of the series that were measured 1.000
+UCSF-P0102 n 41044 cell [88.78, 39.54] I/s 54.8 k_sol 0.37 B_sol 51 B -0.1 sigmaA [0.97, 0.96, 0.95, 0.95] placed to [0.055, 0.055] 9s
+    hi share of the reflections of the series that were measured 1.000
+  columns against the stored ones, worst r 1.00000 worst size ratio 0.0
+  numbers against the stored ones, largest difference 0.0025 | maps against the stored ones, r {'rigid': 1.0, 'movement': 1.0, 'density': 1.0} 215s
+UCSF-P0075 setting, as is and swapped [0.986 0.109]
+UCSF-P0075 n 10847 cell [88.73, 39.47] I/s 77.7 k_sol 0.35 B_sol 36 B 0.1 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.046, 0.049] 3s
+    lo share of the reflections of the series that were measured 0.997
+UCSF-P0075 n 40807 cell [88.73, 39.47] I/s 60.3 k_sol 0.37 B_sol 51 B 0.4 sigmaA [0.97, 0.96, 0.95, 0.96] placed to [0.046, 0.049] 9s
+    hi share of the reflections of the series that were measured 0.998
+  columns against the stored ones, worst r 1.00000 worst size ratio 0.0
+  numbers against the stored ones, largest difference 0.0000 | maps against the stored ones, r {'rigid': 1.0, 'movement': 1.0, 'density': 1.0} 272s
+DONE

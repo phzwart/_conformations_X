@@ -1,0 +1,23 @@
+earlier map against Stein by size of the model amplitude
+  P1908 [('e 0.0-0.1', 'share of refl 0.03', 'r -0.02', 'rms earlier 0.323 Stein 0.081'), ('e 0.1-0.4', 'share of refl 0.13', 'r 0.41', 'rms earlier 0.067 Stein 0.035'), ('e 0.4-0.8', 'share of refl 0.33', 'r 0.97', 'rms earlier 0.029 Stein 0.034'), ('e 0.8-9.0', 'share of refl 0.51', 'r 0.99', 'rms earlier 0.026 Stein 0.032')]
+  P0604 [('e 0.0-0.1', 'share of refl 0.03', 'r 0.01', 'rms earlier 0.431 Stein 0.102'), ('e 0.1-0.4', 'share of refl 0.13', 'r 0.34', 'rms earlier 0.120 Stein 0.054'), ('e 0.4-0.8', 'share of refl 0.33', 'r 0.74', 'rms earlier 0.050 Stein 0.050'), ('e 0.8-9.0', 'share of refl 0.51', 'r 0.91', 'rms earlier 0.030 Stein 0.042')]
+  P0102 [('e 0.0-0.1', 'share of refl 0.03', 'r -0.02', 'rms earlier 0.461 Stein 0.100'), ('e 0.1-0.4', 'share of refl 0.13', 'r 0.39', 'rms earlier 0.138 Stein 0.057'), ('e 0.4-0.8', 'share of refl 0.33', 'r 0.65', 'rms earlier 0.064 Stein 0.049'), ('e 0.8-9.0', 'share of refl 0.51', 'r 1.00', 'rms earlier 0.039 Stein 0.046')]
+
+Stein, after movement , e/A3 at the four places of the two crystals, water of full occupancy there [1.6699999570846558, 1.6799999475479126, 1.659999966621399, 1.690000057220459]
+   A80 O: P0102 +0.327 P0113 +0.256 | the 32: sd 0.038, range -0.079 to +0.063 | as part of a water 0.20 0.15
+   A107 CG: P0102 +0.287 P0113 +0.295 | the 32: sd 0.049, range -0.078 to +0.117 | as part of a water 0.17 0.18
+   A107 OE1: P0102 +0.284 P0113 +0.247 | the 32: sd 0.047, range -0.100 to +0.108 | as part of a water 0.17 0.15
+   A106 CG2: P0102 +0.212 P0113 +0.146 | the 32: sd 0.047, range -0.110 to +0.082 | as part of a water 0.13 0.09
+   P0102 blind, strongest places against the 32 (place, base levels, distance to the four) [('B90 NZ', 5.1, 19.1), ('A80 O', 5.1, 0.2), ('A159 OD1', 5.0, 18.9), ('A115 OD1', 4.6, 4.9), ('B80 OG', 4.5, 5.0)]
+   P0113 blind, strongest places against the 32 (place, base levels, distance to the four) [('A119 ND1', 5.1, 15.7), ('B115 OD1', 4.8, 4.8), ('B90 NZ', 4.6, 19.1), ('A156 CZ', 4.5, 16.8), ('A80 O', 4.5, 0.2)]
+
+Stein, after density , e/A3 at the four places of the two crystals, water of full occupancy there [1.6699999570846558, 1.6799999475479126, 1.659999966621399, 1.690000057220459]
+   A80 O: P0102 +0.230 P0113 +0.174 | the 32: sd 0.028, range -0.050 to +0.068 | as part of a water 0.14 0.10
+   A107 CG: P0102 +0.106 P0113 +0.135 | the 32: sd 0.020, range -0.032 to +0.047 | as part of a water 0.06 0.08
+   A107 OE1: P0102 +0.107 P0113 +0.098 | the 32: sd 0.022, range -0.043 to +0.043 | as part of a water 0.06 0.06
+   A106 CG2: P0102 +0.069 P0113 +0.034 | the 32: sd 0.022, range -0.060 to +0.055 | as part of a water 0.04 0.02
+   P0102 blind, strongest places against the 32 (place, base levels, distance to the four) [('B90 NZ', 6.1, 19.1), ('A163 CB', 5.5, 19.4), ('B148 O', 5.3, 5.0), ('A63 O', 5.3, 19.3), ('B67 CB', 5.2, 20.7)]
+   P0113 blind, strongest places against the 32 (place, base levels, distance to the four) [('A119 ND1', 5.4, 15.7), ('B120 OE1', 5.2, 8.4), ('B22 OD2', 5.1, 16.5), ('B67 CB', 5.1, 20.9), ('B90 NZ', 4.9, 16.4)]
+
+r of the Stein maps with P0113: P0102 0.83, next 0.47
+DONE

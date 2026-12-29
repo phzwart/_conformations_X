@@ -1,0 +1,340 @@
+
+==================== UCSF-P1908
+setting: as is, swapped [0.99  0.106]
+UCSF-P1908 n 10909 cell [88.73, 39.55] I/s 49.4 k_sol 0.34 B_sol 35 B -1.1 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.041, 0.04] 4s
+    lo share of the reflections of the series that were measured 0.999
+UCSF-P1908 n 40987 cell [88.73, 39.55] I/s 40.7 k_sol 0.36 B_sol 50 B -1.0 sigmaA [0.97, 0.96, 0.96, 0.96] placed to [0.041, 0.04] 8s
+    hi share of the reflections of the series that were measured 0.999
+place in the series, spreads of the 32: warp [-0.5, 1.7, 0.2] B [1.0, 0.5, -0.6] density [-0.6, 1.2, -0.9] rigid and stretch, largest 2.6
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.13 (32: 0.18)', 'movement': '0.21 (32: 0.23)', 'density': '0.44 (32: 0.48)'} | total difference against the median of the 32: 1.20
+ligand [('LAB', 'molecule', 'A', 19, 'atoms, occupancy in the file 0.08', 'B 14', 'placed to 0.08 A')]
+peaks after scale : limit 5.4 sd, above it 4, on the ligand 2 | best on the ligand: rank [(1, 6.4), (2, 6.2), (7, 5.3), (9, 5.1)]
+peaks after movement : limit 5.2 sd, above it 10, on the ligand 4 | best on the ligand: rank [(1, 6.6), (2, 6.5), (3, 6.4), (7, 5.4)]
+     +6.6 A156 N 3.0 A, HOH 62 1.5 A | ligand 0.3 A
+     +6.5 A23 N 2.8 A, HOH 55 1.4 A | ligand 0.4 A
+     +6.4 A49 N 3.6 A, HOH 336 1.3 A | ligand 0.5 A
+     -5.5 A129 O 0.3 A, HOH 5 3.1 A | ligand 4.6 A
+     -5.5 A130 N 4.0 A, HOH 221 0.5 A | ligand 1.6 A
+     -5.5 A129 O 2.9 A, HOH 5 0.5 A | ligand 4.5 A
+     +5.4 A130 CA 4.1 A, HOH 340 2.1 A | ligand 0.4 A
+     -5.4 A10 CD1 3.3 A, HOH 336 0.6 A | ligand 1.6 A
+     -5.4 A128 O 0.3 A, HOH 39 4.5 A | ligand 7.5 A
+     -5.2 A132 CZ 0.6 A, HOH 70 3.4 A | ligand 8.9 A
+peaks after density : limit 5.4 sd, above it 4, on the ligand 1 | best on the ligand: rank [(1, 7.0), (5, 5.4), (7, 5.1)]
+     +7.0 A49 CA 3.7 A, HOH 336 1.3 A | ligand 0.4 A
+     -6.5 A156 CB 3.0 A, HOH 62 0.4 A | ligand 1.5 A
+     -6.3 A129 O 2.9 A, HOH 5 0.4 A | ligand 4.2 A
+     -6.2 A128 O 0.3 A, HOH 39 4.5 A | ligand 7.5 A
+     +5.4 A23 N 2.9 A, HOH 55 1.1 A | ligand 0.2 A
+     -5.2 A132 CZ 0.6 A, HOH 70 3.4 A | ligand 8.9 A
+     +5.1 A156 CB 4.1 A, HOH 110 1.6 A | ligand 0.4 A
+     -5.0 A129 O 0.3 A, HOH 5 2.8 A | ligand 4.3 A
+     -5.0 A131 N 2.6 A, HOH 32 0.3 A | ligand 2.2 A
+     -4.9 A126 O 2.5 A, HOH 53 0.4 A | ligand 3.0 A
+molecule A poses 1 occupancy in the file, sum 0.08; waters in the way [32, 55, 62, 110, 196, 221, 336, 340, 512]
+   scale     occupancy 0.051 | DMSO crystals mean 0.001 sd 0.002 largest 0.007 | 20 sd | ligand alone 0.038 (sd 0.002) | waters [-0.03, -0.06, -0.07, -0.04, -0.03, -0.04, -0.11, -0.06, -0.03] | map at the atoms 3.3 sd, r with the ligand density 0.67
+   rigid     occupancy 0.049 | DMSO crystals mean 0.000 sd 0.002 largest 0.005 | 24 sd | ligand alone 0.037 (sd 0.002) | waters [-0.03, -0.05, -0.06, -0.03, -0.03, -0.04, -0.1, -0.06, -0.04] | map at the atoms 3.1 sd, r with the ligand density 0.66
+   movement  occupancy 0.052 | DMSO crystals mean 0.001 sd 0.002 largest 0.003 | 30 sd | ligand alone 0.038 (sd 0.002) | waters [-0.04, -0.06, -0.07, -0.04, -0.03, -0.05, -0.11, -0.06, -0.04] | map at the atoms 3.3 sd, r with the ligand density 0.67
+   density   occupancy 0.048 | DMSO crystals mean 0.000 sd 0.002 largest 0.005 | 24 sd | ligand alone 0.033 (sd 0.002) | waters [-0.03, -0.04, -0.08, -0.04, -0.03, -0.03, -0.1, -0.04, -0.01] | map at the atoms 2.8 sd, r with the ligand density 0.61
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 492 against at most 159
+   ligand and waters taken out: limit 5.0, peaks above 4, share of the map's power removed 0.01; within 8 A of the ligand
+       -5.5 A129 O 0.3 A, HOH 5 3.1 A | ligand 4.6 A
+       -5.4 A129 O 2.9 A, HOH 5 0.5 A | ligand 4.5 A
+       -5.3 A128 O 0.3 A, HOH 39 4.5 A | ligand 7.5 A
+66s
+
+==================== UCSF-P2385
+setting: as is, swapped [0.979 0.107]
+UCSF-P2385 n 10688 cell [88.73, 39.46] I/s 41.9 k_sol 0.36 B_sol 37 B 1.9 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.058, 0.062] 3s
+    lo share of the reflections of the series that were measured 0.982
+UCSF-P2385 n 40305 cell [88.73, 39.46] I/s 32.6 k_sol 0.38 B_sol 52 B 1.6 sigmaA [0.97, 0.95, 0.95, 0.95] placed to [0.058, 0.062] 9s
+    hi share of the reflections of the series that were measured 0.986
+place in the series, spreads of the 32: warp [2.2, 3.0, 2.2] B [-1.1, 3.6, 1.9] density [2.2, 0.1, -1.9] rigid and stretch, largest 5.0
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.24 (32: 0.18)', 'movement': '0.34 (32: 0.23)', 'density': '0.66 (32: 0.48)'} | total difference against the median of the 32: 4.47
+ligand [('LAB', 'molecule', 'A', 26, 'atoms, occupancy in the file 0.10', 'B 21', 'placed to 0.10 A')]
+peaks after scale : limit 5.2 sd, above it 14, on the ligand 1 | best on the ligand: rank [(11, -5.2), (21, 4.9), (28, -4.7), (51, -4.4)]
+peaks after movement : limit 5.2 sd, above it 1, on the ligand 0 | best on the ligand: rank [(7, -4.5)]
+     -5.5 A47 N 2.7 A, HOH 158 0.4 A | ligand 8.2 A
+     +5.0 A157 CG 2.1 A, HOH 164 3.1 A | ligand 7.6 A
+     -4.8 A135 N 2.7 A, HOH 106 0.4 A | ligand 11.7 A
+     -4.8 A129 O 0.5 A, HOH 5 2.4 A | ligand 2.9 A
+     -4.7 A49 N 2.8 A, HOH 10 0.5 A | ligand 1.6 A
+     -4.6 A131 CD1 0.7 A, HOH 356 3.3 A | ligand 4.4 A
+     -4.5 A129 O 2.9 A, HOH 5 0.5 A | ligand 1.3 A
+     -4.5 B145 OD2 0.8 A, HOH 321 2.4 A | ligand 30.0 A
+     +4.5 A38 O 2.7 A, HOH 8 0.9 A | ligand 3.5 A
+     -4.4 B59 CB 5.6 A, HOH 186 4.2 A | ligand 23.2 A
+peaks after density : limit 5.1 sd, above it 4, on the ligand 3 | best on the ligand: rank [(1, -6.1), (2, -5.5), (3, 5.3), (5, 5.0)]
+     -6.1 A49 N 3.2 A, HOH 10 0.4 A | ligand 1.3 A
+     -5.5 A129 O 2.9 A, HOH 5 0.5 A | ligand 1.3 A
+     +5.3 A130 CA 3.4 A, HOH 32 1.7 A | ligand 0.3 A
+     -5.1 A129 O 0.5 A, HOH 5 2.4 A | ligand 2.9 A
+     +5.0 A49 CG2 3.2 A, HOH 53 1.7 A | ligand 0.7 A
+     +4.9 A38 O 2.7 A, HOH 8 0.9 A | ligand 3.5 A
+     +4.9 A156 N 3.6 A, HOH 62 1.1 A | ligand 0.4 A
+     -4.8 A131 N 3.1 A, HOH 32 0.2 A | ligand 1.7 A
+     -4.8 A14 OD2 2.7 A, HOH 171 0.6 A | ligand 13.8 A
+     +4.7 A160 CD2 1.3 A, HOH 512 2.3 A | ligand 4.4 A
+molecule A poses 1 occupancy in the file, sum 0.10; waters in the way [5, 10, 32, 44, 53, 62, 221, 292, 308, 326, 336, 340, 512, 567]
+   scale     occupancy 0.065 | DMSO crystals mean -0.001 sd 0.002 largest 0.005 | 27 sd | ligand alone 0.047 (sd 0.002) | waters [-0.08, -0.1, -0.06, -0.06, -0.04, -0.06, -0.07, 0.06, -0.03, -0.06, -0.05, -0.07, -0.07, -0.03] | map at the atoms 1.8 sd, r with the ligand density 0.46
+   rigid     occupancy 0.063 | DMSO crystals mean -0.002 sd 0.003 largest 0.004 | 24 sd | ligand alone 0.045 (sd 0.002) | waters [-0.09, -0.08, -0.04, -0.02, -0.03, -0.05, -0.06, 0.06, -0.02, -0.05, -0.05, -0.05, -0.07, -0.06] | map at the atoms 1.6 sd, r with the ligand density 0.47
+   movement  occupancy 0.057 | DMSO crystals mean -0.001 sd 0.003 largest 0.004 | 19 sd | ligand alone 0.044 (sd 0.002) | waters [-0.08, -0.08, -0.06, -0.07, -0.06, -0.04, -0.03, 0.04, -0.04, -0.03, -0.03, -0.06, -0.04, -0.01] | map at the atoms 1.5 sd, r with the ligand density 0.36
+   density   occupancy 0.064 | DMSO crystals mean -0.000 sd 0.002 largest 0.004 | 31 sd | ligand alone 0.036 (sd 0.002) | waters [-0.1, -0.1, -0.05, -0.05, -0.02, -0.05, -0.1, 0.08, -0.01, -0.05, -0.09, -0.06, 0.01, -0.13] | map at the atoms 2.0 sd, r with the ligand density 0.48
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 560 against at most 233
+   ligand and waters taken out: limit 5.1, peaks above 1, share of the map's power removed 0.01; within 8 A of the ligand
+68s
+
+==================== UCSF-P1936
+setting: as is, swapped [0.985 0.108]
+UCSF-P1936 n 10884 cell [88.75, 39.48] I/s 48.4 k_sol 0.35 B_sol 36 B 0.2 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.045, 0.053] 3s
+    lo share of the reflections of the series that were measured 0.999
+UCSF-P1936 n 40937 cell [88.75, 39.48] I/s 39.8 k_sol 0.36 B_sol 51 B 0.3 sigmaA [0.97, 0.96, 0.95, 0.96] placed to [0.045, 0.053] 10s
+    hi share of the reflections of the series that were measured 1.000
+place in the series, spreads of the 32: warp [0.5, -2.0, -0.8] B [-1.2, -2.0, 0.4] density [0.3, -2.1, 1.0] rigid and stretch, largest 2.6
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.16 (32: 0.18)', 'movement': '0.24 (32: 0.23)', 'density': '0.45 (32: 0.48)'} | total difference against the median of the 32: 1.88
+ligand [('LAB', 'molecule', 'A', 20, 'atoms, occupancy in the file 0.20', 'B 23', 'placed to 0.03 A')]
+peaks after scale : limit 5.2 sd, above it 6, on the ligand 3 | best on the ligand: rank [(1, 10.8), (2, 6.7), (3, 6.0), (16, 4.6)]
+peaks after movement : limit 5.0 sd, above it 11, on the ligand 4 | best on the ligand: rank [(1, 10.2), (3, 6.7), (4, 6.4), (6, 5.7)]
+     +10.2 A33 OG1 3.6 A, HOH 90 1.2 A | ligand 0.2 A
+     +7.0 A103 O 2.9 A, HOH 217 3.0 A | ligand 4.0 A
+     +6.7 A4 CB 3.6 A, HOH 397 0.4 A | ligand 0.6 A
+     +6.4 A105 CA 3.4 A, HOH 414 1.6 A | ligand 0.7 A
+     +6.3 A156 N 2.2 A, HOH 110 1.1 A | ligand 19.9 A
+     +5.7 A103 O 3.4 A, HOH 522 1.6 A | ligand 0.2 A
+     +5.1 B103 N 1.5 A, HOH 507 5.8 A | ligand 23.4 A
+     -5.1 A70 O 3.3 A, HOH 147 0.7 A | ligand 28.8 A
+     +5.0 A3 N 2.2 A, HOH 317 0.8 A | ligand 3.8 A
+     -5.0 A156 O 3.1 A, HOH 313 0.6 A | ligand 19.2 A
+peaks after density : limit 5.3 sd, above it 9, on the ligand 5 | best on the ligand: rank [(1, 10.7), (4, 6.2), (5, 6.0), (6, 5.7)]
+     +10.7 A33 OG1 3.6 A, HOH 90 1.2 A | ligand 0.2 A
+     +7.7 A156 N 2.2 A, HOH 110 1.1 A | ligand 23.0 A
+     +6.4 A103 O 2.9 A, HOH 217 3.0 A | ligand 4.0 A
+     +6.2 A105 CA 3.4 A, HOH 414 1.6 A | ligand 0.7 A
+     +6.0 A4 CB 3.6 A, HOH 397 0.4 A | ligand 0.6 A
+     +5.7 A103 O 3.4 A, HOH 381 1.7 A | ligand 0.5 A
+     -5.5 A156 O 3.1 A, HOH 313 0.6 A | ligand 19.2 A
+     +5.4 A157 CB 3.4 A, HOH 301 2.3 A | ligand 22.2 A
+     +5.3 A5 CB 4.6 A, HOH 303 2.1 A | ligand 0.4 A
+     +5.1 A40 ND2 3.1 A, HOH 132 1.1 A | ligand 15.3 A
+molecule A poses 1 occupancy in the file, sum 0.20; waters in the way [90, 318, 381, 397, 414, 522, 579]
+   scale     occupancy 0.079 | DMSO crystals mean 0.002 sd 0.005 largest 0.019 | 15 sd | ligand alone 0.063 (sd 0.005) | waters [-0.1, -0.01, -0.09, -0.04, -0.07, -0.07, -0.04] | map at the atoms 3.6 sd, r with the ligand density 0.80
+   rigid     occupancy 0.077 | DMSO crystals mean 0.002 sd 0.004 largest 0.018 | 17 sd | ligand alone 0.062 (sd 0.004) | waters [-0.1, -0.01, -0.1, -0.03, -0.07, -0.06, -0.04] | map at the atoms 3.7 sd, r with the ligand density 0.78
+   movement  occupancy 0.076 | DMSO crystals mean 0.002 sd 0.005 largest 0.018 | 15 sd | ligand alone 0.062 (sd 0.005) | waters [-0.1, -0.01, -0.1, -0.01, -0.07, -0.07, -0.03] | map at the atoms 3.6 sd, r with the ligand density 0.76
+   density   occupancy 0.066 | DMSO crystals mean 0.001 sd 0.003 largest 0.006 | 24 sd | ligand alone 0.053 (sd 0.002) | waters [-0.08, -0.04, -0.08, -0.04, -0.06, -0.06, -0.02] | map at the atoms 3.6 sd, r with the ligand density 0.76
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 1031 against at most 478
+   ligand and waters taken out: limit 5.2, peaks above 2, share of the map's power removed 0.01; within 8 A of the ligand
+       +6.9 A103 O 2.9 A, HOH 217 3.0 A | ligand 4.0 A
+65s
+
+==================== UCSF-P0604
+setting: as is, swapped [0.981 0.109]
+UCSF-P0604 n 10890 cell [88.74, 39.48] I/s 29.1 k_sol 0.35 B_sol 37 B 0.0 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.058, 0.06] 3s
+    lo share of the reflections of the series that were measured 1.000
+UCSF-P0604 n 40928 cell [88.74, 39.48] I/s 25.3 k_sol 0.36 B_sol 52 B 0.2 sigmaA [0.97, 0.96, 0.95, 0.96] placed to [0.058, 0.06] 9s
+    hi share of the reflections of the series that were measured 1.000
+place in the series, spreads of the 32: warp [1.6, -0.6, -2.1] B [-1.7, -1.3, -1.5] density [1.4, -0.7, 2.0] rigid and stretch, largest 7.8
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.28 (32: 0.18)', 'movement': '0.30 (32: 0.23)', 'density': '0.58 (32: 0.48)'} | total difference against the median of the 32: 3.10
+ligand [('LAB', 'molecule', 'A', 23, 'atoms, occupancy in the file 0.16', 'B 19', 'placed to 0.13 A')]
+peaks after scale : limit 5.2 sd, above it 3, on the ligand 0 | best on the ligand: rank [(10, 4.6), (20, 4.4)]
+peaks after movement : limit 5.1 sd, above it 1, on the ligand 0 | best on the ligand: rank [(8, 4.4), (27, 4.1)]
+     -5.2 A121 CG1 3.8 A, HOH 90 1.7 A | ligand 17.4 A
+     +4.7 A154 O 3.6 A, HOH 512 1.9 A | ligand 3.6 A
+     +4.7 B101 OD1 1.7 A, HOH 554 4.3 A | ligand 41.7 A
+     +4.7 B138 CB 1.6 A, HOH 369 3.3 A | ligand 36.1 A
+     +4.5 B27 O 3.0 A, HOH 216 0.3 A | ligand 22.8 A
+     +4.4 A157 OD1 3.9 A, HOH 313 0.6 A | ligand 7.3 A
+     +4.4 B81 N 1.6 A, HOH 190 3.5 A | ligand 30.4 A
+     +4.4 A130 CA 3.6 A, HOH 340 2.0 A | ligand 0.5 A
+     +4.3 A163 C 0.6 A, HOH 272 5.0 A | ligand 7.2 A
+     -4.3 B1 O 2.7 A, HOH 184 0.3 A | ligand 27.0 A
+peaks after density : limit 5.3 sd, above it 1, on the ligand 0 | best on the ligand: rank [(15, 4.3), (21, 4.3), (37, 4.0)]
+     +5.6 A154 O 3.6 A, HOH 44 1.8 A | ligand 3.6 A
+     +5.2 A157 OD1 3.9 A, HOH 313 0.6 A | ligand 7.3 A
+     +5.2 A157 OD1 1.8 A, HOH 390 2.5 A | ligand 3.0 A
+     -4.6 A42 O 2.2 A, HOH 260 1.7 A | ligand 19.0 A
+     +4.5 A167 OG 1.7 A, HOH 93 2.1 A | ligand 9.3 A
+     +4.5 A131 CG2 0.9 A, HOH 32 4.2 A | ligand 6.2 A
+     +4.4 B99 CG 1.6 A, HOH 91 2.9 A | ligand 38.6 A
+     -4.4 B15 ND2 2.8 A, HOH 408 1.8 A | ligand 24.5 A
+     +4.4 B72 ND2 3.4 A, HOH 314 2.8 A | ligand 29.3 A
+     -4.4 B150 ND2 2.9 A, HOH 410 1.5 A | ligand 29.3 A
+molecule A poses 1 occupancy in the file, sum 0.16; waters in the way [21, 210, 221, 238, 292, 326, 336, 340, 558, 567]
+   scale     occupancy 0.042 | DMSO crystals mean 0.001 sd 0.002 largest 0.004 | 17 sd | ligand alone 0.034 (sd 0.003) | waters [-0.07, -0.06, -0.03, -0.04, -0.02, -0.05, -0.01, -0.01, -0.01, -0.03] | map at the atoms 1.8 sd, r with the ligand density 0.52
+   rigid     occupancy 0.040 | DMSO crystals mean 0.001 sd 0.003 largest 0.006 | 14 sd | ligand alone 0.034 (sd 0.004) | waters [-0.09, -0.06, -0.02, -0.07, -0.03, -0.06, 0.02, -0.01, -0.01, -0.01] | map at the atoms 1.8 sd, r with the ligand density 0.55
+   movement  occupancy 0.039 | DMSO crystals mean 0.001 sd 0.003 largest 0.005 | 13 sd | ligand alone 0.031 (sd 0.004) | waters [-0.07, -0.04, -0.02, -0.05, -0.02, -0.06, -0.03, -0.0, -0.02, -0.06] | map at the atoms 1.4 sd, r with the ligand density 0.49
+   density   occupancy 0.035 | DMSO crystals mean 0.001 sd 0.002 largest 0.004 | 20 sd | ligand alone 0.024 (sd 0.001) | waters [-0.06, -0.06, -0.04, -0.04, -0.04, -0.03, -0.04, -0.02, -0.03, -0.01] | map at the atoms 2.0 sd, r with the ligand density 0.58
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 259 against at most 56
+   ligand and waters taken out: limit 5.0, peaks above 1, share of the map's power removed 0.00; within 8 A of the ligand
+65s
+
+==================== UCSF-P2074
+setting: as is, swapped [0.986 0.108]
+UCSF-P2074 n 10912 cell [88.76, 39.59] I/s 39.1 k_sol 0.35 B_sol 37 B -0.7 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.05, 0.039] 3s
+    lo share of the reflections of the series that were measured 0.999
+UCSF-P2074 n 41047 cell [88.76, 39.59] I/s 33.0 k_sol 0.37 B_sol 53 B -0.8 sigmaA [0.97, 0.96, 0.96, 0.96] placed to [0.05, 0.039] 8s
+    hi share of the reflections of the series that were measured 1.000
+place in the series, spreads of the 32: warp [-0.6, 2.0, 2.7] B [1.4, 0.7, 1.7] density [-0.5, -0.0, -1.9] rigid and stretch, largest 3.6
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.13 (32: 0.18)', 'movement': '0.23 (32: 0.23)', 'density': '0.39 (32: 0.48)'} | total difference against the median of the 32: 2.11
+ligand [('LAB', 'molecule', 'A', 23, 'atoms, occupancy in the file 0.12', 'B 16', 'placed to 0.14 A')]
+peaks after scale : limit 5.2 sd, above it 5, on the ligand 1 | best on the ligand: rank [(1, 7.3), (7, 5.1), (31, 4.5)]
+peaks after movement : limit 5.3 sd, above it 5, on the ligand 2 | best on the ligand: rank [(2, 6.8), (4, 5.5), (8, 4.8), (17, 4.4)]
+     +7.4 A6 CE1 3.7 A, HOH 90 1.4 A | ligand 11.6 A
+     +6.8 A9 N 3.4 A, HOH 79 1.1 A | ligand 0.5 A
+     +6.2 A156 N 3.3 A, HOH 110 1.2 A | ligand 4.2 A
+     +5.5 A49 CG2 3.2 A, HOH 196 2.1 A | ligand 0.6 A
+     +5.5 A154 O 3.0 A, HOH 44 1.2 A | ligand 2.6 A
+     +5.2 A159 CB 1.7 A, HOH 441 4.3 A | ligand 14.7 A
+     +5.0 A90 CB 2.8 A, HOH 454 2.1 A | ligand 19.3 A
+     +4.8 A11 N 3.0 A, HOH 292 1.6 A | ligand 0.5 A
+     +4.8 A126 CG 1.3 A, HOH 44 4.8 A | ligand 8.2 A
+     -4.8 A20 OD1 0.8 A, HOH 164 4.2 A | ligand 10.3 A
+peaks after density : limit 5.1 sd, above it 5, on the ligand 2 | best on the ligand: rank [(3, 6.4), (4, 6.3)]
+     +6.7 A159 ND2 2.2 A, HOH 441 3.9 A | ligand 15.1 A
+     +6.7 A6 CE1 3.7 A, HOH 90 1.4 A | ligand 11.6 A
+     +6.4 A9 N 3.4 A, HOH 79 1.1 A | ligand 0.5 A
+     +6.3 A49 CG2 3.2 A, HOH 196 2.1 A | ligand 0.6 A
+     +5.6 A156 N 3.1 A, HOH 110 0.7 A | ligand 4.5 A
+     +5.1 A157 OD1 2.2 A, HOH 164 2.5 A | ligand 11.4 A
+     +4.7 A157 OD1 3.8 A, HOH 313 1.0 A | ligand 8.5 A
+     +4.7 A150 CB 1.5 A, HOH 334 3.3 A | ligand 8.3 A
+     -4.6 B148 O 3.1 A, HOH 244 1.4 A | ligand 20.4 A
+     -4.6 B136 CG 3.3 A, HOH 58 0.4 A | ligand 41.1 A
+molecule A poses 1 occupancy in the file, sum 0.12; waters in the way [21, 55, 62, 79, 196, 292, 308, 326, 336, 366, 567]
+   scale     occupancy 0.050 | DMSO crystals mean 0.001 sd 0.004 largest 0.006 | 14 sd | ligand alone 0.042 (sd 0.003) | waters [-0.03, -0.07, 0.0, -0.02, -0.04, -0.04, -0.04, -0.02, -0.04, -0.04, -0.04] | map at the atoms 2.3 sd, r with the ligand density 0.69
+   rigid     occupancy 0.050 | DMSO crystals mean 0.000 sd 0.003 largest 0.006 | 19 sd | ligand alone 0.042 (sd 0.002) | waters [-0.06, -0.07, -0.01, -0.03, -0.03, -0.04, -0.04, -0.01, -0.05, -0.03, -0.04] | map at the atoms 2.2 sd, r with the ligand density 0.67
+   movement  occupancy 0.049 | DMSO crystals mean 0.000 sd 0.003 largest 0.005 | 19 sd | ligand alone 0.042 (sd 0.003) | waters [-0.05, -0.06, -0.01, -0.03, -0.03, -0.05, -0.04, -0.02, -0.04, -0.02, -0.04] | map at the atoms 2.2 sd, r with the ligand density 0.66
+   density   occupancy 0.040 | DMSO crystals mean 0.000 sd 0.001 largest 0.003 | 28 sd | ligand alone 0.032 (sd 0.002) | waters [-0.06, -0.09, -0.03, 0.0, -0.01, -0.02, -0.01, -0.01, -0.03, -0.02, -0.09] | map at the atoms 2.2 sd, r with the ligand density 0.64
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 647 against at most 138
+   ligand and waters taken out: limit 5.1, peaks above 4, share of the map's power removed 0.01; within 8 A of the ligand
+       +6.2 A156 N 3.3 A, HOH 110 1.2 A | ligand 4.2 A
+       +5.4 A154 O 3.0 A, HOH 44 1.2 A | ligand 2.6 A
+66s
+
+==================== UCSF-P1864
+setting: as is, swapped [0.99  0.107]
+UCSF-P1864 n 10898 cell [88.69, 39.53] I/s 44.8 k_sol 0.35 B_sol 35 B -0.9 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.04, 0.04] 3s
+    lo share of the reflections of the series that were measured 1.000
+UCSF-P1864 n 40935 cell [88.69, 39.53] I/s 37.6 k_sol 0.37 B_sol 51 B -0.9 sigmaA [0.97, 0.96, 0.96, 0.96] placed to [0.04, 0.04] 10s
+    hi share of the reflections of the series that were measured 1.000
+place in the series, spreads of the 32: warp [-0.1, 1.3, 1.0] B [0.7, 0.7, 0.5] density [-0.1, 0.6, -1.3] rigid and stretch, largest 4.7
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.13 (32: 0.18)', 'movement': '0.17 (32: 0.23)', 'density': '0.33 (32: 0.48)'} | total difference against the median of the 32: 1.06
+ligand [('LBB', 'molecule', 'B', 28, 'atoms, occupancy in the file 0.12', 'B 22', 'placed to 0.03 A')]
+peaks after scale : limit 5.2 sd, above it 2, on the ligand 0 | best on the ligand: rank [(3, 5.0), (7, -4.7), (20, 4.2), (26, 4.1)]
+peaks after movement : limit 5.3 sd, above it 1, on the ligand 0 | best on the ligand: rank [(3, 5.2)]
+     -5.6 B40 OD1 3.0 A, HOH 205 0.5 A | ligand 2.6 A
+     -5.2 A129 O 0.3 A, HOH 5 2.8 A | ligand 29.4 A
+     +5.2 B41 CG2 4.4 A, HOH 453 1.5 A | ligand 1.0 A
+     -4.9 B40 OD1 0.6 A, HOH 14 2.8 A | ligand 4.5 A
+     -4.9 A67 OD1 0.5 A, HOH 72 2.2 A | ligand 12.1 A
+     -4.8 B132 CD2 1.9 A, HOH 50 4.6 A | ligand 7.9 A
+     -4.6 A64 OE1 0.4 A, HOH 11 3.1 A | ligand 25.8 A
+     +4.6 B104 O 1.1 A, HOH 389 2.6 A | ligand 13.0 A
+     -4.6 B133 CA 1.0 A, HOH 162 4.1 A | ligand 11.5 A
+     -4.5 B110 CD 3.2 A, HOH 401 0.8 A | ligand 10.7 A
+peaks after density : limit 5.2 sd, above it 2, on the ligand 0 | best on the ligand: rank [(7, 4.5), (12, 4.3), (16, 4.3)]
+     +5.6 B40 OD1 1.0 A, HOH 205 2.3 A | ligand 3.7 A
+     -5.2 B40 OD1 3.0 A, HOH 205 0.5 A | ligand 2.6 A
+     -4.8 B40 OD1 1.0 A, HOH 14 2.4 A | ligand 5.0 A
+     -4.7 B138 CE1 2.9 A, HOH 403 0.7 A | ligand 5.7 A
+     -4.6 A64 OE1 0.4 A, HOH 11 3.1 A | ligand 21.3 A
+     -4.6 B42 OH 0.5 A, HOH 157 2.6 A | ligand 6.0 A
+     +4.5 B41 CG2 4.4 A, HOH 453 1.5 A | ligand 1.0 A
+     -4.5 A67 OD1 0.5 A, HOH 72 2.2 A | ligand 12.1 A
+     +4.5 A14 O 2.5 A, HOH 183 0.6 A | ligand 19.4 A
+     +4.4 A20 O 2.7 A, HOH 130 3.6 A | ligand 38.7 A
+molecule B poses 1 occupancy in the file, sum 0.12; waters in the way [205, 231, 255, 427, 428, 453, 468, 470, 543]
+   scale     occupancy 0.037 | DMSO crystals mean 0.000 sd 0.003 largest 0.006 | 14 sd | ligand alone 0.033 (sd 0.002) | waters [-0.07, -0.04, -0.01, -0.01, -0.02, -0.05, 0.0, -0.03, -0.05] | map at the atoms 1.9 sd, r with the ligand density 0.60
+   rigid     occupancy 0.034 | DMSO crystals mean -0.000 sd 0.003 largest 0.006 | 12 sd | ligand alone 0.032 (sd 0.002) | waters [-0.08, -0.04, 0.01, -0.0, -0.02, -0.04, -0.01, -0.04, -0.04] | map at the atoms 1.6 sd, r with the ligand density 0.51
+   movement  occupancy 0.034 | DMSO crystals mean -0.000 sd 0.003 largest 0.005 | 13 sd | ligand alone 0.032 (sd 0.002) | waters [-0.08, -0.04, 0.02, -0.0, -0.01, -0.04, -0.01, -0.04, -0.03] | map at the atoms 1.6 sd, r with the ligand density 0.50
+   density   occupancy 0.032 | DMSO crystals mean 0.000 sd 0.002 largest 0.005 | 15 sd | ligand alone 0.028 (sd 0.002) | waters [-0.06, -0.03, 0.02, -0.03, -0.01, -0.06, -0.02, -0.02, -0.04] | map at the atoms 1.7 sd, r with the ligand density 0.53
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 301 against at most 70
+   ligand and waters taken out: limit 5.3, peaks above 0, share of the map's power removed 0.01; within 8 A of the ligand
+70s
+
+==================== UCSF-P1913
+setting: as is, swapped [0.988 0.102]
+UCSF-P1913 n 10824 cell [88.66, 39.56] I/s 56.3 k_sol 0.35 B_sol 36 B -1.1 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.043, 0.041] 4s
+    lo share of the reflections of the series that were measured 0.995
+UCSF-P1913 n 40781 cell [88.66, 39.56] I/s 44.8 k_sol 0.37 B_sol 51 B -1.0 sigmaA [0.97, 0.96, 0.96, 0.96] placed to [0.043, 0.041] 9s
+    hi share of the reflections of the series that were measured 0.997
+place in the series, spreads of the 32: warp [-1.2, 2.5, 0.9] B [1.7, 1.5, 0.6] density [-1.0, 1.2, -1.3] rigid and stretch, largest 5.2
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.14 (32: 0.18)', 'movement': '0.24 (32: 0.23)', 'density': '0.52 (32: 0.48)'} | total difference against the median of the 32: 1.67
+ligand [('LAB', 'molecule', 'A', 21, 'atoms, occupancy in the file 0.14', 'B 17', 'placed to 0.12 A')]
+peaks after scale : limit 5.1 sd, above it 17, on the ligand 8 | best on the ligand: rank [(1, 7.8), (3, 7.2), (4, 7.0), (6, 6.9)]
+peaks after movement : limit 5.4 sd, above it 13, on the ligand 10 | best on the ligand: rank [(1, 7.2), (2, 6.3), (3, 6.3), (4, 6.2)]
+     +7.2 A49 CG2 3.4 A, HOH 336 1.6 A | ligand 0.4 A
+     +6.3 A49 CG2 3.2 A, HOH 62 2.5 A | ligand 0.3 A
+     +6.3 A10 CD1 3.8 A, HOH 336 1.6 A | ligand 0.3 A
+     +6.2 A10 CD1 2.3 A, HOH 21 1.0 A | ligand 0.7 A
+     +6.1 A126 N 3.2 A, HOH 44 1.4 A | ligand 4.0 A
+     +6.1 A10 CD1 2.3 A, HOH 326 1.6 A | ligand 0.5 A
+     +5.9 A52 CB 3.3 A, HOH 567 0.7 A | ligand 0.2 A
+     +5.9 A49 CG2 3.2 A, HOH 326 1.5 A | ligand 0.2 A
+     +5.9 A52 CB 3.3 A, HOH 524 1.1 A | ligand 0.5 A
+     +5.8 A22 OD2 2.7 A, HOH 450 2.0 A | ligand 0.3 A
+peaks after density : limit 5.1 sd, above it 14, on the ligand 8 | best on the ligand: rank [(1, 7.9), (2, 7.4), (3, 7.3), (4, 7.2)]
+     +7.9 A52 CB 3.3 A, HOH 524 1.1 A | ligand 0.5 A
+     +7.4 A49 CG2 3.4 A, HOH 336 1.6 A | ligand 0.4 A
+     +7.3 A49 CG2 3.2 A, HOH 62 2.5 A | ligand 0.3 A
+     +7.2 A10 CD1 2.3 A, HOH 21 1.0 A | ligand 0.7 A
+     +7.2 A130 N 3.1 A, HOH 221 1.3 A | ligand 2.6 A
+     +6.7 A10 CD1 3.8 A, HOH 336 1.6 A | ligand 0.3 A
+     +6.7 A22 OD2 2.7 A, HOH 450 2.0 A | ligand 0.3 A
+     +6.5 A49 CG2 3.2 A, HOH 326 1.5 A | ligand 0.2 A
+     +6.3 A126 N 3.2 A, HOH 44 1.7 A | ligand 4.0 A
+     +6.1 A10 CD1 2.3 A, HOH 326 1.6 A | ligand 0.5 A
+molecule A poses 1 occupancy in the file, sum 0.14; waters in the way [21, 62, 196, 292, 326, 336, 340, 450, 524, 567]
+   scale     occupancy 0.086 | DMSO crystals mean 0.000 sd 0.003 largest 0.008 | 30 sd | ligand alone 0.068 (sd 0.002) | waters [-0.06, -0.04, -0.07, -0.02, -0.05, -0.11, -0.09, -0.03, -0.03, -0.04] | map at the atoms 4.5 sd, r with the ligand density 0.76
+   rigid     occupancy 0.087 | DMSO crystals mean 0.000 sd 0.003 largest 0.010 | 27 sd | ligand alone 0.069 (sd 0.002) | waters [-0.06, -0.04, -0.07, -0.01, -0.05, -0.12, -0.08, -0.02, -0.05, -0.03] | map at the atoms 4.5 sd, r with the ligand density 0.77
+   movement  occupancy 0.086 | DMSO crystals mean 0.001 sd 0.003 largest 0.010 | 27 sd | ligand alone 0.069 (sd 0.002) | waters [-0.06, -0.04, -0.06, -0.01, -0.05, -0.12, -0.07, -0.03, -0.04, -0.03] | map at the atoms 4.3 sd, r with the ligand density 0.76
+   density   occupancy 0.076 | DMSO crystals mean 0.001 sd 0.002 largest 0.004 | 45 sd | ligand alone 0.058 (sd 0.001) | waters [-0.06, -0.06, -0.06, -0.03, -0.06, -0.11, -0.06, -0.03, -0.03, -0.04] | map at the atoms 4.7 sd, r with the ligand density 0.79
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 1374 against at most 453
+   ligand and waters taken out: limit 5.2, peaks above 3, share of the map's power removed 0.02; within 8 A of the ligand
+       +6.1 A126 N 3.2 A, HOH 44 1.4 A | ligand 4.0 A
+       +5.5 A130 N 3.1 A, HOH 221 1.3 A | ligand 2.6 A
+       +5.3 A154 O 2.6 A, HOH 62 1.3 A | ligand 3.0 A
+67s
+
+==================== UCSF-P0577
+setting: as is, swapped [0.969 0.106]
+UCSF-P0577 n 10846 cell [88.78, 39.47] I/s 85.5 k_sol 0.35 B_sol 34 B 1.0 sigmaA [0.96, 0.97, 0.94, 0.95] placed to [0.074, 0.059] 3s
+    lo share of the reflections of the series that were measured 0.995
+UCSF-P0577 n 40812 cell [88.78, 39.47] I/s 63.8 k_sol 0.37 B_sol 50 B 1.0 sigmaA [0.97, 0.95, 0.95, 0.95] placed to [0.074, 0.059] 9s
+    hi share of the reflections of the series that were measured 0.997
+place in the series, spreads of the 32: warp [2.4, -1.3, 1.0] B [-2.4, 1.0, 1.4] density [2.5, -2.3, -0.7] rigid and stretch, largest 12.7
+share of the difference from the common structure explained to 2.5 A: {'rigid': '0.37 (32: 0.18)', 'movement': '0.40 (32: 0.23)', 'density': '0.60 (32: 0.48)'} | total difference against the median of the 32: 9.54
+ligand [('LAB', 'molecule', 'A', 20, 'atoms, occupancy in the file 0.13', 'B 16', 'placed to 0.35 A'), ('LAC', 'molecule', 'A', 20, 'atoms, occupancy in the file 0.13', 'B 16', 'placed to 0.35 A')]
+peaks after scale : limit 5.6 sd, above it 22, on the ligand 5 | best on the ligand: rank [(3, 8.0), (5, -7.3), (8, -6.9), (11, 6.6)]
+peaks after movement : limit 5.1 sd, above it 6, on the ligand 2 | best on the ligand: rank [(1, -6.4), (5, 5.1), (7, -5.1), (8, 5.0)]
+     -6.4 A156 N 3.6 A, HOH 62 0.5 A | ligand 1.5 A
+     -6.3 A38 CB 3.1 A, HOH 5 0.4 A | ligand 2.9 A
+     -5.9 A131 N 2.6 A, HOH 32 0.3 A | ligand 1.5 A
+     -5.7 A126 O 2.9 A, HOH 53 0.5 A | ligand 3.1 A
+     +5.1 A49 CG2 3.8 A, HOH 221 1.1 A | ligand 0.8 A
+     +5.1 B74 CD 6.2 A, HOH 458 2.1 A | ligand 28.0 A
+     -5.1 A21 O 3.0 A, HOH 55 0.3 A | ligand 1.1 A
+     +5.0 A49 CG2 3.2 A, HOH 326 2.1 A | ligand 0.4 A
+     +4.8 B150 OD1 0.7 A, HOH 298 2.7 A | ligand 31.1 A
+     -4.7 A132 CD1 3.3 A, HOH 10 0.9 A | ligand 1.4 A
+peaks after density : limit 5.5 sd, above it 9, on the ligand 2 | best on the ligand: rank [(3, 7.1), (6, -6.5), (12, -5.4), (14, -5.3)]
+     -7.7 A131 N 2.6 A, HOH 32 0.3 A | ligand 1.5 A
+     -7.2 A156 N 3.2 A, HOH 62 0.4 A | ligand 1.8 A
+     +7.1 A49 CG2 2.7 A, HOH 326 1.9 A | ligand 0.5 A
+     -6.8 A129 O 2.9 A, HOH 5 0.5 A | ligand 3.5 A
+     -6.7 A126 O 2.4 A, HOH 53 0.5 A | ligand 3.4 A
+     -6.5 A21 O 3.0 A, HOH 55 0.3 A | ligand 1.1 A
+     -6.4 A99 ND2 2.8 A, HOH 77 0.3 A | ligand 6.1 A
+     -5.7 A129 O 0.5 A, HOH 5 2.4 A | ligand 3.1 A
+     -5.6 A162 OD1 3.5 A, HOH 558 0.9 A | ligand 6.0 A
+     -5.5 A126 N 2.6 A, HOH 44 0.4 A | ligand 3.4 A
+molecule A poses 2 occupancy in the file, sum 0.26; waters in the way [10, 32, 55, 62, 110, 196, 221, 326, 336, 340, 512]
+   scale     occupancy 0.164 | DMSO crystals mean -0.001 sd 0.002 largest 0.003 | 67 sd | ligand alone 0.126 (sd 0.002) | waters [-0.11, -0.2, -0.18, -0.25, -0.22, -0.16, -0.09, -0.17, -0.24, -0.03, -0.01] | map at the atoms 2.8 sd, r with the ligand density 0.62
+   rigid     occupancy 0.165 | DMSO crystals mean -0.001 sd 0.003 largest 0.004 | 65 sd | ligand alone 0.131 (sd 0.003) | waters [-0.11, -0.13, -0.21, -0.18, -0.2, -0.17, -0.06, -0.17, -0.2, -0.04, 0.08] | map at the atoms 2.3 sd, r with the ligand density 0.54
+   movement  occupancy 0.154 | DMSO crystals mean -0.000 sd 0.003 largest 0.004 | 61 sd | ligand alone 0.121 (sd 0.003) | waters [-0.13, -0.1, -0.24, -0.17, -0.16, -0.16, -0.05, -0.12, -0.24, -0.02, 0.01] | map at the atoms 2.0 sd, r with the ligand density 0.54
+   density   occupancy 0.153 | DMSO crystals mean -0.000 sd 0.002 largest 0.004 | 87 sd | ligand alone 0.101 (sd 0.002) | waters [-0.11, -0.16, -0.23, -0.21, -0.17, -0.16, -0.16, -0.14, -0.34, -0.03, 0.04] | map at the atoms 2.5 sd, r with the ligand density 0.56
+   turned at random about its centre, 60 times: better than the authors' pose 0; gain 3324 against at most 2367
+   ligand and waters taken out: limit 5.1, peaks above 2, share of the map's power removed 0.01; within 8 A of the ligand
+       -6.2 A38 CB 3.1 A, HOH 5 0.4 A | ligand 2.9 A
+       -5.6 A126 O 2.9 A, HOH 53 0.5 A | ligand 3.1 A
+68s
+DONE

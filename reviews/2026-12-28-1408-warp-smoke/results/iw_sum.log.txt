@@ -1,0 +1,41 @@
+draw 0 crystals 34
+  rigid, common cell     over scale and B            mean   0.0434 median   0.0406 improved 34/34
+  rigid, own cell        over rigid, common cell     mean  -0.0761 median  -0.0447 improved  4/34
+  stretch                over rigid, own cell        mean   0.0543 median   0.0347 improved 34/34
+  stretch                over rigid, common cell     mean  -0.0218 median  -0.0156 improved  8/34
+  warp, own              over stretch                mean   0.0031 median   0.0028 improved 34/34
+  warp, shared           over warp, own              mean   0.0088 median   0.0080 improved 32/34
+  warp, shared           over stretch                mean   0.0119 median   0.0115 improved 34/34
+  warp, random shared    over warp, own              mean  -0.0000 median  -0.0001 improved 11/34
+  density                over warp, shared           mean   0.2171 median   0.2079 improved 34/34
+  density                over density, no warp       mean   0.0227 median   0.0181 improved 34/34
+  density, scale and B   over scale and B            mean   0.1352 median   0.1214 improved 34/34
+  density                over density, scale and B   mean   0.1154 median   0.0832 improved 30/34
+  warp, shared           over scale and B            mean   0.0335 median   0.0401 improved 23/34
+  density                over scale and B            mean   0.2506 median   0.2008 improved 32/34
+draw 1 crystals 34
+  rigid, common cell     over scale and B            mean   0.0434 median   0.0405 improved 34/34
+  rigid, own cell        over rigid, common cell     mean  -0.0775 median  -0.0468 improved  4/34
+  stretch                over rigid, own cell        mean   0.0548 median   0.0349 improved 34/34
+  stretch                over rigid, common cell     mean  -0.0228 median  -0.0176 improved  8/34
+  warp, own              over stretch                mean   0.0031 median   0.0032 improved 32/34
+  warp, shared           over warp, own              mean   0.0085 median   0.0079 improved 34/34
+  warp, shared           over stretch                mean   0.0116 median   0.0106 improved 33/34
+  warp, random shared    over warp, own              mean  -0.0001 median  -0.0001 improved  9/34
+  density                over warp, shared           mean   0.2153 median   0.1979 improved 34/34
+  density                over density, no warp       mean   0.0228 median   0.0169 improved 34/34
+  density, scale and B   over scale and B            mean   0.1346 median   0.1171 improved 34/34
+  density                over density, scale and B   mean   0.1129 median   0.0774 improved 28/34
+  warp, shared           over scale and B            mean   0.0322 median   0.0395 improved 23/34
+  density                over scale and B            mean   0.2475 median   0.1985 improved 32/34
+loss from the own cell against size of the cell deviation, rank r SignificanceResult(statistic=np.float64(-0.2829857140201741), pvalue=np.float64(0.10486749971399577))
+relative cell change, sd a 0.00070 c 0.00127, r(a,c) 0.57
+draw 0 shared fields, folds against all: mean squared overlap [0.97, 0.94, 0.98, 0.92, 0.97, 0.98]
+draw 1 shared fields, folds against all: mean squared overlap [0.97, 0.92, 0.97, 0.89, 0.97, 0.96]
+shared fields, draw 0 against 1: overlap 0.81
+draw 0 warp rms 0.0056 stretch rms 0.0101 shared [0.0059 0.005 ] shares [0.56 0.38 0.02 0.01]
+draw 1 warp rms 0.0057 stretch rms 0.0101 shared [0.006  0.0049] shares [0.57 0.38 0.02 0.01]
+fitted warps between draws: r 0.898, difference over size 0.45
+density against warp over crystals [0.99 0.98]
+shared 1 largest ['A3', 'A58', 'A169', 'B1', 'B2', 'B3', 'B4', 'B7', 'B8', 'B70', 'B90', 'B101', 'B102', 'B103'] median residue 0.0029 max 0.0115
+shared 2 largest ['A3', 'B2', 'B7', 'B8', 'B20', 'B67', 'B70', 'B71', 'B72', 'B101', 'B120', 'B131', 'B133', 'B169'] median residue 0.0026 max 0.0108

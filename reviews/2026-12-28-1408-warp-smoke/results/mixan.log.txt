@@ -1,0 +1,31 @@
+the clean contrast: 8 crystals with a modelled ligand against 20 soaked crystals PanDDA called empty
+  cell c: ligand 39.46 to 39.59, soaked 38.62 to 39.57, native 39.44 to 39.65
+  warp               T2   11.96 p 0.0270 (95% of the permutations below 9.85) | with cell c taken out: T2    4.22 p 0.2981
+  B field            T2    9.48 p 0.0548 (95% of the permutations below 9.83) | with cell c taken out: T2    1.75 p 0.6655
+  density            T2    8.96 p 0.0624 (95% of the permutations below 9.78) | with cell c taken out: T2    1.26 p 0.7702
+  rigid and stretch  T2  270.34 p 0.4717 (95% of the permutations below 1857.37) | with cell c taken out: T2   64.06 p 0.9625
+
+the same contrast, each number on its own, ligand mean minus soaked mean in spreads of the 62 (cell taken out):
+  warp               [-0.34, 0.38, -0.27] | p [0.301, 0.242, 0.4]
+  B field            [0.44, 0.32, -0.14] | p [0.175, 0.333, 0.653]
+  density            [0.16, 0.1, 0.42] | p [0.633, 0.759, 0.204]
+  rigid and stretch  [0.06, -0.31, 0.79, 0.27, -0.24, -0.04] | p [0.846, 0.344, 0.007, 0.414, 0.457, 0.907]
+
+native against the rest, for reference (confounded with collection day):
+  warp               T2   28.50 p 0.0003
+  B field            T2  124.35 p 0.0003
+  density            T2   30.31 p 0.0003
+  rigid and stretch  T2  406.68 p 0.0003
+
+what the numbers follow, over all 62 (rank r):
+  warp               with cell c [-0.87, 0.17, 0.08] | with cell a [-0.2, -0.01, 0.11]
+  B field            with cell c [0.9, 0.07, -0.02] | with cell a [0.19, -0.03, -0.0]
+  density            with cell c [0.83, -0.29, 0.73] | with cell a [0.23, -0.19, 0.11]
+  rigid and stretch  with cell c [-0.54, -0.59, -0.34, 0.85, -0.69, -0.57] | with cell a [-0.33, -0.15, -0.35, 0.21, -0.24, -0.07]
+
+share of each block's variance that cell c alone explains:
+  warp               0.27
+  B field            0.24
+  density            0.63
+  rigid and stretch  0.65
+DONE

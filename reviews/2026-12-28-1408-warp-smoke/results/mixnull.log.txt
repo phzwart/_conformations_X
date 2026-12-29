@@ -1,0 +1,15 @@
+one cluster                  G=1 held-out over crystals -51.2116 | crystals put in their own group nan
+native, ligand, soaked       G=3 held-out over crystals -49.4557 | crystals put in their own group 0.58
+  assignment: by group {0: 0.68, 1: 0.25, 2: 0.55} | calling everything the biggest group would give 0.55
+random 34/8/20               G=3 held-out over crystals -49.6684 | crystals put in their own group 0.37
+random 34/8/20               G=3 held-out over crystals -47.8027 | crystals put in their own group 0.47
+random 34/8/20               G=3 held-out over crystals -49.8464 | crystals put in their own group 0.52
+random 34/8/20               G=3 held-out over crystals -48.1253 | crystals put in their own group 0.40
+random 34/8/20               G=3 held-out over crystals -48.7749 | crystals put in their own group 0.58
+random 34/8/20               G=3 held-out over crystals -49.7924 | crystals put in their own group 0.47
+random 34/8/20               G=3 held-out over crystals -48.3976 | crystals put in their own group 0.48
+random 34/8/20               G=3 held-out over crystals -48.6223 | crystals put in their own group 0.48
+
+three groups of the same sizes, at random: -49.8464 to -47.8027 (median -48.6986) | the real groups -49.4557 | one cluster -51.2116
+rank of the real split among the random ones: 6 of 9
+DONE 148s

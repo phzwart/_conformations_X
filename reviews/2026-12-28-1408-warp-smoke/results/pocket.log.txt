@@ -1,0 +1,58 @@
+height of a full water with B 28 at 1.6 A: 1.50 e/A3; sd of the map 0.044
+  peak +6.5 sd 0.19 of a water, 23.9 A from the A107 peak, near [('A80 O', 3.3), ('A81 CA', 3.7), ('A82 N', 4.3)], HOH 65 at 1.5
+  peak +5.8 sd 0.17 of a water, 0.0 A from the A107 peak, near [('A107 CG', 3.8), ('A3 O', 4.1), ('A105 OD1', 5.1)], HOH 318 at 3.8
+  peak +5.6 sd 0.16 of a water, 5.3 A from the A107 peak, near [('A107 OE1', 2.0), ('A106 CG2', 2.8), ('A3 O', 3.3)], HOH 509 at 2.7
+  peak +5.4 sd 0.16 of a water, 7.1 A from the A107 peak, near [('A106 CG2', 2.9), ('A4 C', 3.1), ('A5 N', 3.6)], HOH 509 at 0.4
+everything above 3.5 sd within 7 A of the peak by A107, and by A80
+A107
+   0.4 A off, +6.1 sd (0.18 of a water) | A107 CG copy 0 3.9 A | HOH 318 4.2 A | the two [4.0, 4.4], the 32 -0.9 to +2.2
+   2.5 A off, +4.1 sd (0.12 of a water) | A3 N copy 0 3.5 A | HOH 317 3.3 A | the two [2.7, 3.0], the 32 -1.8 to +2.3
+   3.5 A off, +3.5 sd (0.10 of a water) | A105 OD2 copy 0 3.0 A | HOH 318 2.8 A | the two [2.2, 2.7], the 32 -2.7 to +2.4
+   3.6 A off, -3.8 sd (-0.11 of a water) | A3 N copy 0 6.1 A | HOH 408 4.2 A | the two [-2.7, -2.5], the 32 -1.2 to +1.2
+   3.9 A off, +4.8 sd (0.14 of a water) | A107 CG copy 0 1.6 A | HOH 318 3.8 A | the two [2.6, 4.1], the 32 -1.8 to +2.4
+   4.0 A off, +3.8 sd (0.11 of a water) | A3 O copy 0 2.8 A | HOH 318 0.2 A | the two [2.4, 2.9], the 32 -1.9 to +1.4
+   4.2 A off, +4.4 sd (0.13 of a water) | A107 OE1 copy 0 0.7 A | HOH 387 3.6 A | the two [3.0, 3.1], the 32 -2.2 to +1.8
+   4.3 A off, +4.0 sd (0.12 of a water) | A3 N copy 0 2.4 A | HOH 546 2.0 A | the two [3.2, 2.2], the 32 -1.8 to +1.2
+   4.5 A off, +4.8 sd (0.14 of a water) | A121 CG2 copy 0 4.0 A | HOH 397 0.7 A | the two [4.0, 2.6], the 32 -2.2 to +2.0
+   4.7 A off, +3.7 sd (0.11 of a water) | A3 N copy 0 5.6 A | HOH 546 4.5 A | the two [2.5, 2.5], the 32 -2.0 to +1.6
+   4.7 A off, +3.6 sd (0.11 of a water) | A120 OE1 copy 0 3.8 A | HOH 397 3.3 A | the two [2.2, 2.9], the 32 -2.2 to +1.4
+   4.9 A off, +4.8 sd (0.14 of a water) | A3 N copy 0 3.0 A | HOH 546 4.2 A | the two [3.3, 3.3], the 32 -1.1 to +2.2
+   5.2 A off, +5.5 sd (0.16 of a water) | A107 OE1 copy 0 2.4 A | HOH 509 2.4 A | the two [3.8, 3.7], the 32 -1.8 to +1.5
+   5.3 A off, +4.0 sd (0.12 of a water) | A3 N copy 0 2.3 A | HOH 317 0.6 A | the two [3.3, 2.2], the 32 -2.3 to +1.7
+   5.7 A off, +4.3 sd (0.13 of a water) | A4 ND2 copy 0 2.9 A | HOH 376 0.3 A | the two [3.1, 2.8], the 32 -2.7 to +1.8
+   6.2 A off, +5.1 sd (0.15 of a water) | A105 CB copy 0 0.9 A | HOH 464 3.5 A | the two [3.1, 3.8], the 32 -2.1 to +2.8
+   6.3 A off, +5.4 sd (0.16 of a water) | A105 OD1 copy 0 1.5 A | HOH 414 2.7 A | the two [3.8, 3.5], the 32 -2.3 to +2.5
+   6.7 A off, -3.5 sd (-0.10 of a water) | B148 O copy 0 3.3 A | HOH 523 0.3 A | the two [-2.5, -2.3], the 32 -1.9 to +1.4
+   7.0 A off, -3.9 sd (-0.12 of a water) | A107 NE2 copy 0 2.6 A | HOH 425 2.5 A | the two [-2.6, -2.8], the 32 -1.1 to +2.5
+   7.0 A off, +5.5 sd (0.16 of a water) | A4 C copy 0 3.1 A | HOH 509 0.5 A | the two [4.5, 3.0], the 32 -2.2 to +1.2
+A80
+   0.4 A off, +6.3 sd (0.19 of a water) | A80 O copy 0 2.9 A | HOH 65 1.7 A | the two [4.8, 3.9], the 32 -1.6 to +2.4
+   2.1 A off, +3.7 sd (0.11 of a water) | A80 OG copy 0 2.9 A | HOH 65 0.7 A | the two [2.6, 2.4], the 32 -1.4 to +1.6
+   3.8 A off, +3.6 sd (0.11 of a water) | A82 N copy 0 3.4 A | HOH 101 0.5 A | the two [2.8, 2.1], the 32 -1.4 to +1.0
+   4.5 A off, +3.5 sd (0.10 of a water) | A80 O copy 0 4.8 A | HOH 521 2.8 A | the two [3.0, 1.7], the 32 -1.3 to +2.8
+   5.2 A off, -3.9 sd (-0.11 of a water) | A82 O copy 0 4.3 A | HOH 489 1.2 A | the two [-3.3, -2.0], the 32 -1.3 to +1.6
+   6.0 A off, -4.2 sd (-0.12 of a water) | A118 CG copy 0 2.3 A | HOH 148 1.4 A | the two [-2.8, -2.9], the 32 -1.8 to +0.7
+atoms within 6 A of the A107 peak [(('A107', 'copy 0'), 5), (('A3', 'copy 0'), 4), (('A105', 'copy 0'), 3)]
+waters there [376, 397, 317, 318, 495, 370]
+
+alternates 10262
+limits: density at the alternate 4.0, exchange 4.1
+   A150 exchange z 6.1 (alternate z 5.0, 0.12; main -0.06 of the atoms) ASN chi 195 0 None moved CG/OD1/ND2, water at 2.4 A
+   A163 exchange z 4.5 (alternate z 4.4, 0.06; main -0.03 of the atoms) LYS chi -60 -150 180 moved CG/CD/CE/NZ, water at 3.0 A
+   B20 exchange z 4.4 (alternate z 3.4, 0.07; main -0.05 of the atoms) ASN chi 195 -120 None moved ND2, water at 4.8 A
+   A119 exchange z 4.2 (alternate z 1.3, 0.02; main -0.04 of the atoms) HIS chi -45 150 None moved ND1/CD2/CE1, water at 3.3 A
+   B44 exchange z 3.7 (alternate z 1.8, 0.02; main -0.04 of the atoms) LYS chi 165 -90 60 moved CG/CD/CE/NZ, water at 1.4 A
+   B55 exchange z 3.7 (alternate z 2.7, 0.04; main -0.03 of the atoms) LYS chi 195 -90 180 moved CD/CE/NZ, water at 2.6 A
+   A59 exchange z 3.5 (alternate z 2.8, 0.04; main -0.04 of the atoms) ASN chi 195 -30 None moved OD1/ND2, water at 3.1 A
+   A148 exchange z 3.3 (alternate z 3.2, 0.04; main -0.01 of the atoms) ARG chi 75 90 180 moved CG/CD/NE/CZ/NH1/NH2, water at 0.7 A
+   A5 exchange z 3.2 (alternate z 1.4, 0.03; main -0.10 of the atoms) SER chi 45 None None moved OG, water at 2.4 A
+   A62 exchange z 3.1 (alternate z 2.4, 0.04; main -0.03 of the atoms) GLN chi -75 -90 120 moved CG/NE2, water at 2.5 A
+   A40 exchange z 3.1 (alternate z 1.3, 0.03; main -0.07 of the atoms) ASN chi 45 0 None moved OD1, water at 2.3 A
+   A169 exchange z 3.1 (alternate z 3.3, 0.04; main -0.02 of the atoms) LEU chi 165 -120 None moved CG/CD1/CD2, water at 1.6 A
+     best for A107 exchange z 1.0, alternate z 2.7
+     best for A4 exchange z 1.1, alternate z 1.4
+     best for A5 exchange z 3.2, alternate z 1.4
+     best for A105 exchange z 1.5, alternate z 1.6
+     best for A106 exchange z 2.4, alternate z 2.5
+     best for A150 exchange z 6.1, alternate z 5.1
+     best for A80 exchange z 1.3, alternate z 1.3

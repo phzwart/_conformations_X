@@ -1,0 +1,31 @@
+files of one crystal ['UCSF-P0067_dimple_refined.mtz', 'UCSF-P0067_dimple_refined.pdb', 'UCSF-P0067_original.mtz']
+wavelengths [0.8856] titles {'From XDS file XDS_ASCII.HKL, XDS run on 3-May-2022 from images /wynton'} history of first ['From MTZUTILS  3/ 5/2022 13:48:19 after history:', 'From FREERFLAG  3/ 5/2022 13:48:17 with fraction 0.050']
+shared directions of the maps, share of the deviation [0.285, 0.17, 0.093, 0.051, 0.036, 0.033, 0.032, 0.027]
+warp numbers         silhouette for 2, 3, 4 groups [0.35, 0.33, 0.34], p [0.055, 0.035, 0.065] | gain in log likelihood for 2, 3 groups [12.6, 19.4], p [0.005, 0.005]
+B field numbers      silhouette for 2, 3, 4 groups [0.28, 0.34, 0.38], p [0.398, 0.035, 0.005] | gain in log likelihood for 2, 3 groups [12.8, 20.8], p [0.01, 0.01]
+density numbers      silhouette for 2, 3, 4 groups [0.36, 0.43, 0.44], p [0.139, 0.005, 0.005] | gain in log likelihood for 2, 3 groups [6.1, 21.2], p [0.129, 0.005]
+all nine             silhouette for 2, 3, 4 groups [0.29, 0.36, 0.43], p [0.383, 0.01, 0.005] | gain in log likelihood for 2, 3 groups [4.8, 21.1], p [0.313, 0.005]
+maps, 3 directions   silhouette for 2, 3, 4 groups [0.34, 0.39, 0.4], p [0.274, 0.01, 0.02] | gain in log likelihood for 2, 3 groups [4.7, 27.9], p [0.328, 0.005]
+maps, 2 directions   silhouette for 2, 3, 4 groups [0.46, 0.54, 0.46], p [0.06, 0.005, 0.035] | gain in log likelihood for 2, 3 groups [4.4, 17.4], p [0.075, 0.005]
+reference for p: 34 crystals drawn from one Gaussian cloud of the same spread
+two groups from each source, agreement (1 = the same, 0 = chance) {('warp numbers', 'density numbers'): 0.03, ('warp numbers', 'maps, 3 directions'): -0.02, ('density numbers', 'maps, 3 directions'): 0.48, ('warp numbers', 'B field numbers'): -0.06, ('all nine', 'maps, 3 directions'): 0.48}
+  all nine 2 groups: [['0067', '0068', '0076', '0083', '0084', '0085', '0086', '0092', '0096', '0098', '0107', '0108', '0110', '0111'], ['0070', '0071', '0072', '0073', '0074', '0075', '0077', '0078', '0079', '0080', '0087', '0088', '0091', '0097', '0099', '0100', '0101', '0102', '0103', '0113']]
+  all nine 3 groups: [['0067', '0068', '0076', '0083', '0084', '0085', '0086', '0092', '0096', '0098', '0107', '0108', '0110', '0111'], ['0102', '0113'], ['0070', '0071', '0072', '0073', '0074', '0075', '0077', '0078', '0079', '0080', '0087', '0088', '0091', '0097', '0099', '0100', '0101', '0103']]
+  maps, 3 directions 2 groups: [['0070', '0072', '0073', '0074', '0075', '0077', '0078', '0079', '0080', '0087', '0088', '0091', '0092', '0097', '0099', '0100', '0101', '0103', '0108'], ['0067', '0068', '0071', '0076', '0083', '0084', '0085', '0086', '0096', '0098', '0102', '0107', '0110', '0111', '0113']]
+  maps, 3 directions 3 groups: [['0070', '0072', '0073', '0074', '0075', '0077', '0078', '0079', '0080', '0087', '0088', '0091', '0092', '0097', '0099', '0100', '0101', '0103', '0108'], ['0102', '0113'], ['0067', '0068', '0071', '0076', '0083', '0084', '0085', '0086', '0096', '0098', '0107', '0110', '0111']]
+map coordinates from two halves of the reflections, r [1.0, 0.999, 0.999, 0.997]
+map direction 1 largest gap in the middle, p 0.250 | skew -0.06 | kurtosis 1.67
+map direction 2 largest gap in the middle, p 0.132 | skew 2.03 | kurtosis 6.92
+map direction 3 largest gap in the middle, p 0.992 | skew 0.66 | kurtosis 3.65
+map direction 4 largest gap in the middle, p 0.168 | skew -0.68 | kurtosis 3.39
+map direction 1 {'order of the crystal number': (-0.22, 0.204), 'cell a': (-0.17, 0.326), 'cell c': (-0.66, 0.0), 'I over sigma': (-0.13, 0.455), 'solvent amount': (0.47, 0.005), 'solvent B': (0.01, 0.936)}
+map direction 2 {'order of the crystal number': (-0.12, 0.484), 'cell a': (-0.05, 0.786), 'cell c': (-0.31, 0.07), 'I over sigma': (0.3, 0.087), 'solvent amount': (0.45, 0.007), 'solvent B': (0.06, 0.75)}
+map direction 3 {'order of the crystal number': (0.01, 0.956), 'cell a': (-0.11, 0.534), 'cell c': (-0.01, 0.962), 'I over sigma': (0.28, 0.103), 'solvent amount': (0.4, 0.018), 'solvent B': (-0.3, 0.08)}
+straight expansion with 1 terms leaves 0.71 of the deviation; quadratic terms (1) take 0.026 of that, by chance 0.031 (95% 0.053), p 0.6321
+straight expansion with 2 terms leaves 0.54 of the deviation; quadratic terms (3) take 0.110 of that, by chance 0.097 (95% 0.127), p 0.2127
+straight expansion with 3 terms leaves 0.45 of the deviation; quadratic terms (6) take 0.237 of that, by chance 0.200 (95% 0.237), p 0.0515
+left-out crystals, share of the deviation predicted (numbers from half of the reflections, tested on the other half)
+   1 centre(s) with 0 to 5 shared straight terms [-0.062, 0.182, 0.344, 0.417, 0.437, 0.44]
+   2 centre(s) with 0 to 5 shared straight terms [0.11, 0.261, 0.301, 0.408, 0.424, 0.429]
+   3 centre(s) with 0 to 5 shared straight terms [0.159, 0.238, 0.346, 0.395, 0.418, 0.425]
+   one centre, straight against curved (squares and products added), 1 to 3 numbers per crystal [(0.182, 0.168), (0.344, 0.34), (0.417, 0.392)]

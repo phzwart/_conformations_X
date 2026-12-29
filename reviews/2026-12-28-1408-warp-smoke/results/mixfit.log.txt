@@ -1,0 +1,15 @@
+crystals 62 reflections 10830 columns 611 4s
+mixed 62 round 3 stretch 0.0123 molecule B 0.0095 warp [0.3163, 0.10327, 0.06857] B field [0.2491, 0.1111, 0.0486] level sd [[0.0111, 0.00943, 0.00821], [0.01639, 0.0142, 0.01278]] error 0.0012 density []
+mixed 62 round 7 stretch 0.0121 molecule B 0.0095 warp [0.32624, 0.10308, 0.06821] B field [0.2539, 0.1117, 0.049] level sd [[0.01219, 0.0097, 0.0084], [0.01663, 0.01445, 0.01309]] error 0.0012 density []
+mixed 62 round 11 stretch 0.0121 molecule B 0.0095 warp [0.32641, 0.10302, 0.06815] B field [0.2542, 0.1117, 0.049] level sd [[0.01229, 0.00968, 0.00838], [0.01665, 0.01446, 0.01311]] error 0.0012 density []
+mixed 62 round 15 stretch 0.0121 molecule B 0.0095 warp [0.32641, 0.10302, 0.06815] B field [0.2542, 0.1117, 0.049] level sd [[0.01229, 0.00968, 0.00838], [0.01665, 0.01446, 0.01311]] error 0.0006 density [0.001563, 0.000181, 0.000381]
+fit 350s
+
+shared displacement model, mean per group in units of the spread over all 62:
+  native  n=34 | warp [-0.51, -0.03, 0.06] | B field [0.53, -0.11, 0.47] | density [0.48, -0.22, 0.37]
+  ligand  n= 8 | warp [-0.29, 0.54, -0.51] | B field [0.25, 0.53, -0.95] | density [0.32, -0.52, 0.29]
+  soaked  n=20 | warp [0.99, -0.17, 0.1] | B field [-1.0, -0.03, -0.42] | density [-0.95, 0.58, -0.74]
+field sizes: warp [0.3264, 0.103, 0.0682] B [0.2542, 0.1117, 0.049] stretch sd 0.0121
+fields of the mixed series inside the 34-native ones, warp [0.968, 0.963, 0.822]
+fields of the mixed series inside the 34-native ones, B [0.98, 0.963, 0.099]
+DONE 350s

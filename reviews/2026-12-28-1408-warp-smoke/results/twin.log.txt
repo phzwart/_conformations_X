@@ -1,0 +1,15 @@
+shell 1.74-1.69 A, density minus movement and B, per split [[0.11, 0.59, 0.15, 0.1, 0.21, 0.23], [0.52, 0.18, 0.06, 0.29, 0.06, 0.17], [0.07, 0.1, 0.08, 0.11, 0.24, 0.27], [-2.08, -1.2, -3.03, -3.29, -3.18, -2.88], [0.16, 0.08, 0.23, 0.22, 0.16], [0.25, 0.16, 0.19, 0.06, 0.61]]
+20-2.5 A reflections with a separate mate 10030 of 10830 | r of mean intensity with its twin mate 0.040 | same for the atomic model 0.043
+   Yeates H on the common structure: mean |H| 0.488 (0.5 without twinning, acentric), atomic model 0.498
+   common intensity = 0.933 x model + 0.028 x model of the mate; mean twin fraction 0.029
+   split 0 component against twin pattern, r [0.087, 0.157, 0.247] best mix of the three r 0.308
+   split 3 component against twin pattern, r [0.087, 0.194, -0.029] best mix of the three r 0.220
+   twin fraction of each crystal relative to the mean: sd 0.0015 range -0.0021 to 0.0032, median error 0.0002; share of squared residual removed, median 0.005 max 0.041
+   r with density numbers [-0.55, -0.0, 0.81] values {'0067': -0.002, '0068': -0.001, '0070': 0.001, '0071': 0.002, '0072': 0.001, '0073': 0.001, '0074': 0.003, '0075': -0.001, '0076': -0.001, '0077': 0.003, '0078': -0.001, '0079': 0.0, '0080': 0.002, '0083': 0.001, '0084': 0.0, '0085': -0.002, '0086': 0.001, '0087': 0.0, '0088': 0.001, '0091': 0.001, '0092': -0.001, '0096': -0.002, '0097': 0.001, '0098': -0.001, '0099': 0.002, '0100': 0.001, '0101': 0.002, '0102': -0.0, '0103': 0.0, '0107': -0.002, '0108': 0.0, '0110': -0.0, '0111': -0.001, '0113': 0.0}
+2.5-1.6 A reflections with a separate mate 28772 of 29909 | r of mean intensity with its twin mate 0.025 | same for the atomic model 0.025
+   Yeates H on the common structure: mean |H| 0.485 (0.5 without twinning, acentric), atomic model 0.493
+   common intensity = 0.946 x model + 0.036 x model of the mate; mean twin fraction 0.036
+   split 0 component against twin pattern, r [0.012, 0.101, 0.227] best mix of the three r 0.258
+   split 3 component against twin pattern, r [0.025, 0.182, -0.038] best mix of the three r 0.196
+   twin fraction of each crystal relative to the mean: sd 0.0022 range -0.0026 to 0.0051, median error 0.0002; share of squared residual removed, median 0.004 max 0.039
+   r with density numbers [-0.45, -0.2, 0.89] values {'0067': -0.003, '0068': -0.001, '0070': 0.001, '0071': 0.004, '0072': 0.002, '0073': 0.002, '0074': 0.004, '0075': -0.0, '0076': -0.001, '0077': 0.005, '0078': -0.001, '0079': 0.0, '0080': 0.003, '0083': 0.003, '0084': 0.0, '0085': -0.002, '0086': 0.003, '0087': 0.001, '0088': 0.002, '0091': 0.001, '0092': -0.001, '0096': -0.001, '0097': 0.002, '0098': -0.001, '0099': 0.004, '0100': 0.003, '0101': 0.003, '0102': 0.001, '0103': 0.001, '0107': -0.003, '0108': -0.002, '0110': -0.001, '0111': -0.001, '0113': 0.003}

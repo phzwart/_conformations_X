@@ -1,0 +1,14 @@
+A3 to A105: within the molecule 34.3 A; closest copy 5.2 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A3 to A106: within the molecule 31.9 A; closest copy 5.4 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A3 to A107: within the molecule 31.5 A; closest copy 3.8 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A4 to A105: within the molecule 29.7 A; closest copy 6.4 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A4 to A106: within the molecule 27.3 A; closest copy 6.0 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A4 to A107: within the molecule 27.0 A; closest copy 5.8 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A5 to A105: within the molecule 32.5 A; closest copy 6.9 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A5 to A106: within the molecule 29.9 A; closest copy 6.3 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+A5 to A107: within the molecule 30.6 A; closest copy 7.9 A by operator 0 (x,y,z), cell shift (np.int64(0), np.int64(0), np.int64(1))
+peak ('A80 O', 3.3) in waters: the two [0.1899999976158142, 0.15000000596046448] the 32 mean -0.00 sd 0.02 range -0.03 to 0.05
+peak ('A107 CG', 3.8) in waters: the two [0.1599999964237213, 0.15000000596046448] the 32 mean 0.01 sd 0.02 range -0.03 to 0.06
+peak ('A107 OE1', 2.0) in waters: the two [0.14000000059604645, 0.15000000596046448] the 32 mean -0.00 sd 0.03 range -0.06 to 0.05
+peak ('A106 CG2', 2.9) in waters: the two [0.1599999964237213, 0.10999999940395355] the 32 mean -0.00 sd 0.03 range -0.07 to 0.04
+warp numbers of the two, no density in the model, in units of the 32 [[-0.5, -4.8, 0.1], [0.2, -4.2, -0.4]] B [[-0.4, -4.6, 1.6], [-1.0, -4.1, 0.8]] next largest in warp 2 and B 2 [2.0, 2.7] [1.9, 2.3]

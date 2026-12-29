@@ -1,0 +1,137 @@
+gain per reflection to 2.5 A: 32 crystals left out of their own fit | the two, fields of the 32 frozen | the same 32 in the old series
+  rigid      over scale and B            mean 0.0535 median 0.0475 improved 32/32 largest 0.1503 | [0.1324, 0.0819] | old mean 0.0537
+  stretch    over rigid                  mean 0.0281 median 0.0291 improved 31/32 largest 0.0828 | [0.0104, 0.0077] | old mean 0.0272
+  warp 1     over stretch                mean 0.0146 median 0.0108 improved 32/32 largest 0.0506 | [0.0017, 0.0002] | old mean 0.0139
+  warp 2     over warp 1                 mean 0.0014 median 0.0006 improved 29/32 largest 0.0087 | [0.0431, 0.038] | old mean 0.0050
+  warp 3     over warp 2                 mean 0.0053 median 0.0034 improved 28/32 largest 0.0256 | [-0.0, 0.0004] | old mean 0.0030
+  molecule B over warp 3                 mean 0.0008 median 0.0002 improved 23/32 largest 0.0056 | [0.0126, 0.0114] | old mean 0.0010
+  B field 3  over molecule B             mean 0.0146 median 0.0094 improved 32/32 largest 0.0604 | [0.0245, 0.0261] | old mean 0.0148
+  B field 3  over scale and B            mean 0.1184 median 0.1086 improved 32/32 largest 0.2644 | [0.2246, 0.1657] | old mean 0.1186
+  density 3  over no density, last fit   mean 0.1529 median 0.1318 improved 32/32 largest 0.4333 | [0.3829, 0.2937] | old mean 0.1725
+  density 3  over B field 3              mean 0.1583 median 0.1282 improved 32/32 largest 0.4509 | [0.3764, 0.2885] | old mean 0.1782
+  density 3  over scale and B            mean 0.2766 median 0.2350 improved 32/32 largest 0.7126 | [0.601, 0.4542] | old mean 0.2968
+  the 32, full model, new series against old, mean -0.0191 better 8/32
+  movement and B only, new against old, mean 0.0009 better 16/32
+density variance, series of 32: 1.53e-04, old series 1.88e-04
+fields of the new series inside the old one, warp [1.0, 0.999, 0.958] sizes new [0.0761, 0.0404, 0.0391] old [0.0769, 0.0615, 0.0395]
+fields of the new series inside the old one, B [1.0, 0.999, 0.965] sizes new [0.0886, 0.0447, 0.0373] old [0.0899, 0.0651, 0.0376]
+
+numbers of the two in units of the spread of the 32 (warp 1-3, B 1-3, density 1-3)
+  P0102 [-0.5, -4.9, 0.1, -0.4, -4.7, 1.6, -1.0, -3.9, 1.0]
+  P0113 [0.2, -4.3, -0.4, -1.0, -4.1, 0.8, -0.3, -3.4, 1.3]
+   largest among the 32 [1.7, 2.8, 2.9, 2.0, 2.4, 2.2, 1.7, 3.0, 1.9]
+   rigid motion and stretch, largest in units of the 32: [('0102', 4.6), ('0113', 3.7)]
+share of the difference from the common structure explained to 2.5 A: movement and B, 32 median 0.22, the two [0.39, 0.32] | with density, 32 median 0.46, the two [0.76, 0.68]
+what remains, typical difference in amplitude, per cent: 32 median 1.45, the two [1.98, 1.97]
+
+size of the difference maps to 1.6 A (rms, relative to the median of the 32) and r between the two
+  after rigid [1.43, 1.23] largest of the 32 1.14 | r of the two 0.47, pairs of the 32: median 0.18 largest 0.88
+  after movement [1.58, 1.28] largest of the 32 1.16 | r of the two 0.51, pairs of the 32: median 0.15 largest 0.75
+  after density [1.86, 1.42] largest of the 32 1.19 | r of the two 0.18, pairs of the 32: median 0.10 largest 0.60
+
+after movement : residues where both exceed all 32 crystals: 63 of 336 | by chance about 0.6
+   strongest: size against the 32 in sd for each; mean density change at the atoms as a fraction of the atoms' own density for each, and range in the 32
+   B47  7.6 5.3 | +0.03 +0.02 | 32: -0.01 to +0.01
+   A8  5.6 4.7 | -0.02 -0.02 | 32: -0.01 to +0.01
+   A14  4.6 5.2 | +0.01 -0.00 | 32: -0.01 to +0.01
+   B5  4.5 4.4 | +0.01 +0.01 | 32: -0.01 to +0.01
+   A21  4.4 5.4 | -0.00 +0.00 | 32: -0.01 to +0.01
+   A150  4.3 4.7 | -0.00 +0.00 | 32: -0.01 to +0.01
+   B122  4.3 4.8 | +0.01 +0.02 | 32: -0.01 to +0.01
+   B93  4.1 4.1 | +0.00 -0.00 | 32: -0.00 to +0.01
+   A146  4.0 4.1 | -0.01 -0.01 | 32: -0.01 to +0.01
+   A165  4.5 3.8 | -0.00 +0.01 | 32: -0.00 to +0.01
+   A29  3.6 4.6 | +0.01 +0.01 | 32: -0.01 to +0.01
+   A164  3.6 4.4 | +0.01 +0.01 | 32: -0.01 to +0.01
+   B54  5.5 3.5 | +0.00 -0.01 | 32: -0.01 to +0.01
+   A158  3.5 4.3 | +0.01 +0.02 | 32: -0.01 to +0.02
+   B129  4.4 3.4 | -0.00 +0.00 | 32: -0.02 to +0.01
+   B21  3.6 3.4 | -0.00 -0.01 | 32: -0.01 to +0.01
+   A24  6.9 3.4 | -0.01 -0.01 | 32: -0.01 to +0.01
+   B148  3.4 4.9 | +0.02 +0.02 | 32: -0.01 to +0.01
+   B8  3.3 4.5 | -0.03 -0.04 | 32: -0.02 to +0.01
+   A105  4.9 3.3 | -0.01 -0.01 | 32: -0.01 to +0.01
+   B169  3.3 4.8 | +0.01 +0.02 | 32: -0.01 to +0.01
+   B7  3.2 4.0 | -0.01 -0.00 | 32: -0.02 to +0.01
+   waters outside the range of the 32 in both, same sign: 111 of 582
+   HOH 318 +0.09 +0.10 | 32: -0.05 to +0.05 | 2.9 A from A3 O
+   HOH 388 +0.09 +0.07 | 32: -0.04 to +0.03 | 3.7 A from B105 CB
+   HOH 352 +0.06 +0.06 | 32: -0.02 to +0.03 | 5.1 A from A67 OD1
+   HOH 439 +0.06 +0.08 | 32: -0.03 to +0.02 | 3.8 A from A106 CG2
+   HOH 573 +0.14 +0.12 | 32: -0.05 to +0.05 | 3.0 A from A104 O
+   HOH 171 +0.07 +0.06 | 32: -0.03 to +0.03 | 2.9 A from A14 OD2
+   HOH 102 -0.08 -0.05 | 32: -0.02 to +0.04 | 2.9 A from A119 ND1
+   HOH 257 +0.07 +0.06 | 32: -0.03 to +0.03 | 3.6 A from A59 N
+   HOH 207 -0.04 -0.04 | 32: -0.03 to +0.03 | 3.7 A from A131 CD1
+   HOH 166 +0.05 +0.04 | 32: -0.03 to +0.02 | 2.9 A from A148 NE
+   HOH 551 +0.09 +0.07 | 32: -0.05 to +0.03 | 2.8 A from A166 OG
+   HOH 128 -0.06 -0.05 | 32: -0.02 to +0.03 | 2.9 A from A130 N
+   HOH 523 -0.08 -0.09 | 32: -0.05 to +0.04 | 3.4 A from B148 O
+   HOH 337 +0.07 +0.05 | 32: -0.03 to +0.02 | 2.4 A from A31 NZ
+   HOH 433 -0.07 -0.04 | 32: -0.02 to +0.03 | 3.1 A from B64 OE2
+   HOH 276 +0.05 +0.04 | 32: -0.03 to +0.02 | 3.2 A from B169 OXT
+   loops, size against the 32 in sd (mean of the two) {'start A': 1.6, 'start B': 2.5, 'Lys102 A': 2.2, 'Lys102 B': 1.4, 'Ile131 A': 1.7, 'Ile131 B': 1.4, 'Phe156 A': 2.3, 'Phe156 B': 1.2, 'all': 1.9}
+
+after density : residues where both exceed all 32 crystals: 58 of 336 | by chance about 0.6
+   strongest: size against the 32 in sd for each; mean density change at the atoms as a fraction of the atoms' own density for each, and range in the 32
+   B118  5.3 5.6 | +0.01 +0.01 | 32: -0.01 to +0.01
+   A91  5.8 5.2 | -0.00 +0.01 | 32: -0.01 to +0.01
+   A163  6.5 5.1 | +0.01 -0.01 | 32: -0.01 to +0.01
+   B19  7.2 4.6 | -0.01 -0.01 | 32: -0.01 to +0.01
+   A40  6.5 4.6 | -0.00 +0.00 | 32: -0.01 to +0.01
+   A166  4.4 5.2 | +0.01 +0.01 | 32: -0.01 to +0.01
+   B136  4.0 4.6 | -0.01 -0.00 | 32: -0.01 to +0.01
+   A21  4.0 4.1 | +0.00 +0.01 | 32: -0.01 to +0.01
+   A24  7.1 3.9 | -0.01 -0.01 | 32: -0.01 to +0.01
+   A135  5.5 3.8 | +0.01 +0.01 | 32: -0.01 to +0.01
+   B67  5.3 3.8 | -0.02 -0.01 | 32: -0.01 to +0.01
+   A164  5.0 3.7 | +0.02 +0.01 | 32: -0.01 to +0.01
+   A77  4.4 3.7 | -0.00 +0.00 | 32: -0.01 to +0.01
+   A6  4.3 3.5 | +0.00 +0.00 | 32: -0.01 to +0.01
+   B117  4.1 3.5 | +0.01 +0.01 | 32: -0.01 to +0.00
+   A29  3.7 3.4 | +0.00 +0.00 | 32: -0.01 to +0.01
+   A145  4.1 3.4 | +0.01 +0.01 | 32: -0.01 to +0.00
+   A99  6.1 3.4 | +0.01 +0.01 | 32: -0.01 to +0.01
+   B45  3.3 4.0 | -0.02 -0.01 | 32: -0.01 to +0.01
+   B33  4.9 3.2 | +0.01 +0.00 | 32: -0.01 to +0.01
+   B162  3.1 4.1 | -0.01 -0.00 | 32: -0.01 to +0.00
+   B41  3.0 3.5 | -0.02 -0.01 | 32: -0.01 to +0.01
+   waters outside the range of the 32 in both, same sign: 50 of 582
+   HOH 482 +0.07 +0.07 | 32: -0.04 to +0.03 | 3.8 A from A55 CE
+   HOH 551 +0.06 +0.09 | 32: -0.03 to +0.03 | 2.8 A from A166 OG
+   HOH 470 -0.08 -0.08 | 32: -0.03 to +0.05 | 3.2 A from B102 NZ
+   HOH 75 -0.04 -0.03 | 32: -0.02 to +0.01 | 2.8 A from B67 OD2
+   HOH 467 -0.04 -0.06 | 32: -0.02 to +0.03 | 3.5 A from A86 CE1
+   HOH 126 +0.03 +0.05 | 32: -0.02 to +0.02 | 2.9 A from B82 N
+   HOH 125 -0.03 -0.02 | 32: -0.01 to +0.02 | 2.8 A from B86 ND1
+   HOH 520 +0.07 +0.08 | 32: -0.03 to +0.04 | 4.6 A from A166 OG
+   HOH 388 +0.04 +0.05 | 32: -0.03 to +0.02 | 3.7 A from B105 CB
+   HOH 282 +0.05 +0.06 | 32: -0.02 to +0.03 | 3.0 A from A162 OD2
+   HOH 463 +0.08 +0.04 | 32: -0.02 to +0.02 | 2.7 A from A82 O
+   HOH 433 -0.06 -0.04 | 32: -0.02 to +0.04 | 3.1 A from B64 OE2
+   HOH 392 -0.04 -0.04 | 32: -0.02 to +0.03 | 3.8 A from B63 CB
+   HOH 312 -0.04 -0.03 | 32: -0.02 to +0.03 | 3.4 A from B64 CA
+   HOH 440 +0.05 +0.03 | 32: -0.03 to +0.01 | 4.2 A from B4 ND2
+   HOH 166 +0.03 +0.03 | 32: -0.02 to +0.02 | 2.9 A from A148 NE
+
+average map of the two, movement and B taken out: limit 5.3 sd, peaks 4, positive 4
+   +6.5 sd +0.29 e/A3 | near [('A80 O', 3.3), ('A81 CA', 3.7), ('A82 N', 4.3)] | water 1.5 HOH 65 | the two +6.3 +5.5, the 32 -1.6 to +2.4
+   +5.8 sd +0.26 e/A3 | near [('A107 CG', 3.8), ('A3 O', 4.1), ('A105 OD1', 5.1)] | water 3.8 HOH 318 | the two +5.2 +5.4, the 32 -1.2 to +2.8
+   +5.6 sd +0.25 e/A3 | near [('A107 OE1', 2.0), ('A106 CG2', 2.8), ('A3 O', 3.3)] | water 2.7 HOH 509 | the two +4.6 +5.5, the 32 -2.5 to +2.2
+   +5.4 sd +0.24 e/A3 | near [('A106 CG2', 2.9), ('A4 C', 3.1), ('A5 N', 3.6)] | water 0.4 HOH 509 | the two +5.4 +4.2, the 32 -3.2 to +2.4
+
+map of the two after the density components as well: limit 5.4 sd, peaks 2, positive 1
+   +5.7 sd +0.20 e/A3 | near [('A80 O', 3.0), ('A81 CA', 3.7), ('A82 N', 4.5)] | water 1.7 HOH 65 
+   -5.5 sd -0.20 e/A3 | near [('A119 ND1', 1.0), ('A118 O', 3.2), ('B76 NZ', 3.6)] | water 2.4 HOH 102 
+
+P0102: limit 5.3 sd, peaks 3, positive 3
+P0102 alone, strongest [(6.3, ('A80 O', 3.3), ''), (5.4, ('A106 CG2', 2.9), 'HOH 509'), (5.4, ('A150 CB', 2.4), '')]
+
+P0113: limit 5.1 sd, peaks 4, positive 4
+P0113 alone, strongest [(5.5, ('A107 OE1', 2.0), ''), (5.5, ('A80 O', 3.3), ''), (5.4, ('A107 CG', 3.8), ''), (5.3, ('A107 CG', 1.8), '')]
+
+what the two do not share: r of their maps 0.51
+
+P0102 minus P0113: limit 5.0 sd, peaks 0, positive 0
+amount of the pattern of the two in each crystal {'0102': 1.14, '0113': 0.86, '0073': 0.2, '0083': 0.14, '0079': 0.13, '0075': 0.12, '0068': 0.1, '0096': 0.06, '0110': 0.03, '0088': 0.02} lowest -0.2
+map file 40739

@@ -1,0 +1,86 @@
+reflections 10830 atoms 2542 columns 441 Counter({('level2', 1): 141, ('level2', 0): 138, ('level1', 0): 51, ('level1', 1): 51, ('level0', 0): 18, ('level0', 1): 18, ('rigid', 0): 6, ('stretch', 0): 6, ('rigid', 1): 6, ('stretch', 1): 6}) 3s
+derivatives done 5s
+draw 0 fold 0 round 2 stretch sd 0.0022 levels [0.0064, 0.0051, 0.0052] shared [0.002, 0.0018] resolved directions per crystal 42.6, effective 67.1 of 441 density var 3.10e-04
+draw 0 fold all round 2 stretch sd 0.0022 levels [0.0066, 0.0052, 0.0051] shared [0.002, 0.0018] resolved directions per crystal 43.2, effective 67.3 of 441 density var 3.04e-04
+draw 0 fold 0 round 5 stretch sd 0.0022 levels [0.0072, 0.005, 0.0052] shared [0.0055, 0.004] resolved directions per crystal 45.5, effective 69.2 of 441 density var 3.06e-04
+draw 0 fold all round 5 stretch sd 0.0022 levels [0.0079, 0.0052, 0.0052] shared [0.0054, 0.0038] resolved directions per crystal 47.6, effective 70.4 of 441 density var 3.01e-04
+draw 0 fold 0 round 8 stretch sd 0.0022 levels [0.0078, 0.005, 0.0052] shared [0.0071, 0.0053] resolved directions per crystal 47.1, effective 70.4 of 441 density var 3.04e-04
+draw 0 fold all round 8 stretch sd 0.0022 levels [0.0087, 0.0051, 0.0052] shared [0.0069, 0.005] resolved directions per crystal 50.4, effective 72.1 of 441 density var 3.00e-04
+draw 0 fold 0 round 11 stretch sd 0.0022 levels [0.0081, 0.0049, 0.0052] shared [0.0071, 0.0052] resolved directions per crystal 47.9, effective 70.8 of 441 density var 3.04e-04
+draw 0 fold all round 11 stretch sd 0.0022 levels [0.0092, 0.0051, 0.0052] shared [0.0069, 0.005] resolved directions per crystal 51.9, effective 73.0 of 441 density var 3.00e-04
+draw 0 fold 0 round 14 stretch sd 0.0022 levels [0.0082, 0.0048, 0.0052] shared [0.0071, 0.0052] resolved directions per crystal 48.1, effective 70.9 of 441 density var 3.04e-04
+draw 0 fold 0 round 15 stretch sd 0.0022 levels [0.0083, 0.0048, 0.0052] shared [0.0071, 0.0052] resolved directions per crystal 48.2, effective 71.0 of 441 density var 3.04e-04
+draw 0 fold 0 fit 162s
+draw 0 fold all round 14 stretch sd 0.0022 levels [0.0094, 0.0051, 0.0052] shared [0.0069, 0.005] resolved directions per crystal 52.5, effective 73.4 of 441 density var 3.00e-04
+draw 0 fold all round 15 stretch sd 0.0022 levels [0.0094, 0.0051, 0.0052] shared [0.0069, 0.005] resolved directions per crystal 52.6, effective 73.4 of 441 density var 2.99e-04
+draw 0 fold all fit 187s
+UCSF-P0070 192s {'scale and B': 2.0769, 'rigid, common cell': 2.1335, 'rigid, own cell': 2.1335, 'stretch': 2.1407, 'warp, own': 2.1437, 'warp, shared': 2.1463, 'warp, random shared': 2.1437, 'density': 2.2909, 'density, no warp': 2.2771, 'density, scale and B': 2.2128}
+UCSF-P0079 216s {'scale and B': 1.9071, 'rigid, common cell': 1.9879, 'rigid, own cell': 1.9879, 'stretch': 2.0162, 'warp, own': 2.0208, 'warp, shared': 2.0348, 'warp, random shared': 2.0208, 'density': 2.5406, 'density, no warp': 2.4881, 'density, scale and B': 2.2797}
+draw 0 fold 1 round 2 stretch sd 0.0022 levels [0.0065, 0.0051, 0.0051] shared [0.002, 0.0016] resolved directions per crystal 43.6, effective 68.0 of 441 density var 3.04e-04
+UCSF-P0100 242s {'scale and B': 1.5069, 'rigid, common cell': 1.5729, 'rigid, own cell': 1.5729, 'stretch': 1.577, 'warp, own': 1.5786, 'warp, shared': 1.5805, 'warp, random shared': 1.5782, 'density': 1.7196, 'density, no warp': 1.7099, 'density, scale and B': 1.6258}
+draw 0 fold 1 round 5 stretch sd 0.0022 levels [0.0076, 0.0051, 0.0051] shared [0.0056, 0.0035] resolved directions per crystal 46.7, effective 70.2 of 441 density var 3.01e-04
+draw 0 fold 1 round 8 stretch sd 0.0022 levels [0.0083, 0.005, 0.0051] shared [0.0072, 0.0047] resolved directions per crystal 48.9, effective 71.4 of 441 density var 3.00e-04
+UCSF-P0098 272s {'scale and B': 2.3387, 'rigid, common cell': 2.3439, 'rigid, own cell': 2.3439, 'stretch': 2.3434, 'warp, own': 2.3451, 'warp, shared': 2.3468, 'warp, random shared': 2.3453, 'density': 2.4212, 'density, no warp': 2.4178, 'density, scale and B': 2.4084}
+draw 0 fold 1 round 11 stretch sd 0.0022 levels [0.0087, 0.0049, 0.0051] shared [0.0071, 0.0047] resolved directions per crystal 50.0, effective 72.0 of 441 density var 3.00e-04
+UCSF-P0091 297s {'scale and B': 1.5202, 'rigid, common cell': 1.6419, 'rigid, own cell': 1.6419, 'stretch': 1.6535, 'warp, own': 1.6584, 'warp, shared': 1.6634, 'warp, random shared': 1.6588, 'density': 1.8936, 'density, no warp': 1.8672, 'density, scale and B': 1.6917}
+draw 0 fold 1 round 14 stretch sd 0.0022 levels [0.009, 0.0049, 0.0051] shared [0.0071, 0.0047] resolved directions per crystal 50.5, effective 72.2 of 441 density var 3.00e-04
+UCSF-P0072 330s {'scale and B': 1.8293, 'rigid, common cell': 1.8861, 'rigid, own cell': 1.8861, 'stretch': 1.9347, 'warp, own': 1.9379, 'warp, shared': 1.9449, 'warp, random shared': 1.9381, 'density': 2.2275, 'density, no warp': 2.1999, 'density, scale and B': 2.0554}
+draw 0 fold 1 round 15 stretch sd 0.0022 levels [0.009, 0.0049, 0.0051] shared [0.0071, 0.0047] resolved directions per crystal 50.6, effective 72.2 of 441 density var 3.00e-04
+draw 0 fold 1 fit 143s
+UCSF-P0113 171s {'scale and B': 1.5022, 'rigid, common cell': 1.5654, 'rigid, own cell': 1.5654, 'stretch': 1.5707, 'warp, own': 1.5751, 'warp, shared': 1.5942, 'warp, random shared': 1.5746, 'density': 2.0568, 'density, no warp': 1.9958, 'density, scale and B': 1.8569}
+draw 0 fold 2 round 2 stretch sd 0.0022 levels [0.0068, 0.0052, 0.0052] shared [0.002, 0.0018] resolved directions per crystal 45.2, effective 69.5 of 441 density var 3.30e-04
+draw 0 fold 2 round 5 stretch sd 0.0022 levels [0.0081, 0.0052, 0.0052] shared [0.0055, 0.0042] resolved directions per crystal 49.7, effective 72.5 of 441 density var 3.27e-04
+UCSF-P0111 200s {'scale and B': 1.6159, 'rigid, common cell': 1.6358, 'rigid, own cell': 1.6358, 'stretch': 1.6584, 'warp, own': 1.6613, 'warp, shared': 1.6693, 'warp, random shared': 1.6615, 'density': 1.8472, 'density, no warp': 1.8314, 'density, scale and B': 1.7759}
+draw 0 fold 2 round 8 stretch sd 0.0022 levels [0.0089, 0.0051, 0.0053] shared [0.0071, 0.0056] resolved directions per crystal 52.1, effective 74.1 of 441 density var 3.25e-04
+UCSF-P0101 232s {'scale and B': 1.7679, 'rigid, common cell': 1.7826, 'rigid, own cell': 1.7826, 'stretch': 1.7856, 'warp, own': 1.7864, 'warp, shared': 1.7862, 'warp, random shared': 1.7853, 'density': 1.8616, 'density, no warp': 1.8602, 'density, scale and B': 1.841}
+draw 0 fold 2 round 11 stretch sd 0.0022 levels [0.0093, 0.005, 0.0053] shared [0.007, 0.0056] resolved directions per crystal 53.2, effective 74.7 of 441 density var 3.25e-04
+UCSF-P0078 257s {'scale and B': 2.2208, 'rigid, common cell': 2.2601, 'rigid, own cell': 2.2601, 'stretch': 2.2761, 'warp, own': 2.2783, 'warp, shared': 2.2821, 'warp, random shared': 2.2781, 'density': 2.5106, 'density, no warp': 2.49, 'density, scale and B': 2.4315}
+draw 0 fold 2 round 14 stretch sd 0.0022 levels [0.0094, 0.005, 0.0053] shared [0.007, 0.0056] resolved directions per crystal 53.6, effective 74.9 of 441 density var 3.24e-04
+UCSF-P0088 281s {'scale and B': 2.097, 'rigid, common cell': 2.1112, 'rigid, own cell': 2.1112, 'stretch': 2.1118, 'warp, own': 2.1123, 'warp, shared': 2.1135, 'warp, random shared': 2.1122, 'density': 2.1737, 'density, no warp': 2.1681, 'density, scale and B': 2.1584}
+draw 0 fold 2 round 15 stretch sd 0.0022 levels [0.0095, 0.0049, 0.0053] shared [0.007, 0.0056] resolved directions per crystal 53.6, effective 74.9 of 441 density var 3.24e-04
+draw 0 fold 2 fit 150s
+UCSF-P0074 304s {'scale and B': 2.0233, 'rigid, common cell': 2.0495, 'rigid, own cell': 2.0495, 'stretch': 2.0539, 'warp, own': 2.054, 'warp, shared': 2.0566, 'warp, random shared': 2.054, 'density': 2.2076, 'density, no warp': 2.2012, 'density, scale and B': 2.1728}
+UCSF-P0092 176s {'scale and B': 1.8861, 'rigid, common cell': 1.8941, 'rigid, own cell': 1.8941, 'stretch': 1.9017, 'warp, own': 1.9035, 'warp, shared': 1.907, 'warp, random shared': 1.9029, 'density': 1.9816, 'density, no warp': 1.9736, 'density, scale and B': 1.9578}
+draw 0 fold 3 round 2 stretch sd 0.0021 levels [0.006, 0.0051, 0.0051] shared [0.0019, 0.0015] resolved directions per crystal 39.5, effective 63.1 of 441 density var 2.30e-04
+UCSF-P0103 205s {'scale and B': 1.8073, 'rigid, common cell': 1.8416, 'rigid, own cell': 1.8416, 'stretch': 1.8722, 'warp, own': 1.8748, 'warp, shared': 1.8817, 'warp, random shared': 1.8749, 'density': 2.0234, 'density, no warp': 2.0123, 'density, scale and B': 1.9287}
+draw 0 fold 3 round 5 stretch sd 0.0021 levels [0.0066, 0.0051, 0.0051] shared [0.0046, 0.0027] resolved directions per crystal 41.3, effective 64.7 of 441 density var 2.28e-04
+UCSF-P0071 236s {'scale and B': 1.829, 'rigid, common cell': 1.8377, 'rigid, own cell': 1.8377, 'stretch': 1.8489, 'warp, own': 1.8494, 'warp, shared': 1.8497, 'warp, random shared': 1.8491, 'density': 1.8978, 'density, no warp': 1.8953, 'density, scale and B': 1.8715}
+draw 0 fold 3 round 8 stretch sd 0.0021 levels [0.0071, 0.0051, 0.0051] shared [0.0059, 0.0037] resolved directions per crystal 42.9, effective 65.8 of 441 density var 2.27e-04
+UCSF-P0067 260s {'scale and B': 1.7752, 'rigid, common cell': 1.7822, 'rigid, own cell': 1.7822, 'stretch': 1.7931, 'warp, own': 1.7957, 'warp, shared': 1.7986, 'warp, random shared': 1.7956, 'density': 1.9062, 'density, no warp': 1.8975, 'density, scale and B': 1.8764}
+draw 0 fold 3 round 11 stretch sd 0.0021 levels [0.0075, 0.005, 0.0051] shared [0.0059, 0.0037] resolved directions per crystal 44.0, effective 66.5 of 441 density var 2.27e-04
+UCSF-P0076 288s {'scale and B': 2.1481, 'rigid, common cell': 2.1889, 'rigid, own cell': 2.1889, 'stretch': 2.2167, 'warp, own': 2.2227, 'warp, shared': 2.2291, 'warp, random shared': 2.2226, 'density': 2.4477, 'density, no warp': 2.4269, 'density, scale and B': 2.354}
+draw 0 fold 3 round 14 stretch sd 0.0021 levels [0.0077, 0.005, 0.0051] shared [0.0059, 0.0037] resolved directions per crystal 44.4, effective 66.9 of 441 density var 2.27e-04
+draw 0 fold 3 round 15 stretch sd 0.0021 levels [0.0078, 0.005, 0.0051] shared [0.0059, 0.0038] resolved directions per crystal 44.5, effective 66.9 of 441 density var 2.27e-04
+draw 0 fold 3 fit 143s
+UCSF-P0086 319s {'scale and B': 2.0952, 'rigid, common cell': 2.1621, 'rigid, own cell': 2.1621, 'stretch': 2.1969, 'warp, own': 2.2036, 'warp, shared': 2.2125, 'warp, random shared': 2.2034, 'density': 2.3936, 'density, no warp': 2.3665, 'density, scale and B': 2.2583}
+UCSF-P0096 167s {'scale and B': 1.7385, 'rigid, common cell': 1.7987, 'rigid, own cell': 1.7987, 'stretch': 1.8351, 'warp, own': 1.8388, 'warp, shared': 1.8495, 'warp, random shared': 1.8389, 'density': 2.1712, 'density, no warp': 2.1382, 'density, scale and B': 1.9943}
+draw 0 fold 4 round 2 stretch sd 0.0021 levels [0.0065, 0.0052, 0.0052] shared [0.002, 0.0018] resolved directions per crystal 43.2, effective 67.7 of 441 density var 2.97e-04
+UCSF-P0080 199s {'scale and B': 1.7535, 'rigid, common cell': 1.7835, 'rigid, own cell': 1.7835, 'stretch': 1.8085, 'warp, own': 1.8116, 'warp, shared': 1.8161, 'warp, random shared': 1.8114, 'density': 1.9649, 'density, no warp': 1.9511, 'density, scale and B': 1.8869}
+draw 0 fold 4 round 5 stretch sd 0.0021 levels [0.0075, 0.0051, 0.0052] shared [0.0053, 0.0039] resolved directions per crystal 46.8, effective 70.3 of 441 density var 2.92e-04
+UCSF-P0102 230s {'scale and B': 1.3704, 'rigid, common cell': 1.4781, 'rigid, own cell': 1.4781, 'stretch': 1.4864, 'warp, own': 1.4902, 'warp, shared': 1.5159, 'warp, random shared': 1.4902, 'density': 2.1177, 'density, no warp': 2.0302, 'density, scale and B': 1.7558}
+draw 0 fold 4 round 8 stretch sd 0.0021 levels [0.0083, 0.005, 0.0052] shared [0.0068, 0.0052] resolved directions per crystal 49.2, effective 71.8 of 441 density var 2.92e-04
+UCSF-P0083 262s {'scale and B': 1.8365, 'rigid, common cell': 1.9277, 'rigid, own cell': 1.9277, 'stretch': 1.9846, 'warp, own': 1.9942, 'warp, shared': 2.0096, 'warp, random shared': 1.9943, 'density': 2.4577, 'density, no warp': 2.3928, 'density, scale and B': 2.1435}
+draw 0 fold 4 round 11 stretch sd 0.0021 levels [0.0087, 0.005, 0.0052] shared [0.0068, 0.0052] resolved directions per crystal 50.3, effective 72.4 of 441 density var 2.92e-04
+UCSF-P0075 285s {'scale and B': 1.968, 'rigid, common cell': 2.0554, 'rigid, own cell': 2.0554, 'stretch': 2.0816, 'warp, own': 2.0878, 'warp, shared': 2.1019, 'warp, random shared': 2.0877, 'density': 2.5122, 'density, no warp': 2.47, 'density, scale and B': 2.2799}
+draw 0 fold 4 round 14 stretch sd 0.0021 levels [0.0089, 0.0049, 0.0052] shared [0.0068, 0.0052] resolved directions per crystal 51.4, effective 72.6 of 441 density var 2.91e-04
+draw 0 fold 4 round 15 stretch sd 0.0021 levels [0.009, 0.0049, 0.0052] shared [0.0068, 0.0052] resolved directions per crystal 51.4, effective 72.6 of 441 density var 2.91e-04
+draw 0 fold 4 fit 144s
+UCSF-P0073 309s {'scale and B': 1.764, 'rigid, common cell': 1.8353, 'rigid, own cell': 1.8353, 'stretch': 1.865, 'warp, own': 1.871, 'warp, shared': 1.89, 'warp, random shared': 1.871, 'density': 2.4025, 'density, no warp': 2.3331, 'density, scale and B': 2.1352}
+UCSF-P0087 170s {'scale and B': 1.8398, 'rigid, common cell': 1.8991, 'rigid, own cell': 1.8991, 'stretch': 1.9602, 'warp, own': 1.9664, 'warp, shared': 1.9773, 'warp, random shared': 1.9667, 'density': 2.2056, 'density, no warp': 2.1765, 'density, scale and B': 2.0112}
+draw 0 fold 5 round 2 stretch sd 0.0022 levels [0.0066, 0.0052, 0.0051] shared [0.0019, 0.0018] resolved directions per crystal 42.2, effective 66.4 of 441 density var 3.20e-04
+UCSF-P0084 194s {'scale and B': 2.4071, 'rigid, common cell': 2.4232, 'rigid, own cell': 2.4232, 'stretch': 2.4378, 'warp, own': 2.4421, 'warp, shared': 2.4448, 'warp, random shared': 2.4422, 'density': 2.5268, 'density, no warp': 2.5163, 'density, scale and B': 2.4917}
+draw 0 fold 5 round 5 stretch sd 0.0022 levels [0.0078, 0.0051, 0.0052] shared [0.0054, 0.004] resolved directions per crystal 46.1, effective 69.3 of 441 density var 3.16e-04
+UCSF-P0107 219s {'scale and B': 1.7253, 'rigid, common cell': 1.7749, 'rigid, own cell': 1.7749, 'stretch': 1.7964, 'warp, own': 1.7985, 'warp, shared': 1.8057, 'warp, random shared': 1.7985, 'density': 2.082, 'density, no warp': 2.0594, 'density, scale and B': 1.9652}
+draw 0 fold 5 round 8 stretch sd 0.0022 levels [0.0087, 0.0051, 0.0052] shared [0.0072, 0.0053] resolved directions per crystal 48.9, effective 71.0 of 441 density var 3.16e-04
+UCSF-P0097 242s {'scale and B': 1.7356, 'rigid, common cell': 1.8148, 'rigid, own cell': 1.8148, 'stretch': 1.8716, 'warp, own': 1.8777, 'warp, shared': 1.889, 'warp, random shared': 1.8759, 'density': 2.152, 'density, no warp': 2.1204, 'density, scale and B': 1.9217}
+draw 0 fold 5 round 11 stretch sd 0.0022 levels [0.0092, 0.005, 0.0052] shared [0.0071, 0.0052] resolved directions per crystal 50.4, effective 71.8 of 441 density var 3.15e-04
+UCSF-P0077 266s {'scale and B': 1.5321, 'rigid, common cell': 1.5655, 'rigid, own cell': 1.5655, 'stretch': 1.5872, 'warp, own': 1.5881, 'warp, shared': 1.5929, 'warp, random shared': 1.5879, 'density': 1.7859, 'density, no warp': 1.7785, 'density, scale and B': 1.7001}
+draw 0 fold 5 round 14 stretch sd 0.0022 levels [0.0094, 0.005, 0.0052] shared [0.0071, 0.0052] resolved directions per crystal 51.2, effective 72.1 of 441 density var 3.15e-04
+draw 0 fold 5 round 15 stretch sd 0.0022 levels [0.0095, 0.005, 0.0052] shared [0.0071, 0.0052] resolved directions per crystal 51.3, effective 72.1 of 441 density var 3.15e-04
+draw 0 fold 5 fit 139s
+UCSF-P0108 164s {'scale and B': 2.1548, 'rigid, common cell': 2.1748, 'rigid, own cell': 2.1748, 'stretch': 2.1823, 'warp, own': 2.1888, 'warp, shared': 2.1987, 'warp, random shared': 2.1894, 'density': 2.3797, 'density, no warp': 2.358, 'density, scale and B': 2.3255}
+UCSF-P0099 188s {'scale and B': 2.1798, 'rigid, common cell': 2.213, 'rigid, own cell': 2.213, 'stretch': 2.2132, 'warp, own': 2.2131, 'warp, shared': 2.214, 'warp, random shared': 2.2131, 'density': 2.2992, 'density, no warp': 2.2952, 'density, scale and B': 2.2598}
+UCSF-P0068 213s {'scale and B': 1.8705, 'rigid, common cell': 1.9207, 'rigid, own cell': 1.9207, 'stretch': 1.9552, 'warp, own': 1.9599, 'warp, shared': 1.9632, 'warp, random shared': 1.9597, 'density': 2.1953, 'density, no warp': 2.1699, 'density, scale and B': 2.0766}
+UCSF-P0085 236s {'scale and B': 1.802, 'rigid, common cell': 1.8109, 'rigid, own cell': 1.8109, 'stretch': 1.8194, 'warp, own': 1.8199, 'warp, shared': 1.819, 'warp, random shared': 1.8198, 'density': 1.9278, 'density, no warp': 1.9218, 'density, scale and B': 1.9072}
+UCSF-P0110 259s {'scale and B': 1.8118, 'rigid, common cell': 1.8866, 'rigid, own cell': 1.8866, 'stretch': 1.9551, 'warp, own': 1.9629, 'warp, shared': 1.9769, 'warp, random shared': 1.963, 'density': 2.5272, 'density, no warp': 2.4492, 'density, scale and B': 2.1874}
+DONE 1066s

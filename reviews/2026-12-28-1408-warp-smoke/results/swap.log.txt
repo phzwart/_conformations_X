@@ -1,0 +1,31 @@
+files 153 ['5SSR_ligand-bound_state.pdb', '5SSQ_ligand-bound_state.pdb', '5SSP_ligand-bound_state.pdb']
+models 153 offset of molecule A from the reference, median 0.10 largest 0.80 A
+hetero groups 216 [('DMS', 5), ('QYJ', 4), ('QXL', 3), ('RR3', 2), ('TFA', 2), ('RBB', 2), ('R9F', 2), ('R98', 2), ('R8R', 2), ('R0L', 2), ('QZF', 2), ('QXC', 2)]
+closest to any of the four peaks
+   3.6 A  5SPU_ligand-bo S7F chain A, 20 atoms, occupancy 0.20, peak at A107 CG
+   7.9 A  5SSI_ligand-bo RQC chain A, 23 atoms, occupancy 0.34, peak at A106 CG2
+   9.1 A  5SS6_ligand-bo RL5 chain A, 21 atoms, occupancy 0.20, peak at A106 CG2
+   9.1 A  5SQQ_ligand-bo QU3 chain A, 23 atoms, occupancy 0.12, peak at A106 CG2
+   9.9 A  5SOK_ligand-bo RVO chain A, 20 atoms, occupancy 0.26, peak at A106 CG2
+   10.6 A  5SQ6_ligand-bo QL6 chain A, 29 atoms, occupancy 0.46, peak at A106 CG2
+   10.7 A  5SQ5_ligand-bo QKL chain A, 28 atoms, occupancy 0.13, peak at A106 CG2
+   10.7 A  5SQ5_ligand-bo QKX chain A, 28 atoms, occupancy 0.09, peak at A106 CG2
+   10.8 A  5SPB_ligand-bo S0T chain A, 32 atoms, occupancy 0.24, peak at A106 CG2
+   10.8 A  5SPB_ligand-bo S09 chain A, 32 atoms, occupancy 0.10, peak at A106 CG2
+   10.8 A  5SQW_ligand-bo QWC chain A, 30 atoms, occupancy 0.24, peak at A106 CG2
+   10.8 A  5SQX_ligand-bo QWX chain A, 30 atoms, occupancy 0.10, peak at A106 CG2
+   10.8 A  5SQW_ligand-bo QW3 chain A, 30 atoms, occupancy 0.24, peak at A106 CG2
+   10.8 A  5SQX_ligand-bo QX5 chain A, 30 atoms, occupancy 0.40, peak at A106 CG2
+   10.8 A  5SPD_ligand-bo QRU chain A, 29 atoms, occupancy 0.08, peak at A106 CG2
+   10.8 A  5SPD_ligand-bo QYJ chain A, 29 atoms, occupancy 0.15, peak at A106 CG2
+   10.8 A  5SPD_ligand-bo QYJ chain A, 29 atoms, occupancy 0.15, peak at A106 CG2
+   10.8 A  5SOV_ligand-bo WXD chain A, 21 atoms, occupancy 0.24, peak at A106 CG2
+   10.9 A  5SQH_ligand-bo QR6 chain A, 30 atoms, occupancy 0.26, peak at A106 CG2
+   10.9 A  5SQJ_ligand-bo QRU chain A, 29 atoms, occupancy 0.78, peak at A106 CG2
+   10.9 A  5SR2_ligand-bo QYC chain A, 29 atoms, occupancy 0.20, peak at A106 CG2
+   10.9 A  5SR3_ligand-bo QYJ chain A, 29 atoms, occupancy 0.27, peak at A106 CG2
+   10.9 A  5SR3_ligand-bo QYJ chain A, 29 atoms, occupancy 0.27, peak at A106 CG2
+   11.1 A  5SQ9_ligand-bo QMO chain A, 29 atoms, occupancy 0.13, peak at A106 CG2
+   11.1 A  5SQ9_ligand-bo QN0 chain A, 29 atoms, occupancy 0.29, peak at A106 CG2
+within 2, 3, 4, 6 A of a peak [(2, 0), (3, 0), (4, 1), (6, 1)]
+DMSO groups [(np.float64(17.157932548022803), '5SPT_ligand-bo', 'DMS', 'A', 4, 0.76, 'A106 CG2'), (np.float64(17.494652743695713), '5SQU_ligand-bo', 'DMS', 'A', 4, 0.24, 'A106 CG2'), (np.float64(18.31341112470586), '5SRH_ligand-bo', 'DMS', 'A', 4, 0.64, 'A106 CG2'), (np.float64(18.43010089290073), '5SPT_ligand-bo', 'DMS', 'A', 4, 0.76, 'A106 CG2'), (np.float64(18.44773642272949), '5SQJ_ligand-bo', 'DMS', 'A', 4, 0.78, 'A106 CG2')]

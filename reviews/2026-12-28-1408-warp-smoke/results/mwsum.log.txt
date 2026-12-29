@@ -1,0 +1,55 @@
+crystals 34
+  rigid                  over scale and B            mean   0.0565 median   0.0494 improved 34/34  smallest 0.0098 largest 0.1524
+  stretch                over rigid                  mean   0.0261 median   0.0215 improved 33/34  smallest -0.0007 largest 0.0781
+  warp 1                 over stretch                mean   0.0132 median   0.0099 improved 33/34  smallest -0.0000 largest 0.0504
+  warp 2                 over warp 1                 mean   0.0073 median   0.0025 improved 32/34  smallest -0.0006 largest 0.0464
+  warp 3                 over warp 2                 mean   0.0029 median   0.0024 improved 30/34  smallest -0.0002 largest 0.0147
+  molecule B             over warp 3                 mean   0.0017 median   0.0008 improved 25/34  smallest -0.0007 largest 0.0130
+  B field 1              over molecule B             mean   0.0113 median   0.0073 improved 30/34  smallest -0.0005 largest 0.0503
+  B field 2              over B field 1              mean   0.0035 median   0.0013 improved 31/34  smallest -0.0002 largest 0.0246
+  B field 3              over B field 2              mean   0.0009 median   0.0005 improved 27/34  smallest -0.0004 largest 0.0069
+  B field 3              over molecule B             mean   0.0156 median   0.0103 improved 34/34  smallest 0.0005 largest 0.0582
+  B field random         over molecule B             mean   0.0010 median   0.0002 improved 21/34  smallest -0.0006 largest 0.0052
+  B field, no warp       over stretch                mean   0.0159 median   0.0116 improved 34/34  smallest 0.0004 largest 0.0562
+  B field 3              over B field, no warp       mean   0.0248 median   0.0215 improved 34/34  smallest 0.0036 largest 0.0586
+  B field 3              over scale and B            mean   0.1234 median   0.1037 improved 34/34  smallest 0.0170 largest 0.2647
+  density 1              over no density, last fit   mean   0.0999 median   0.0663 improved 34/34  smallest 0.0002 largest 0.3791
+  density 2              over density 1              mean   0.0450 median   0.0282 improved 34/34  smallest 0.0001 largest 0.3208
+  density 3              over density 2              mean   0.0469 median   0.0190 improved 33/34  smallest -0.0006 largest 0.4297
+  density random         over no density, last fit   mean  -0.0003 median  -0.0002 improved 11/34  smallest -0.0017 largest 0.0004
+  density 3              over no density, last fit   mean   0.1918 median   0.1639 improved 34/34  smallest 0.0277 largest 0.5695
+  density 3              over B field 3              mean   0.1975 median   0.1624 improved 34/34  smallest 0.0347 largest 0.5722
+  density 3              over density, no B field    mean   0.0304 median   0.0180 improved 33/34  smallest -0.0002 largest 0.1357
+  density 3              over scale and B            mean   0.3209 median   0.2750 improved 34/34  smallest 0.0540 largest 0.8043
+  moving against fixed solvent, scale and B            mean 0.0006 median 0.0005 better 21/34
+  moving against fixed solvent, rigid                  mean 0.0070 median 0.0058 better 32/34
+  moving against fixed solvent, stretch                mean 0.0103 median 0.0085 better 34/34
+  moving against fixed solvent, warp 3                 mean 0.0138 median 0.0119 better 34/34
+  moving against fixed solvent, B field 3              mean 0.0138 median 0.0116 better 34/34
+  moving against fixed solvent, no density, last fit   mean 0.0134 median 0.0106 better 34/34
+  moving against fixed solvent, density 1              mean 0.0166 median 0.0092 better 21/34
+  moving against fixed solvent, density 2              mean 0.0062 median 0.0028 better 22/34
+  moving against fixed solvent, density 3              mean 0.0040 median 0.0016 better 24/34
+  layer rigid      fixed 0.0501 moving 0.0565
+  layer stretch    fixed 0.0229 moving 0.0261
+  layer warp 3     fixed 0.0199 moving 0.0234
+  layer B field 3  fixed 0.0172 moving 0.0173
+  layer density 3  fixed 0.2013 moving 0.1918
+  layer density 3  fixed 0.3175 moving 0.3209
+B fields, rms over atoms (relative change of B) [0.0151 0.0083 0.0049] warp rms A [0.0052 0.0042 0.0026] molecule contrast 0.0078
+size of the fitted change of B: rms 0.018, 99.9% 0.108, largest 0.276
+B fields, first 1: draws 1.0000 folds [0.99, 0.98, 1.0, 0.99, 0.99, 1.0] random 0.035 (97.5% 0.162) | warp fields, folds [0.97, 1.0, 0.99, 0.99, 0.95, 0.99]
+B fields, first 2: draws 1.0000 folds [0.99, 0.99, 1.0, 0.98, 0.99, 0.99] random 0.053 (97.5% 0.134) | warp fields, folds [0.98, 0.99, 0.99, 0.96, 0.99, 0.99]
+B fields, first 3: draws 1.0000 folds [0.96, 0.98, 0.98, 0.99, 0.98, 0.97] random 0.064 (97.5% 0.124) | warp fields, folds [0.94, 0.99, 0.98, 0.98, 0.99, 0.98]
+over crystals, principal cosines: B numbers with warp numbers [0.99, 0.99, 0.95] density with warp [1.0, 0.99, 0.9] density with B [1.0, 0.99, 0.96] density with both [1.0, 1.0, 0.96] random 97.5% [0.64, 0.4, 0.21]
+warp numbers against {'a': [-0.09, -0.02, -0.07], 'c': [-0.69, 0.29, -0.12], 'I/s': [-0.14, -0.36, 0.28], 'overall B': [0.41, -0.82, -0.09], 'B proportional': [0.92, -0.23, 0.2], 'axial': [0.15, 0.03, -0.18], 'solvent amount': [0.76, 0.06, 0.5], 'solvent B': [0.86, 0.08, -0.21]} largest [[('083', -1.9), ('110', -1.7), ('096', -1.7)], [('102', -3.5), ('113', -3.2), ('073', -1.8)], [('091', 3.1), ('077', -1.9), ('080', -1.8)]]
+B field numbers against {'a': [0.08, -0.18, 0.03], 'c': [0.72, -0.15, -0.16], 'I/s': [-0.03, -0.29, 0.42], 'overall B': [-0.75, -0.51, 0.01], 'B proportional': [-0.88, 0.27, 0.28], 'axial': [-0.07, 0.04, -0.22], 'solvent amount': [-0.6, 0.48, 0.46], 'solvent B': [-0.76, 0.48, -0.25]} largest [[('073', -2.1), ('111', 1.8), ('110', 1.8)], [('102', -3.5), ('113', -2.9), ('091', 1.7)], [('091', 2.4), ('077', -2.2), ('101', -1.7)]]
+which cross pairs, r of B numbers (rows) with warp numbers [[-0.88, 0.46, 0.11], [0.47, 0.85, 0.14], [-0.0, -0.14, 0.94]]
+B field 1 limit z 4.8 largest z 5.8 (p 0.002) above [('B98', 5.8), ('B99', 5.7)] largest [('B99', -0.05), ('B100', -0.051), ('B98', -0.049), ('B104', -0.048), ('B133', -0.043), ('B42', 0.04), ('B67', 0.039), ('B1', 0.039), ('B105', -0.036), ('B106', -0.037), ('B134', -0.036), ('B74', 0.032)] in B 0.82 loops p {'ALys102': 0.45, 'AIle131': 0.865, 'APhe156': 0.833, 'BLys102': 0.001, 'BIle131': 0.001, 'BPhe156': 0.22} with model B rank r 0.33 random 0.18
+B field 2 limit z 4.8 largest z 6.5 (p 0.000) above [('A3', 6.5), ('A4', 6.0), ('A6', 4.8)] largest [('A3', 0.06), ('A4', 0.036), ('A5', 0.03), ('A105', -0.029), ('A103', -0.027), ('A42', -0.023), ('A107', -0.024), ('A6', 0.023), ('B133', -0.021), ('A106', -0.02), ('B134', -0.019), ('A104', -0.017)] in B 0.29 loops p {'ALys102': 0.024, 'AIle131': 0.51, 'APhe156': 0.241, 'BLys102': 0.516, 'BIle131': 0.017, 'BPhe156': 0.994} with model B rank r 0.33 random 0.19
+B field 3 limit z 4.7 largest z 4.0 (p 0.233) above [] largest [('B158', 0.014), ('B134', 0.013), ('A55', 0.007), ('B141', -0.011), ('B160', 0.012), ('A14', 0.011), ('B162', 0.011), ('B136', 0.011), ('A145', 0.011), ('A70', -0.011), ('B59', -0.011), ('B169', 0.01)] in B 0.63 loops p {'ALys102': 0.738, 'AIle131': 0.189, 'APhe156': 0.905, 'BLys102': 0.34, 'BIle131': 0.022, 'BPhe156': 0.017} with model B rank r 0.25 random 0.19
+B field all three limit z 4.2 largest z 7.1 (p 0.000) above [('B98', 7.1), ('B99', 6.4), ('B100', 5.9), ('B133', 4.9), ('B104', 4.8), ('B132', 4.8), ('B134', 4.6)] largest ['A3', 'B100', 'B99', 'B98', 'B133', 'B104', 'B42', 'B134', 'B67', 'B1', 'B106', 'B105'] in B 0.69 loops p {'ALys102': 0.24, 'AIle131': 0.882, 'APhe156': 0.852, 'BLys102': 0.0, 'BIle131': 0.0, 'BPhe156': 0.243} with model B rank r 0.45 random 0.31
+density: residues above the search limit 4.1 [('A105', 6.7), ('B104', 6.3), ('B105', 6.2), ('B102', 5.1), ('B99', 4.8), ('B132', 4.7), ('B2', 4.3)] | power in protein 0.94, 1.8-3.5 A 1.06, beyond 1.01 of the mean variance of components [8.3e-05 4.4e-05 3.6e-05] previous fit 0.000265
+density variance: fixed 0.0001745 moving 0.0001631 by shell fixed [63.0, 60.0, 108.0, 167.0, 188.0, 227.0, 233.0, 209.0, 221.0, 269.0] moving [60.0, 60.0, 105.0, 161.0, 175.0, 210.0, 210.0, 193.0, 201.0, 256.0] shell d [5.5, 4.3, 3.8, 3.4, 3.2, 3.0, 2.8, 2.7, 2.6, 2.5]
+fields, moving against fixed solvent: warp overlap 0.894, B overlap 0.979
+error per crystal, median: fixed 0.00070 moving 0.00067

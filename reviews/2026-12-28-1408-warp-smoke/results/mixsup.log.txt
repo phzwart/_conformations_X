@@ -1,0 +1,15 @@
+one cluster, held-out -70181.3063 | component rms [0.00717, 0.02665, 0.01706, 0.00659]
+ligand against the rest    G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.0107), np.float64(0.0)] | its members gain [0.0, 0.0]
+native, ligand, soaked     G=3 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.00199), np.float64(0.0), np.float64(0.01061)] | its members gain [0.0, 0.0, 0.0]
+short cell against long    G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.00368), np.float64(0.00685)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.00843), np.float64(0.00097)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.01054), np.float64(0.0)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.00947), np.float64(0.0)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.01134), np.float64(0.0)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.00827), np.float64(0.0)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.0119), np.float64(0.0)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.0118), np.float64(0.0)] | its members gain [0.0, 0.0]
+random 8 against the rest  G=2 held-out -70181.3063 (one cluster -70181.3063) | each cluster's own component rms [np.float64(0.00588), np.float64(0.00633)] | its members gain [0.0, 0.0]
+
+random splits of the same size: held-out -70181.3063 to -70181.3063
+DONE

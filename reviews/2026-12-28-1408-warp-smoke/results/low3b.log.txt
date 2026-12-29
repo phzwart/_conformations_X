@@ -1,0 +1,68 @@
+P1908 Stein against the earlier map, r: best measured third 0.71, middle 0.67, worst 0.35 | slope of the best third 0.36 | power held by the worst third: Stein 0.20, earlier 0.33
+P2385 Stein against the earlier map, r: best measured third 0.49, middle 0.75, worst 0.46 | slope of the best third 0.24 | power held by the worst third: Stein 0.21, earlier 0.16
+P0604 Stein against the earlier map, r: best measured third 0.47, middle 0.56, worst 0.28 | slope of the best third 0.20 | power held by the worst third: Stein 0.15, earlier 0.17
+P2074 Stein against the earlier map, r: best measured third 0.50, middle 0.64, worst 0.32 | slope of the best third 0.19 | power held by the worst third: Stein 0.17, earlier 0.19
+P1864 Stein against the earlier map, r: best measured third 0.53, middle 0.66, worst 0.29 | slope of the best third 0.25 | power held by the worst third: Stein 0.19, earlier 0.26
+P1913 Stein against the earlier map, r: best measured third 0.78, middle 0.65, worst 0.37 | slope of the best third 0.46 | power held by the worst third: Stein 0.21, earlier 0.36
+P1936 Stein against the earlier map, r: best measured third 0.53, middle 0.58, worst 0.35 | slope of the best third 0.21 | power held by the worst third: Stein 0.20, earlier 0.23
+P0577 Stein against the earlier map, r: best measured third 0.43, middle 0.71, worst 0.50 | slope of the best third 0.20 | power held by the worst third: Stein 0.22, earlier 0.14
+Stein against the earlier residual, r [np.float64(0.384), np.float64(0.444), np.float64(0.338), np.float64(0.34), np.float64(0.346), np.float64(0.411), np.float64(0.352), np.float64(0.475)]
+sigma_A after movement and B, Stein response low, high: {'1908': [1.0, 0.46, 0.44], '2385': [1.0, 0.45, 0.46], '0604': [1.0, 0.41, 0.42], '2074': [1.0, 0.43, 0.45], '1864': [1.0, 0.45, 0.43], '1913': [1.0, 0.46, 0.46], '1936': [1.0, 0.46, 0.45], '0577': [0.99, 0.48, 0.48], '0110': [1.0, 0.49, 0.46], '0102': [1.0, 0.47, 0.48]}
+
+== scale | rms of a map, e/A3: 32 DMSO median 0.0252 (range 0.0143 to 0.0353), P0102 0.0433 P0113 0.0380 | ligand crystals {'1908': 0.0258, '2385': 0.0495, '0604': 0.0415, '2074': 0.0346, '1864': 0.0256, '1913': 0.0299, '1936': 0.0328, '0577': 0.0692}
+  P1908 molecule A: density at the atoms +0.101 e/A3, strongest atom +0.175 | DMSO at the same atoms: mean -0.001 sd 0.005 largest crystal +0.006, base level per atom (rms) 0.022 | ratio to base 4.6 | as occupancy 0.051, base 0.011
+  P2385 molecule A: density at the atoms +0.106 e/A3, strongest atom +0.172 | DMSO at the same atoms: mean +0.000 sd 0.004 largest crystal +0.009, base level per atom (rms) 0.022 | ratio to base 4.8 | as occupancy 0.071, base 0.015
+  P0604 molecule A: density at the atoms +0.098 e/A3, strongest atom +0.175 | DMSO at the same atoms: mean +0.000 sd 0.006 largest crystal +0.010, base level per atom (rms) 0.023 | ratio to base 4.2 | as occupancy 0.064, base 0.015
+  P2074 molecule A: density at the atoms +0.102 e/A3, strongest atom +0.304 | DMSO at the same atoms: mean -0.001 sd 0.005 largest crystal +0.011, base level per atom (rms) 0.020 | ratio to base 5.0 | as occupancy 0.056, base 0.011
+  P1864 molecule B: density at the atoms +0.067 e/A3, strongest atom +0.123 | DMSO at the same atoms: mean +0.000 sd 0.004 largest crystal +0.010, base level per atom (rms) 0.021 | ratio to base 3.2 | as occupancy 0.046, base 0.015
+  P1913 molecule A: density at the atoms +0.163 e/A3, strongest atom +0.263 | DMSO at the same atoms: mean -0.000 sd 0.004 largest crystal +0.008, base level per atom (rms) 0.022 | ratio to base 7.4 | as occupancy 0.093, base 0.013
+  P1936 molecule A: density at the atoms +0.157 e/A3, strongest atom +0.408 | DMSO at the same atoms: mean +0.002 sd 0.010 largest crystal +0.037, base level per atom (rms) 0.027 | ratio to base 5.8 | as occupancy 0.106, base 0.018
+  P0577 molecule A: density at the atoms +0.204 e/A3, strongest atom +0.434 | DMSO at the same atoms: mean -0.000 sd 0.003 largest crystal +0.006, base level per atom (rms) 0.020 | ratio to base 10.0 | as occupancy 0.144, base 0.014
+  blind search, largest blob in units of the local base level. DMSO crystals, each against the others: [('0077', 6.5), ('0098', 6.2), ('0078', 6.0), ('0071', 5.9), ('0076', 5.7)] median 4.5
+     P1908 top 10.8, 0.7 A from the ligand, near A49 | best on the ligand 10.8, best further than 4 A 7.5 | DMSO crystals above the ligand value 0 of 34
+     P2385 top 9.9, 0.9 A from the ligand, near A129 | best on the ligand 9.9, best further than 4 A 6.2 | DMSO crystals above the ligand value 0 of 34
+     P0604 top 6.8, 6.7 A from the ligand, near A156 | best on the ligand 6.3, best further than 4 A 6.8 | DMSO crystals above the ligand value 1 of 34
+     P2074 top 10.4, 0.5 A from the ligand, near A49 | best on the ligand 10.4, best further than 4 A 8.1 | DMSO crystals above the ligand value 0 of 34
+     P1864 top 11.2, 1.0 A from the ligand, near B44 | best on the ligand 11.2, best further than 4 A 5.3 | DMSO crystals above the ligand value 0 of 34
+     P1913 top 14.3, 1.0 A from the ligand, near A52 | best on the ligand 14.3, best further than 4 A 5.2 | DMSO crystals above the ligand value 0 of 34
+     P1936 top 11.3, 0.8 A from the ligand, near A32 | best on the ligand 11.3, best further than 4 A 6.5 | DMSO crystals above the ligand value 0 of 34
+     P0577 top 18.4, 0.7 A from the ligand, near A49 | best on the ligand 18.4, best further than 4 A 5.3 | DMSO crystals above the ligand value 0 of 34
+
+== movement | rms of a map, e/A3: 32 DMSO median 0.0213 (range 0.0133 to 0.0322), P0102 0.0346 P0113 0.0324 | ligand crystals {'1908': 0.0239, '2385': 0.0406, '0604': 0.0355, '2074': 0.0309, '1864': 0.0237, '1913': 0.0273, '1936': 0.0287, '0577': 0.0533}
+  P1908 molecule A: density at the atoms +0.103 e/A3, strongest atom +0.169 | DMSO at the same atoms: mean -0.001 sd 0.006 largest crystal +0.010, base level per atom (rms) 0.021 | ratio to base 4.9 | as occupancy 0.052, base 0.011
+  P2385 molecule A: density at the atoms +0.102 e/A3, strongest atom +0.178 | DMSO at the same atoms: mean +0.001 sd 0.003 largest crystal +0.009, base level per atom (rms) 0.020 | ratio to base 5.0 | as occupancy 0.068, base 0.014
+  P0604 molecule A: density at the atoms +0.097 e/A3, strongest atom +0.177 | DMSO at the same atoms: mean +0.000 sd 0.007 largest crystal +0.011, base level per atom (rms) 0.022 | ratio to base 4.5 | as occupancy 0.063, base 0.014
+  P2074 molecule A: density at the atoms +0.101 e/A3, strongest atom +0.301 | DMSO at the same atoms: mean -0.000 sd 0.003 largest crystal +0.009, base level per atom (rms) 0.019 | ratio to base 5.2 | as occupancy 0.056, base 0.011
+  P1864 molecule B: density at the atoms +0.065 e/A3, strongest atom +0.119 | DMSO at the same atoms: mean +0.001 sd 0.004 largest crystal +0.009, base level per atom (rms) 0.019 | ratio to base 3.4 | as occupancy 0.045, base 0.013
+  P1913 molecule A: density at the atoms +0.162 e/A3, strongest atom +0.278 | DMSO at the same atoms: mean +0.000 sd 0.003 largest crystal +0.006, base level per atom (rms) 0.021 | ratio to base 7.7 | as occupancy 0.093, base 0.012
+  P1936 molecule A: density at the atoms +0.152 e/A3, strongest atom +0.371 | DMSO at the same atoms: mean +0.001 sd 0.009 largest crystal +0.030, base level per atom (rms) 0.025 | ratio to base 6.0 | as occupancy 0.102, base 0.017
+  P0577 molecule A: density at the atoms +0.198 e/A3, strongest atom +0.437 | DMSO at the same atoms: mean -0.000 sd 0.003 largest crystal +0.006, base level per atom (rms) 0.019 | ratio to base 10.4 | as occupancy 0.140, base 0.013
+  blind search, largest blob in units of the local base level. DMSO crystals, each against the others: [('0098', 6.5), ('0084', 6.3), ('0071', 6.0), ('0076', 5.9), ('0077', 5.9)] median 4.6
+     P1908 top 12.4, 0.7 A from the ligand, near A49 | best on the ligand 12.4, best further than 4 A 7.7 | DMSO crystals above the ligand value 0 of 34
+     P2385 top 11.4, 0.8 A from the ligand, near A129 | best on the ligand 11.4, best further than 4 A 6.2 | DMSO crystals above the ligand value 0 of 34
+     P0604 top 7.1, 0.6 A from the ligand, near A10 | best on the ligand 7.1, best further than 4 A 5.9 | DMSO crystals above the ligand value 0 of 34
+     P2074 top 12.5, 0.6 A from the ligand, near A49 | best on the ligand 12.5, best further than 4 A 9.2 | DMSO crystals above the ligand value 0 of 34
+     P1864 top 11.5, 1.0 A from the ligand, near B44 | best on the ligand 11.5, best further than 4 A 5.5 | DMSO crystals above the ligand value 0 of 34
+     P1913 top 16.3, 0.5 A from the ligand, near A52 | best on the ligand 16.3, best further than 4 A 5.4 | DMSO crystals above the ligand value 0 of 34
+     P1936 top 13.2, 0.4 A from the ligand, near A33 | best on the ligand 13.2, best further than 4 A 7.5 | DMSO crystals above the ligand value 0 of 34
+     P0577 top 24.2, 0.7 A from the ligand, near A49 | best on the ligand 24.2, best further than 4 A 6.6 | DMSO crystals above the ligand value 0 of 34
+
+== density | rms of a map, e/A3: 32 DMSO median 0.0168 (range 0.0088 to 0.0284), P0102 0.0240 P0113 0.0246 | ligand crystals {'1908': 0.021, '2385': 0.031, '0604': 0.0296, '2074': 0.0282, '1864': 0.0218, '1913': 0.0224, '1936': 0.0252, '0577': 0.0445}
+  P1908 molecule A: density at the atoms +0.099 e/A3, strongest atom +0.179 | DMSO at the same atoms: mean -0.001 sd 0.004 largest crystal +0.007, base level per atom (rms) 0.016 | ratio to base 6.2 | as occupancy 0.050, base 0.008
+  P2385 molecule A: density at the atoms +0.098 e/A3, strongest atom +0.210 | DMSO at the same atoms: mean +0.001 sd 0.003 largest crystal +0.010, base level per atom (rms) 0.016 | ratio to base 6.2 | as occupancy 0.065, base 0.011
+  P0604 molecule A: density at the atoms +0.092 e/A3, strongest atom +0.159 | DMSO at the same atoms: mean +0.000 sd 0.003 largest crystal +0.010, base level per atom (rms) 0.016 | ratio to base 5.7 | as occupancy 0.060, base 0.010
+  P2074 molecule A: density at the atoms +0.101 e/A3, strongest atom +0.304 | DMSO at the same atoms: mean +0.000 sd 0.003 largest crystal +0.007, base level per atom (rms) 0.015 | ratio to base 6.9 | as occupancy 0.056, base 0.008
+  P1864 molecule B: density at the atoms +0.063 e/A3, strongest atom +0.118 | DMSO at the same atoms: mean +0.001 sd 0.004 largest crystal +0.010, base level per atom (rms) 0.016 | ratio to base 4.0 | as occupancy 0.044, base 0.011
+  P1913 molecule A: density at the atoms +0.160 e/A3, strongest atom +0.263 | DMSO at the same atoms: mean +0.000 sd 0.002 largest crystal +0.006, base level per atom (rms) 0.016 | ratio to base 10.0 | as occupancy 0.092, base 0.009
+  P1936 molecule A: density at the atoms +0.148 e/A3, strongest atom +0.390 | DMSO at the same atoms: mean +0.001 sd 0.005 largest crystal +0.013, base level per atom (rms) 0.016 | ratio to base 9.5 | as occupancy 0.099, base 0.010
+  P0577 molecule A: density at the atoms +0.194 e/A3, strongest atom +0.448 | DMSO at the same atoms: mean -0.000 sd 0.003 largest crystal +0.006, base level per atom (rms) 0.016 | ratio to base 12.5 | as occupancy 0.137, base 0.011
+  blind search, largest blob in units of the local base level. DMSO crystals, each against the others: [('0083', 6.6), ('0078', 6.2), ('0098', 6.2), ('0076', 6.1), ('0075', 6.1)] median 4.9
+     P1908 top 10.6, 0.7 A from the ligand, near A49 | best on the ligand 10.6, best further than 4 A 8.3 | DMSO crystals above the ligand value 0 of 34
+     P2385 top 12.2, 0.7 A from the ligand, near A49 | best on the ligand 12.2, best further than 4 A 7.0 | DMSO crystals above the ligand value 0 of 34
+     P0604 top 8.3, 7.8 A from the ligand, near A156 | best on the ligand 6.4, best further than 4 A 8.3 | DMSO crystals above the ligand value 1 of 34
+     P2074 top 10.3, 0.6 A from the ligand, near A49 | best on the ligand 10.3, best further than 4 A 8.2 | DMSO crystals above the ligand value 0 of 34
+     P1864 top 10.7, 1.0 A from the ligand, near B44 | best on the ligand 10.7, best further than 4 A 5.9 | DMSO crystals above the ligand value 0 of 34
+     P1913 top 15.8, 0.9 A from the ligand, near A52 | best on the ligand 15.8, best further than 4 A 5.5 | DMSO crystals above the ligand value 0 of 34
+     P1936 top 15.2, 0.4 A from the ligand, near A33 | best on the ligand 15.2, best further than 4 A 7.1 | DMSO crystals above the ligand value 0 of 34
+     P0577 top 21.7, 0.7 A from the ligand, near A49 | best on the ligand 21.7, best further than 4 A 7.0 | DMSO crystals above the ligand value 0 of 34
+DONE 46s

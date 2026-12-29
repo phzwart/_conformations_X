@@ -1,0 +1,36 @@
+                    P0102      P0113 |    mean 32         sd        min        max | z of the two, places in the ranking of 34
+a                 88.7780    88.7480 |    88.7442     0.0636    88.6040    88.8820 |   0.5   0.1  [26, 17]
+c                 39.5360    39.5070 |    39.5395     0.0516    39.4410    39.6540 |  -0.1  -0.6  [15, 12]
+V              311604.2999 311165.3299 | 311395.4868   758.2063 310101.4182 313006.2328 |   0.3  -0.3  [20, 15]
+c_over_a           0.4453     0.4452 |     0.4455     0.0005     0.4445     0.4464 |  -0.4  -0.8  [12, 9]
+Wilson_B          17.4047    17.2944 |    17.4243     0.3124    16.7657    17.9741 |  -0.1  -0.4  [15, 12]
+I_over_s_all      13.7258    13.0030 |     9.2248     2.1955     5.6721    13.5188 |   2.1   1.7  [34, 32]
+I_over_s_low      69.1273    51.4694 |    51.5975    16.2249    25.7870    83.7331 |   1.1  -0.0  [30, 18]
+I_over_s_1p3      10.4636    10.1595 |     7.3132     1.7313     4.5578    10.8132 |   1.8   1.6  [33, 31]
+n              143704.0000 143387.0000 | 143331.1562   239.8347 142937.0000 143810.0000 |   1.6   0.2  [32, 20]
+k_sol              0.3671     0.3692 |     0.3653     0.0022     0.3628     0.3701 |   0.8   1.7  [25, 30]
+b_sol             50.5385    50.8366 |    51.0713     0.6187    49.9933    53.0051 |  -0.9  -0.4  [8, 12]
+rms_place_A        0.0546     0.0545 |     0.0438     0.0040     0.0361     0.0525 |   2.7   2.7  [34, 33]
+rms_place_B        0.0547     0.0573 |     0.0440     0.0056     0.0357     0.0555 |   1.9   2.4  [32, 34]
+turn_A             0.1115     0.0943 |     0.1215     0.0666     0.0187     0.2646 |  -0.1  -0.4  [16, 15]
+turn_B             0.1079     0.0757 |     0.0393     0.0246     0.0031     0.1222 |   2.8   1.5  [33, 30]
+turn_AB            0.2133     0.1630 |     0.1401     0.0737     0.0349     0.3181 |   1.0   0.3  [30, 20]
+waters             0.0000     0.0000 |     0.0000     0.0000     0.0000     0.0000 |   nan   nan  [1, 1]
+Rw                 0.1746     0.1740 |     0.1680     0.0031     0.1629     0.1768 |   2.2   2.0  [33, 31]
+Rf                 0.1932     0.1928 |     0.1856     0.0037     0.1795     0.1944 |   2.1   2.0  [32, 31]
+B_CA_A            12.3223    12.2128 |    12.5045     0.4934    11.6624    13.5810 |  -0.4  -0.6  [14, 12]
+B_CA_B            13.4988    13.2842 |    12.9351     0.5520    12.0310    14.2796 |   1.0   0.6  [29, 26]
+order            102.0000   113.0000 |    87.0625    13.1575    67.0000   111.0000 |   1.1   2.0  [28, 34]
+UCSF-P0102 From XDS file XDS_ASCII.HKL, XDS run on 3-May-2022 from images /wynton ('XDSdataset', 'XDScrystal') From MTZUTILS  3/ 5/2022 14:01:11 after history:|From FREERFLAG  3/ 5/2022 14:01:09 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 14:01:01|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 14:00:43|data from CAD on  3/ 5/22|From FREERFLAG  3/ 5/2022 14:01:09 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 14:01:01|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 14:00:43|data from CAD on  3/ 5/22
+UCSF-P0113 From XDS file XDS_ASCII.HKL, XDS run on 3-May-2022 from images /wynton ('XDSdataset', 'XDScrystal') From MTZUTILS  3/ 5/2022 14:00:24 after history:|From FREERFLAG  3/ 5/2022 14:00:23 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 14:00:16|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:59:54|data from CAD on  3/ 5/22|From FREERFLAG  3/ 5/2022 14:00:23 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 14:00:16|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:59:54|data from CAD on  3/ 5/22
+UCSF-P0067 From XDS file XDS_ASCII.HKL, XDS run on 3-May-2022 from images /wynton ('XDSdataset', 'XDScrystal') From MTZUTILS  3/ 5/2022 13:48:19 after history:|From FREERFLAG  3/ 5/2022 13:48:17 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 13:48:10|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:47:54|data from CAD on  3/ 5/22|From FREERFLAG  3/ 5/2022 13:48:17 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 13:48:10|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:47:54|data from CAD on  3/ 5/22
+UCSF-P0068 From XDS file XDS_ASCII.HKL, XDS run on 3-May-2022 from images /wynton ('XDSdataset', 'XDScrystal') From MTZUTILS  3/ 5/2022 13:49:58 after history:|From FREERFLAG  3/ 5/2022 13:49:57 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 13:49:50|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:49:34|data from CAD on  3/ 5/22|From FREERFLAG  3/ 5/2022 13:49:57 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 13:49:50|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:49:34|data from CAD on  3/ 5/22
+UCSF-P0070 From XDS file XDS_ASCII.HKL, XDS run on 3-May-2022 from images /wynton ('XDSdataset', 'XDScrystal') From MTZUTILS  3/ 5/2022 13:51:26 after history:|From FREERFLAG  3/ 5/2022 13:51:24 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 13:51:17|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:51:01|data from CAD on  3/ 5/22|From FREERFLAG  3/ 5/2022 13:51:24 with fraction 0.050|From AIMLESS, version 0.7.7, run on  3/ 5/2022 at 13:51:17|From POINTLESS, version 1.12.12, run on  3/ 5/2022 at 13:51:01|data from CAD on  3/ 5/22
+('3-May-2022', '/wynton', '3/ 5/2022 ') ['0067', '0068', '0070', '0071', '0072', '0073', '0074', '0075', '0076', '0077', '0078', '0079', '0080', '0083', '0084', '0085', '0086', '0087', '0088', '0091', '0092', '0096', '0097', '0098', '0099', '0100', '0101', '0102', '0103', '0107', '0108', '0110', '0111', '0113']
+neighbours in number around the two [('0096', np.float64(88.81), np.float64(39.62)), ('0097', np.float64(88.77), np.float64(39.48)), ('0098', np.float64(88.79), np.float64(39.56)), ('0099', np.float64(88.66), np.float64(39.5)), ('0100', np.float64(88.77), np.float64(39.55)), ('0101', np.float64(88.76), np.float64(39.55)), ('0102', np.float64(88.78), np.float64(39.54)), ('0103', np.float64(88.86), np.float64(39.57)), ('0107', np.float64(88.81), np.float64(39.57)), ('0108', np.float64(88.77), np.float64(39.61)), ('0110', np.float64(88.7), np.float64(39.56)), ('0111', np.float64(88.69), np.float64(39.55)), ('0113', np.float64(88.75), np.float64(39.51))]
+contacts within 4.2 A of A (1, 2, 3, 4, 5, 6) [(('A107', 'symmetry copy'), 2)]
+contacts within 4.2 A of B (98, 99, 100, 104, 105, 106) []
+contacts within 4.2 A of B (132, 133, 134) []
+contacts within 4.2 A of A (105,) []
+contacts within 4.2 A of A (14, 31) [(('A103', 'symmetry copy'), 2), (('A46', 'symmetry copy'), 1), (('A102', 'symmetry copy'), 1)]
+first residues in the model [('A', 3), ('A', 4), ('A', 5), ('B', 1), ('B', 2), ('B', 3), ('B', 4), ('B', 5)] mean B of A1-A6 22.9 B1-B6 18.8

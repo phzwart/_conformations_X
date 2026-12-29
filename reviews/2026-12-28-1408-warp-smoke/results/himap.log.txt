@@ -1,0 +1,25 @@
+no density, last fit over scale and B mean 0.1030 median 0.0891 improved 34/34
+density over no density, last fit mean 0.2160 median 0.1759 improved 34/34
+density over B field mean 0.2238 median 0.1758 improved 34/34
+density over scale and B mean 0.3191 median 0.2688 improved 34/34
+density shuffled 0 over no density, last fit mean -0.0072 median -0.0029 improved 14/34
+density shuffled 1 over no density, last fit mean 0.0013 median 0.0060 improved 23/34
+split 3, shell 8: smallest z [0.00013953 0.00020168 0.00035078] largest component values [0.05956789 0.07484345 0.08590407 0.09267611] component variance by shell [0.00028, 0.000276, 0.000329, 0.000378, 0.000388, 0.000389, 0.000417, 0.000442, 0.000422, 0.000439]
+noise, power in {'protein': 0.99, 'waters': 1.02, 'bulk': 1.01}
+every atom shifts by itself, power in {'protein': 2.84, 'waters': 0.49, 'bulk': 0.5}
+split 0 component 1 to 1.6 A {'protein': 1.13, 'waters': 1.55, 'bulk': 0.86} | unseen data alone {'protein': 1.25, 'waters': 1.3, 'bulk': 0.81}
+split 0 component 2 to 1.6 A {'protein': 1.11, 'waters': 1.83, 'bulk': 0.9} | unseen data alone {'protein': 1.19, 'waters': 1.56, 'bulk': 0.85}
+split 0 component 3 to 1.6 A {'protein': 1.14, 'waters': 1.24, 'bulk': 0.89} | unseen data alone {'protein': 1.19, 'waters': 1.16, 'bulk': 0.86}
+split 1 component 1 to 1.6 A {'protein': 1.07, 'waters': 1.65, 'bulk': 0.9} | unseen data alone {'protein': 1.19, 'waters': 1.4, 'bulk': 0.85}
+split 1 component 2 to 1.6 A {'protein': 1.15, 'waters': 1.69, 'bulk': 0.86} | unseen data alone {'protein': 1.23, 'waters': 1.41, 'bulk': 0.82}
+split 1 component 3 to 1.6 A {'protein': 1.17, 'waters': 1.31, 'bulk': 0.87} | unseen data alone {'protein': 1.24, 'waters': 1.17, 'bulk': 0.84}
+split 2 component 1 to 1.6 A {'protein': 1.05, 'waters': 1.74, 'bulk': 0.92} | unseen data alone {'protein': 1.15, 'waters': 1.49, 'bulk': 0.86}
+split 2 component 2 to 1.6 A {'protein': 1.23, 'waters': 1.61, 'bulk': 0.82} | unseen data alone {'protein': 1.32, 'waters': 1.32, 'bulk': 0.78}
+split 2 component 3 to 1.6 A {'protein': 1.09, 'waters': 1.35, 'bulk': 0.92} | unseen data alone {'protein': 1.14, 'waters': 1.25, 'bulk': 0.9}
+split 4 component 1 to 1.6 A {'protein': 1.14, 'waters': 1.48, 'bulk': 0.86} | unseen data alone {'protein': 1.25, 'waters': 1.25, 'bulk': 0.81}
+split 4 component 2 to 1.6 A {'protein': 1.15, 'waters': 1.66, 'bulk': 0.88} | unseen data alone {'protein': 1.24, 'waters': 1.41, 'bulk': 0.82}
+split 4 component 3 to 1.6 A {'protein': 1.08, 'waters': 1.52, 'bulk': 0.91} | unseen data alone {'protein': 1.14, 'waters': 1.37, 'bulk': 0.89}
+split 5 component 1 to 1.6 A {'protein': 1.08, 'waters': 1.48, 'bulk': 0.89} | unseen data alone {'protein': 1.21, 'waters': 1.28, 'bulk': 0.85}
+split 5 component 2 to 1.6 A {'protein': 1.15, 'waters': 1.76, 'bulk': 0.88} | unseen data alone {'protein': 1.23, 'waters': 1.49, 'bulk': 0.83}
+split 5 component 3 to 1.6 A {'protein': 1.13, 'waters': 1.4, 'bulk': 0.88} | unseen data alone {'protein': 1.2, 'waters': 1.25, 'bulk': 0.85}
+residues, power against noise of the same size: highest [('A105', 2.46, 9.2), ('B105', 2.39, 8.3), ('A103', 2.27, 8.2), ('B2', 2.3, 7.9), ('B5', 2.12, 6.9), ('B102', 1.87, 5.8), ('B104', 1.89, 5.6), ('A5', 1.82, 5.4), ('B7', 1.72, 5.2), ('A107', 1.84, 5.2), ('B103', 1.7, 5.1), ('B132', 1.7, 4.8), ('B3', 1.84, 4.6), ('B98', 1.66, 4.4), ('B9', 1.69, 4.3), ('B30', 1.58, 4.2)] largest in 12 noise maps z 6.7 number above 5 in B 3

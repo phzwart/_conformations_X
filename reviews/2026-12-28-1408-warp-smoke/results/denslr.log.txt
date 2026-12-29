@@ -1,0 +1,8 @@
+grid (108, 108, 48) volume {'protein <1.6': 0.34, '1.6-3.5': 0.46, 'beyond': 0.2}
+== lr loadings against modes 1-3: [[0.96, -0.21, 0.1], [0.43, 0.47, -0.75], [-0.28, -0.93, -0.23]] cell c [-0.59, -0.54, 0.45]
+component 1 unique peaks over 5 sigma 2 | largest with random signs 5.4 | variance density relative to cell mean {'protein <1.6': 0.93, '1.6-3.5': 1.05, 'beyond': 1.0} random placement {'protein': 0.99, 'near': 0.99, 'beyond': 1.02}
+    [(-5.1, 'protein A98 O', 1.3), (5.1, 'water S536 O', 3.0)]
+component 2 unique peaks over 5 sigma 0 | largest with random signs 5.1 | variance density relative to cell mean {'protein <1.6': 0.98, '1.6-3.5': 1.03, 'beyond': 0.95} random placement {'protein': 0.97, 'near': 0.98, 'beyond': 1.04}
+    []
+component 3 unique peaks over 5 sigma 8 | largest with random signs 5.6 | variance density relative to cell mean {'protein <1.6': 0.95, '1.6-3.5': 1.05, 'beyond': 0.97} random placement {'protein': 0.99, 'near': 1.0, 'beyond': 1.01}
+    [(-7.8, 'protein A3 O', 3.9), (-5.6, 'water S546 O', 0.5), (5.5, 'protein B99 CG', 0.7), (5.5, 'protein B104 C', 0.7), (-5.5, 'protein A3 C', 0.3), (-5.2, 'protein A3 CG2', 0.5), (5.2, 'water S511 O', 1.2), (5.1, 'protein B105 O', 0.6)]
