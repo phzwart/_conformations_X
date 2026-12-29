@@ -1,0 +1,59 @@
+reflections 40739; grid (162, 162, 72)
+
+floor: the 34 apo crystals
+  apo 0        best gain  -0.19% at alpha 0.70  (nonzero    2572, peak 0.0130, lam_max 0.7058)
+  apo 1        best gain  -0.20% at alpha 0.70  (nonzero    1536, peak 0.0194, lam_max 1.012)
+  apo 2        best gain  -0.09% at alpha 0.70  (nonzero    2260, peak 0.0214, lam_max 1.154)
+  apo 3        best gain  -0.10% at alpha 0.70  (nonzero    2104, peak 0.0173, lam_max 0.9654)
+  apo 4        best gain  -0.13% at alpha 0.70  (nonzero    1788, peak 0.0178, lam_max 1.089)
+  apo 5        best gain  -0.15% at alpha 0.70  (nonzero    2148, peak 0.0167, lam_max 0.9662)
+  apo 6        best gain  -0.10% at alpha 0.70  (nonzero    1500, peak 0.0203, lam_max 1.08)
+  apo 7        best gain   0.00% at alpha 0.70  (nonzero    1008, peak 0.0205, lam_max 1.127)
+  apo 8        best gain  -0.23% at alpha 0.70  (nonzero    2172, peak 0.0187, lam_max 1.046)
+  apo 9        best gain  -0.03% at alpha 0.70  (nonzero     612, peak 0.0159, lam_max 0.8748)
+  apo 10       best gain   0.00% at alpha 0.70  (nonzero     444, peak 0.0193, lam_max 1.245)
+  apo 11       best gain  -0.04% at alpha 0.70  (nonzero    1056, peak 0.0170, lam_max 0.8942)
+  apo 12       best gain  -0.07% at alpha 0.70  (nonzero    2036, peak 0.0127, lam_max 0.8656)
+  apo 13       best gain   0.01% at alpha 0.70  (nonzero    1476, peak 0.0208, lam_max 1.246)
+  apo 14       best gain  -0.17% at alpha 0.70  (nonzero    1492, peak 0.0197, lam_max 1.104)
+  apo 15       best gain  -0.02% at alpha 0.70  (nonzero     520, peak 0.0172, lam_max 0.906)
+  apo 16       best gain   0.04% at alpha 0.70  (nonzero    1280, peak 0.0228, lam_max 1.256)
+  apo 17       best gain  -0.00% at alpha 0.70  (nonzero     188, peak 0.0242, lam_max 1.283)
+  apo 18       best gain  -0.11% at alpha 0.70  (nonzero     820, peak 0.0214, lam_max 1.141)
+  apo 19       best gain  -0.04% at alpha 0.70  (nonzero    1664, peak 0.0161, lam_max 0.8767)
+  apo 20       best gain  -0.05% at alpha 0.70  (nonzero    2060, peak 0.0194, lam_max 0.9974)
+  apo 21       best gain  -0.12% at alpha 0.70  (nonzero    1536, peak 0.0205, lam_max 1.019)
+  apo 22       best gain   0.01% at alpha 0.70  (nonzero    1304, peak 0.0191, lam_max 1.061)
+  apo 23       best gain  -0.11% at alpha 0.70  (nonzero    2168, peak 0.0192, lam_max 1.059)
+  apo 24       best gain   0.01% at alpha 0.70  (nonzero     872, peak 0.0231, lam_max 1.38)
+  apo 25       best gain  -0.02% at alpha 0.70  (nonzero     908, peak 0.0164, lam_max 0.8712)
+  apo 26       best gain  -0.05% at alpha 0.70  (nonzero    2892, peak 0.0144, lam_max 0.7989)
+  apo 27       best gain  -0.10% at alpha 0.70  (nonzero    1884, peak 0.0224, lam_max 1.211)
+  apo 28       best gain  -0.05% at alpha 0.70  (nonzero    1272, peak 0.0168, lam_max 0.8915)
+  apo 29       best gain  -0.12% at alpha 0.70  (nonzero    1504, peak 0.0162, lam_max 0.9868)
+  apo 30       best gain  -0.04% at alpha 0.70  (nonzero     860, peak 0.0165, lam_max 0.8705)
+  apo 31       best gain  -0.17% at alpha 0.70  (nonzero    2184, peak 0.0220, lam_max 1.119)
+  apo 32       best gain  -0.10% at alpha 0.70  (nonzero    1368, peak 0.0162, lam_max 0.8541)
+  apo 33       best gain  -0.06% at alpha 0.70  (nonzero    1184, peak 0.0240, lam_max 1.277)
+
+sensitivity: the eight low-occupancy ligand crystals
+  P1908 (dep 0.08) best gain  -0.04% at alpha 0.70  (nonzero    1004, peak 0.0173, lam_max 0.9258)
+  P2385 (dep 0.10) best gain  -0.08% at alpha 0.70  (nonzero    1264, peak 0.0179, lam_max 1.07)
+  P1864 (dep 0.12) best gain  -0.09% at alpha 0.70  (nonzero    1764, peak 0.0157, lam_max 0.9164)
+  P2074 (dep 0.12) best gain  -0.07% at alpha 0.70  (nonzero    1068, peak 0.0216, lam_max 1.164)
+  P1913 (dep 0.14) best gain  -0.19% at alpha 0.70  (nonzero    2392, peak 0.0188, lam_max 0.9833)
+  P0604 (dep 0.16) best gain  -0.01% at alpha 0.70  (nonzero     316, peak 0.0207, lam_max 1.093)
+  P1936 (dep 0.20) best gain  -0.09% at alpha 0.70  (nonzero    1056, peak 0.0204, lam_max 1.124)
+  P0577 (dep 0.26) best gain  -0.04% at alpha 0.70  (nonzero     280, peak 0.0321, lam_max 1.681)
+
+apo floor: best held-out gain  mean -0.076%  sd 0.067  max 0.037%  (above zero in 6 of 34)
+
+crystal    dep        gain sd vs apo  verdict
+P0577      0.26     -0.04%      0.6   inside the apo spread
+P1936      0.20     -0.09%     -0.2   inside the apo spread
+P0604      0.16     -0.01%      1.0   inside the apo spread
+P1913      0.14     -0.19%     -1.7   inside the apo spread
+P1864      0.12     -0.09%     -0.2   inside the apo spread
+P2074      0.12     -0.07%      0.2   inside the apo spread
+P2385      0.10     -0.08%     -0.1   inside the apo spread
+P1908      0.08     -0.04%      0.6   inside the apo spread
