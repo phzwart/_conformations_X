@@ -108,3 +108,51 @@ Treat it as an iterative scheme: all crystals share the warp and stretch, sub-cl
 The cell parameters are determined by the geometry of the molecule, not the other way around. It should be a directional stretching that we fit.
 ### agent
 Confirmed on the authors' own models: one molecule takes up 0.23 of the lattice strain along c (r 0.83). Our warp 1 is predicted by the measured cell at R2 0.91, warp 2 and 3 not at all. Proposed a driven directional stretch (F20, strain_driven.md). Flagged a sign fault in the strain-tensor readout.
+
+### 23:35 author
+"We need to show that from a single starting model we can rapidly generate altlocs by inspecting each crystal difference map, after scaling rotation strain and warp."
+
+### 23:50 agent
+Pulled the authors' refined models: alternates at 43, 79 and 112 residues against none in the starting model, so recall is measurable. The 34 DMSO crystals have only dimple models, which carry no alternates, so the standard comes from ligand crystals alone. Built a chi-angle sweep with each trial a signed pair, new rotamer minus modelled.
+
+### 00:15 agent
+The sweep fails its own null: observed 3.2 to 4.8 sd against a null whose 95th percentile is 4.8 sd. Seven of twelve best fits have a negative occupancy. F21.
+
+### 00:13 author
+"fuck the search, lets take the built rotamers, consolidate and use it" — then, on the download of all 153 refined models: "no - only the dmso models".
+
+### 00:15 agent
+Reported that the DMSO models carry no alternates at all, so there is nothing to consolidate from them.
+
+### 00:32 author
+"Can we use known rotamer library and do real space refinement?"
+
+### 00:40 agent
+Installed cctbx-base for the penultimate library: 19 types, 237 named rotamers with modal angles and frequencies; moving atoms derived from bonding; terminal chi symmetry handled. Search falls to 1411 states over 280 side chains.
+
+### 01:05 agent
+Library route dropped. Five of 280 residues clear the null against 2.8 expected, winners are rare rotamers shifted 2 to 6 A, and none of the ten checked matches the authors' built geometry, the closest 72 degrees apart. Refining shared states into the ensemble mean was the design error. F22.
+
+### 00:32 author
+"fuck - lets do single apo conformation only. rotate translate, stretch, warp. common density terms, and perhaps per crystal residual map for localized change, like we want to do for ligand stuff."
+
+### 00:45 agent
+Built the sparse per-crystal residual. The adjoint test caught two faults in the operator before anything was fitted; rebuilt from explicit FFTs with the symmetry written out, ratio constant to 4 parts in 1e15.
+
+### 01:45 agent
+Apo floor: best held-out gain mean -0.076%, sd 0.067%, above zero in 6 of 34. The term puts down nothing where there is nothing. F23.
+
+### 02:00 agent
+Sensitivity fails. All eight ligand crystals inside the apo spread, P0577 at occupancy 0.26 giving +0.6 sd, while the Stein maps found the same eight at 7.1 to 24.2 times base level. A global held-out sum of squares cannot see a feature two orders of magnitude below it. F24.
+
+### 00:35 author
+"the warp field rotates a region slightly or so?" and then "What was the finest level warp?" and "Can we go down one level more?"
+
+### 01:26 author
+"Make it so."
+
+### 05:00 agent
+Four levels fitted at 20, 14.14, 10 and 7.07 A. The displacement layers improve, +0.0071 and better in 29 of 34, against a random control at +0.0008 and 17 of 34; the complete model is worse by 0.0017 and better in 15 of 34. Three levels stand, for a measured reason. F25.
+
+### 06:30 author
+"Make sure code models and results are in repo."

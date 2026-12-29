@@ -269,5 +269,70 @@
   "receipts": [
    "R30"
   ]
+ },
+ {
+  "id": "F21",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "A blind chi-angle sweep for alternate side chains produces 3.2 to 4.8 sd standouts on all twelve candidate residues, against a permutation null whose median is 2.8 sd and whose 95th percentile is 4.8 sd; 33% of the null lies at or above the weakest observed value. Seven of the twelve best fits carry a negative occupancy, and two crystals top 107 of 306 trials against 9 expected each.",
+  "suggestion": "Do not report a per-residue search over a continuum of angles as a detector. State the null that the size of the sweep forces, and the ground truth available: the starting model has no alternates while the authors' refined models carry them at 43 to 112 residues.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R31"
+  ]
+ },
+ {
+  "id": "F22",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "With the penultimate rotamer library and real-space refinement the search falls to 1411 states over 280 side chains, yet 5 of 280 residues clear the 99th percentile of the null against 2.8 expected, the winning states have library frequencies of 0.1 to 5.3% and shifts of 2 to 6 A, and none of the ten highest-ranked refined geometries matches the nearest alternate the authors built, the closest being 72 degrees apart in chi.",
+  "suggestion": "Record that refining shared states into the ensemble mean residual is the design error: a mean suppresses exactly an alternate whose occupancy varies between crystals. If this is revisited, refine where the ensemble varies.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R32"
+  ]
+ },
+ {
+  "id": "F23",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "A sparse per-crystal residual density map, L1 penalised with the penalty set per crystal as a fraction of its own lambda_max, puts down nothing that generalises on any of the 34 apo crystals: best held-out gain mean -0.076%, sd 0.067%, worst -0.230%, best +0.037%, above zero in 6 of 34.",
+  "suggestion": "Report the apo floor as the specificity control for the whole approach, and state that the forward operator and its adjoint were verified as an adjoint pair to 4 parts in 1e15 before the term was trusted.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R33"
+  ]
+ },
+ {
+  "id": "F24",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The same per-crystal residual has no sensitivity. All eight low-occupancy ligand crystals sit inside the apo spread, -1.7 to +1.0 sd, with P0577 at deposited occupancy 0.26 giving -0.04% and +0.6 sd. These same ligands were found in the Stein maps at 7.1 to 24.2 times the apo base level, so the signal is present and the statistic is blind: the held-out residual sum of squares is about 53 and a ligand at occupancy 0.1 contributes on the order of 0.05.",
+  "suggestion": "Judge a localized term by a local statistic, density at a position against the spread of that position across the apo ensemble, and never by whether it improves the overall fit. Note also that lambda_max is set by a noise peak, so the ligand is admitted only after thousands of noise voxels.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R34"
+  ]
+ },
+ {
+  "id": "F25",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "A fourth warp level at 7.07 A improves the displacement layers, the gain growing to +0.0071 and helping in 29 of 34 crystals, while a random-field control of the same count gains 0.0008 and helps in 17 of 34. At the complete model the four-level fit is worse by 0.0017 and better in only 15 of 34, and the density components alone are worse by 0.0174 and better in 3 of 34.",
+  "suggestion": "Keep three levels and give this as the reason rather than asserting the choice. State that the fourth level is well determined, resolved share 1.12, and that it takes from the density layer what it adds to the warp.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R35"
+  ]
  }
 ]
