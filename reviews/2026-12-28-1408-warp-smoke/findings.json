@@ -91,5 +91,19 @@
   "receipts": [
    "R8"
   ]
+ },
+ {
+  "id": "F8",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Solvent that moves with the protein improves the prediction before density in every crystal, and lowers the density layer by only 5 to 7%. The density components are spread through the cell almost as noise is, although they predict held-out crystals.",
+  "suggestion": "Find what the shared pattern over the reflections is before calling it density.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R9",
+   "R10"
+  ]
  }
 ]

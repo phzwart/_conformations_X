@@ -22,3 +22,10 @@ Tested point density and the cutoff between levels, then fitted a strictly low-r
 "We're going to do this multi-scale like we did the coordinates."
 ### agent
 Built and ran it (F7, b_field.md). Density components were added last, with all fields frozen.
+
+### 16:42 author
+"Let's do the bulk solvent first. That definitely has to shift um, with the model." Asked how this can be a low-rank perturbation, "especially if there is a rotation".
+### 16:44 author
+"Yeah, make it so."
+### agent
+Let the solvent edge and the ordered waters follow the nearest protein atoms with the same fields and numbers. Reran the six splits, then tested where the density components have their power (F8, solvent.md).

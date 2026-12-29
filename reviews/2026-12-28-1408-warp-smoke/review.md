@@ -6,6 +6,7 @@ A smoke run of the approach in the note on `review/2026-12-28-1315-internal-warp
 - [x] `general` **Raise the number of Sobol points.** With 2.5 points per length two draws agree (F2, `low_rank.md`).
 - [ ] `general` **Adjust the claim on shifts, cell and warp.** Movement is a quarter of the gain here (F3).
 - [ ] `general` **Run the four-atom test.** Set aside for this run at the author's request.
+- [ ] `general` **Find out what the density layer is.** It predicts held-out crystals, and its map does not look like a change in atoms (F8, `solvent.md`).
 
 ## Feedback
 ### What carries over from the earlier fit
