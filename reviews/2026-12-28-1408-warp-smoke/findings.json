@@ -78,5 +78,18 @@
   "receipts": [
    "R7"
   ]
+ },
+ {
+  "id": "F7",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "A shared multiplicative B field predicts held-out crystals and falls on the Lys102 and Ile131 loops of molecule B. Density remains the largest layer, and all layers follow one pattern over the crystals that also shows in the solvent terms.",
+  "suggestion": "Let ordered waters and the solvent mask travel with the protein before density is read.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R8"
+  ]
  }
 ]

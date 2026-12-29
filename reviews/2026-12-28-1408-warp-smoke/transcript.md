@@ -16,3 +16,9 @@ Wants at least 2 or 2.5 sampling points across each length scale, "because other
 "I really want to turn this into something low rank like we discussed before."
 ### agent
 Tested point density and the cutoff between levels, then fitted a strictly low-rank warp (F6, low_rank.md).
+### before 16:10 author
+"The trick that we're making for the coordinates, you should apply this to the b values as well." Wants a perturbation field for B, multiplicative and positive, and density last with "a very very high bar for being picked up".
+### 16:10 author
+"We're going to do this multi-scale like we did the coordinates."
+### agent
+Built and ran it (F7, b_field.md). Density components were added last, with all fields frozen.
