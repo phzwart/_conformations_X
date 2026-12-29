@@ -3,7 +3,7 @@ A smoke run of the approach in the note on `review/2026-12-28-1315-internal-warp
 
 ## Action items
 - [ ] `general` **Decide how the cell enters.** The recorded cell lowers the prediction in 30 of 34 crystals (F1).
-- [ ] `general` **Raise the number of Sobol points.** Two draws give fields that differ by 45% (F2).
+- [x] `general` **Raise the number of Sobol points.** With 2.5 points per length two draws agree (F2, `low_rank.md`).
 - [ ] `general` **Adjust the claim on shifts, cell and warp.** Movement is a quarter of the gain here (F3).
 - [ ] `general` **Run the four-atom test.** Set aside for this run at the author's request.
 

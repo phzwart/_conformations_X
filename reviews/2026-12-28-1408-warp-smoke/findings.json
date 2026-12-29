@@ -18,11 +18,12 @@
   "where": "general",
   "quote": "",
   "finding": "Two draws of the Sobol points give the same prediction and fields that differ by 45% of their size.",
-  "suggestion": "Raise the number of points per level.",
+  "suggestion": "Done: 2.5 points per length and a cutoff between levels make the draws agree.",
   "status": "discussed",
   "commits": [],
   "receipts": [
-   "R3"
+   "R3",
+   "R7"
   ]
  },
  {
@@ -63,6 +64,19 @@
   "receipts": [
    "R5",
    "R6"
+  ]
+ },
+ {
+  "id": "F6",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "A warp of low rank predicts held-out crystals at least as well as a free warp per crystal, with three supported fields.",
+  "suggestion": "Take it as the model for the full run.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R7"
   ]
  }
 ]

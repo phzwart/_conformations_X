@@ -10,3 +10,9 @@ Chose three levels, 20, 14 and 10 A. Ran two draws and six splits, then the same
 Asked how the warp modes are localised, whether that matches anything known, and what the density maps show.
 ### agent
 Tested both against random fields and random-sign maps, and against the three flexible loops named in the literature (F5).
+### 15:34 author
+Wants at least 2 or 2.5 sampling points across each length scale, "because otherwise we're not well determined".
+### 15:35 author
+"I really want to turn this into something low rank like we discussed before."
+### agent
+Tested point density and the cutoff between levels, then fitted a strictly low-rank warp (F6, low_rank.md).
