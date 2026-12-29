@@ -202,18 +202,20 @@
  },
  {
   "id": "F16",
-  "severity": "minor",
+  "severity": "note",
   "where": "general",
   "quote": "",
-  "finding": "That the 34 crystals are DMSO-only was an inference from missing event files. A later paper of the same laboratory reports a background map from 34 DMSO-soaked crystals, which matches in number and in the reference crystal P0075.",
-  "suggestion": "Cite that source for the statement, and check the names in Table S2 when it is at hand.",
+  "finding": "The supplementary table of Gahbauer et al. lists all 34 crystals as DMSO-only, P0102 and P0113 included.",
+  "suggestion": "Cite the table.",
   "status": "discussed",
   "commits": [],
   "receipts": [
    "R21",
    "R22",
    "R23",
-   "R24"
+   "R24",
+   "R25",
+   "R26"
   ]
  }
 ]

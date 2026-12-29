@@ -78,3 +78,15 @@ Raised by the author at 19:54: extra density that the others lack could mean tha
 - Every other pose of the deposit stays at about 2% or below with the two crystals taken together.
 
 A swap with one of the modelled ligand crystals is thus excluded at this level. A swap with a crystal whose compound was never seen to bind cannot be excluded.
+
+### The authors' table, 19:59
+
+The author supplied the supplementary tables of Gahbauer et al. (sheet "X-ray_all_datasets").
+
+- All 34 crystals are listed as `dmso_only`, P0102 and P0113 included, and no other crystal is. F16 is settled.
+- Same day (17 July 2020), beamline (ALS 8.3.1), strategy and dispensed volume (40 nl) for all 34. Soaks lasted 2:03 to 2:54 h; P0102 2:44, P0113 2:54, the longest. Soak time does not follow any of the three warp fields among the 32.
+- P0102 and P0113 share the lowest mosaicity (0.08 degrees, with P0075 and P0098) and have the third highest and highest outer-shell CC1/2.
+- Among the 32, lower mosaicity goes with field 2 in the direction of the two crystals (rank r 0.51, p 0.003) and with more density at the A80 site (r -0.55, p 0.001). These are the strongest of 28 correlations tried, so the first is suggestive and the second borderline to good after correction. The two crystals look like the end of a trend in crystal order.
+- One compound crystal of this paper was collected on the same day (P0577, 5SOI). Its ligand sits in the adenosine site, which is empty in P0102 and P0113. Crystals of other projects from that day are not in the table.
+
+A swap is therefore not needed to explain the density. It cannot be excluded by a table.

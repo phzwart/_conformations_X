@@ -79,3 +79,8 @@ The supplements could not be opened. A later paper gives 34 DMSO-soaked crystals
 "If there is added density there that ain't in the others they could have swapped stuff"
 ### agent
 Compared all ligand poses of the deposit with the maps of the two crystals (F16, second_state.md).
+
+### 19:59 author
+Supplied the two supplementary tables of Gahbauer et al.
+### agent
+All 34 crystals are DMSO-only by the authors' table. Compared soak time and data quality with the series (F16, second_state.md).

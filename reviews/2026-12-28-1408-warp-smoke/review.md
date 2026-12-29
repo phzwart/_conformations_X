@@ -11,7 +11,7 @@ A smoke run of the approach in the note on `review/2026-12-28-1315-internal-warp
 - [ ] `general` **Model alternate conformations in the reference.** None are present, and six side chains need them (F12, `waters_altlocs.md`).
 - [ ] `general` **Restrict the claim for the B fields.** They predict to about 1.9 A (F9).
 - [ ] `general` **Decide on P0102 and P0113.** They are a separate state and shape the second field of the series (F14, `crystal_maps.md`).
-- [ ] `general` **Check the crystal names for the DMSO-only statement.** Number and reference crystal match a published set of 34 DMSO soaks (F16, `second_state.md`).
+- [x] `general` **DMSO-only statement confirmed.** All 34 are listed as such in the authors' table (F16, `second_state.md`).
 
 ## Feedback
 ### What carries over from the earlier fit
