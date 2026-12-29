@@ -1,0 +1,15 @@
+refined models found: 36 (atomic rmsd from the reference, after rigid superposition)
+model              atoms    rmsd A    median      95th
+UCSF-P1913          2542     0.210     0.023     0.099
+UCSF-P1888          2542     0.211     0.028     0.109
+UCSF-P1908          2542     0.212     0.033     0.114
+UCSF-P1502          2542     0.213     0.039     0.117
+UCSF-P0598          2542     0.232     0.084     0.210
+UCSF-P1873          2542     0.235     0.092     0.217
+UCSF-P0612          2542     0.408     0.316     0.559
+UCSF-P1863          2542     0.410     0.333     0.544
+UCSF-P1696          2542     0.426     0.345     0.575
+UCSF-P1818          2542     0.427     0.347     0.631
+over 36 models: rmsd mean 0.266 A, sd 0.066, range 0.210 to 0.427
+shared warp fields carry 0.075, 0.063, 0.040 A rms = 0.106 A in quadrature
+ratio 2.5

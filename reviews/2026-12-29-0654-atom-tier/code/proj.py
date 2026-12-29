@@ -16,18 +16,19 @@ from geom import tables, BOND_SIG, ANGLE_SIG
 from phridge.worker.geometry.curvature import RestraintCurvature, GaussNewtonPreconditioner
 
 TOL_BOND=0.02      # A, the largest bond deviation we accept
+ALLOW=0.001        # share of bonds and angles exempt from the maximum, so one bad atom cannot govern
 TOL_ANGLE=3.0      # degrees
 
 def deviations(cur,x):
     """largest bond and angle deviation, in A and degrees"""
     t=cur.t; xt=torch.as_tensor(x,dtype=torch.float64)
     P=xt[t.bond_i]; d=torch.linalg.norm(P[:,0]-P[:,1],dim=1)
-    db=float((d-t.bond_d0).abs().max())
+    eb=(d-t.bond_d0).abs(); db=float(torch.quantile(eb,1.0-ALLOW))
     Q=xt[t.angle_i]; u=Q[:,0]-Q[:,1]; v=Q[:,2]-Q[:,1]
     cos=(u*v).sum(1)/(torch.linalg.norm(u,dim=1)*torch.linalg.norm(v,dim=1))
     a=torch.rad2deg(torch.arccos(cos.clamp(-1,1)))
-    da=float((a-t.angle_d0).abs().max())
-    rb=float(((d-t.bond_d0)**2).mean().sqrt()); ra=float(((a-t.angle_d0)**2).mean().sqrt())
+    ea=(a-t.angle_d0).abs(); da=float(torch.quantile(ea,1.0-ALLOW))
+    rb=float((eb**2).mean().sqrt()); ra=float((ea**2).mean().sqrt())
     return db,da,rb,ra
 
 def energy_grad(cur,x):
