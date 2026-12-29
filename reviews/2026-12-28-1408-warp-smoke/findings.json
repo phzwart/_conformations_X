@@ -202,16 +202,17 @@
  },
  {
   "id": "F16",
-  "severity": "major",
+  "severity": "minor",
   "where": "general",
   "quote": "",
-  "finding": "That the 34 crystals are DMSO-only is an inference from missing event files. The paper states it as a fact. An undetected ligand in some of them cannot be excluded from the deposit alone.",
-  "suggestion": "Check Table S2 of Gahbauer et al., or ask the authors, before the sentence stays.",
-  "status": "open",
+  "finding": "That the 34 crystals are DMSO-only was an inference from missing event files. A later paper of the same laboratory reports a background map from 34 DMSO-soaked crystals, which matches in number and in the reference crystal P0075.",
+  "suggestion": "Cite that source for the statement, and check the names in Table S2 when it is at hand.",
+  "status": "discussed",
   "commits": [],
   "receipts": [
    "R21",
-   "R22"
+   "R22",
+   "R23"
   ]
  }
 ]

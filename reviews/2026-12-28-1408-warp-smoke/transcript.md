@@ -69,3 +69,8 @@ Refitted the 32 and tested the two (F15, second_state.md). Rewrote the outline (
 Asks whether the extra density could be DMSO, "or other ligands", and the crystals mislabelled.
 ### agent
 Read the deposit's README and file list, and searched the maps with four probes (F16, second_state.md).
+
+### 19:51 author
+Asks where to get the table, then "Can you go there?"
+### agent
+The supplements could not be opened. A later paper gives 34 DMSO-soaked crystals for the background map (F16, second_state.md).

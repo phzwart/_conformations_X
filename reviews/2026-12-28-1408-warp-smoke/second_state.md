@@ -64,3 +64,7 @@ Asked by the author at 19:31.
 
 - The contact is the best place for all four probes, in both crystals at nearly equal occupancy. A single atom does as well as any molecule, so the shape does not identify a ligand. DMSO at about 5% occupancy is possible.
 - The ADP-ribose site is empty for all probes in both molecules (at the level of random maps). A ring or purine-sized ligand there would have to stay below about 4%.
+
+### Update, 19:51
+
+A later paper from the same laboratory (Correy et al., bioRxiv 10.1101/2024.08.25.609621) states that its PanDDA background map came from "34 DMSO-soaked crystals as described previously", with P0075 as the DMSO reference structure. The deposit holds exactly 34 crystals in the shared range without event files, P0075 among them, and P0102 and P0113 too. The two are therefore very likely DMSO controls. The match rests on the count and on P0075; the table with the names was not accessible. A compound soak is now an unlikely explanation. DMSO itself, or a more ordered contact, remains.
