@@ -1,0 +1,6 @@
+model: 2542 atoms, 4 types ['C', 'N', 'O', 'S'], 4 symops, cell 88.70 88.70 39.56
+reflections 4000, d_min 2.50 A
+engine grid (120, 120, 50)
+engine against the series' own column():
+  correlation 0.999998   slope 1.000005   intercept -3.45e-05
+  rms relative difference after scaling 1.991e-03
