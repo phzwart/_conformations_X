@@ -1,0 +1,84 @@
+[
+ {
+  "id": "F1",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The warp numbers per crystal from the first-order fit agree with those from the authors' 34 refined models: r 0.87, 0.84, 0.90; 0.98, 0.96, 0.92 for 32 crystals around the refined structure.",
+  "suggestion": "Use as the main Mac1 comparison; say that both routes share crystals and data.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R1",
+   "R2"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "All layers together lower the free minus log-likelihood by 163.0 per crystal (32 of 32 improve). Rigid motion, stretch, B fields and density are each clear of zero.",
+  "suggestion": "Report by layer with intervals.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R3"
+  ]
+ },
+ {
+  "id": "F3",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The warp alone gains 4.3 per crystal, 95% interval -2.5 to 10.3, 24 of 32 crystals: not established on free reflections.",
+  "suggestion": "Rotate the free set so that every reflection is scored once.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R3",
+   "R4"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The free score rests on the other crystals' measurements of the same free reflection. From the atomic model alone, movement and B gain 0.7 per crystal and 17 of 32 improve.",
+  "suggestion": "State both scores in the paper.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R3",
+   "R5"
+  ]
+ },
+ {
+  "id": "F5",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "A shared structure refined on pooled intensities of 32 crystals has R work 0.177 and R free 0.193. It raises the gain of movement and B from 47.4 to 54.7 per crystal; with density the final score is 4.6 worse.",
+  "suggestion": "Add hydrogens, alternate conformations and anisotropic B if a better structure is needed.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R6",
+   "R3"
+  ]
+ },
+ {
+  "id": "F6",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "The separately restrained 1.05 A models show the same warps as the fit without restraints, so they give no example of restraints creating motion.",
+  "suggestion": "Keep that claim on the four-atom case.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R1"
+  ]
+ }
+]

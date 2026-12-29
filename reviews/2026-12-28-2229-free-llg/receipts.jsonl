@@ -1,0 +1,6 @@
+{"id": "R1", "kind": "computation", "what": "Warp numbers from coordinates against the first-order fit, 34 crystals", "how": "code/compare_warp.py", "result": "r 0.87, 0.84, 0.90 (working reflections); warp atom by atom 0.535; shuffled crystals at most 0.257"}
+{"id": "R2", "kind": "computation", "what": "The same for 32 crystals around the refined structure", "how": "code/score_32.py", "result": "r 0.98, -0.96, 0.92; principal cosines 0.994, 0.976, 0.920"}
+{"id": "R3", "kind": "computation", "what": "Free log-likelihood by layer, 32 crystals, bootstrap over 510 reflections", "how": "code/freell.py, code/score_32.py", "result": "rigid 30.8, stretch 12.7, warp 4.3 [-2.5, 10.3], B 6.8 [2.5, 11.3], density 108.4, all 163.0 [149.6, 177.0]"}
+{"id": "R4", "kind": "computation", "what": "Random warp fields, three draws", "how": "code/freell.py, code/score_32.py", "result": "0.1, 0.3, 0.1 per crystal; real over random 4.0 to 4.3, intervals span zero"}
+{"id": "R5", "kind": "computation", "what": "Free score from the atomic model alone", "how": "code/freell.py, code/score_32.py", "result": "B layer over scale 0.71 [0.43, 0.99], 17 of 32"}
+{"id": "R6", "kind": "computation", "what": "Shared structure on pooled intensities", "how": "code/structure.py, results/log_structure_32.txt", "result": "R work 0.1862 to 0.1774, R free 0.2004 to 0.1934"}
