@@ -105,5 +105,32 @@
    "R9",
    "R10"
   ]
+ },
+ {
+  "id": "F9",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Fields fitted to 2.5 A predict unseen data to 1.6 A in left-out crystals. Rigid motion, stretch and warp carry over; B fields only to about 1.9 A. Movement and B explain about a quarter of the variance between crystals, and with density a little over half.",
+  "suggestion": "Fit the fields to higher resolution, with finer lengths, and describe the density layer by protein and water terms.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R11",
+   "R12"
+  ]
+ },
+ {
+  "id": "F10",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The density pattern persists to 1.6 A and is partly on protein and waters there, which corrects F8, where the 2.5 A map looked like noise. A small varying twin fraction contributes.",
+  "suggestion": "Add the twin fraction as a term per crystal, and test the even part of the pattern.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R13"
+  ]
  }
 ]

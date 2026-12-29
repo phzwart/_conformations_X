@@ -61,3 +61,5 @@ The components are nonetheless shared between crystals: they improve 34 of 34 he
 Most of the density layer is a reproducible pattern over the reflections, and its map does not look like a change in atoms. Its origin is open. Errors made when a component is estimated also spread evenly, and their share has not been separated. The components should not be called density changes until this is settled.
 
 The edge is first order and less exact for the finer warps. Water B values and occupancies are fixed.
+
+With data to 1.6 Å part of the pattern does fall on protein and waters: see `beyond.md`.
