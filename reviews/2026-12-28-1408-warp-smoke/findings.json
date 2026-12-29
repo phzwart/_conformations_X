@@ -199,5 +199,19 @@
    "R19",
    "R20"
   ]
+ },
+ {
+  "id": "F16",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "That the 34 crystals are DMSO-only is an inference from missing event files. The paper states it as a fact. An undetected ligand in some of them cannot be excluded from the deposit alone.",
+  "suggestion": "Check Table S2 of Gahbauer et al., or ask the authors, before the sentence stays.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R21",
+   "R22"
+  ]
  }
 ]

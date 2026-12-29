@@ -47,3 +47,20 @@ Signs of the components in the earlier files are arbitrary. In these two crystal
 
 - The two were picked out by their maps to 1.6 Å, so their distance from the 32 is partly selected.
 - The 32 helped to build the common structure and the fields. Counts of unusual residues are therefore not quoted. The peak heights are large against the whole range of the 32.
+
+## DMSO, or a ligand that went unnoticed?
+
+Asked by the author at 19:31.
+
+- **Labels.** The deposit names no crystal as DMSO-only. The 34 were taken as such because they fall in a shared number range and carry no PanDDA event files. The deposit gives event files only where a ligand was detected. A crystal soaked with a compound that nobody saw would look the same. Only P0075 is described as a DMSO soak in a later paper of the same laboratory. Table S2 of Gahbauer et al. lists the datasets and was not accessible.
+- **Search.** Water, DMSO, a six-membered ring and a purine-sized molecule were moved through the average difference map of the two, in all orientations, with a clash limit to protein. Limits come from eight maps with random signs.
+
+| Probe | Best place | Occupancy there | Limit | Ratio |
+|---|---|---|---|---|
+| Water | contact, 0.1 Å from the A107 peak | 0.17 | 0.104 | 1.6 |
+| DMSO | same place | 0.05 | 0.036 | 1.5 |
+| Six-membered ring | same place | 0.06 | 0.042 | 1.4 |
+| Purine-sized | same place, 1.8 Å | 0.04 | 0.031 | 1.2 |
+
+- The contact is the best place for all four probes, in both crystals at nearly equal occupancy. A single atom does as well as any molecule, so the shape does not identify a ligand. DMSO at about 5% occupancy is possible.
+- The ADP-ribose site is empty for all probes in both molecules (at the level of random maps). A ring or purine-sized ligand there would have to stay below about 4%.

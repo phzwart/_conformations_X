@@ -64,3 +64,8 @@ The storyline for the paper: four atoms first; restraints appear as motion and a
 "So I would like you to work this theory and these descriptions into the outline of the paper. And tie the story up."
 ### agent
 Refitted the 32 and tested the two (F15, second_state.md). Rewrote the outline (round 15) outside the repository.
+
+### 19:31 author
+Asks whether the extra density could be DMSO, "or other ligands", and the crystals mislabelled.
+### agent
+Read the deposit's README and file list, and searched the maps with four probes (F16, second_state.md).
