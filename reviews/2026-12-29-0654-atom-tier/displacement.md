@@ -34,3 +34,18 @@ The deficit is therefore local relocation rather than a uniform stiffness. No sm
 A uniform trust radius at 0.266 Å would licence every atom to move when the measurement says almost none should, and the ensemble metric governs direction rather than which atoms. The tier wants to be sparse in atoms, which is where the per-crystal residual of the previous review pointed from the opposite direction.
 
 Two limits on the figure: it carries the authors' own coordinate error, so the systematic part is smaller than 0.266 Å, and these are ligand-bound crystals, so part of the displacement is ligand-induced rather than intrinsic to the apo ensemble.
+
+## Correction, same day
+
+The comparison above sets the rms of one distribution against the median of another and does not hold. The field sizes the fit reports, 0.075, 0.063 and 0.040 Å, are also not the displacement those fields place on an atom, which is twelve times smaller. Measured as the same quantity on both sides, the magnitude of an atom's displacement:
+
+| Statistic | Independent refinement | Shared fields | Ratio |
+|---|---|---|---|
+| median | 0.0974 Å | 0.0058 Å | 16.8 |
+| 75th | 0.1851 Å | 0.0088 Å | 20.9 |
+| 95th | 0.4159 Å | 0.0159 Å | 26.2 |
+| rms | 0.2744 Å | 0.0086 Å | 32.1 |
+
+The ratio is about 32, not 2.5, and the deficit stands at every quantile rather than in the tail alone, growing from 17 at the median to 32 in the rms. The typical atom is not described adequately by the fields: it is described sixteen times too small.
+
+The shared model moves atoms by hundredths of an ångström where independent refinement moves them by tenths, and it still improves held-out likelihood, so small coherent displacements carry signal. Whether the remainder is structure or the authors' own coordinate error is now the question the tier depends on, and it is settled by whether the large displacements recur at the same atoms and directions across crystals.

@@ -1,0 +1,10 @@
+fields, per-atom displacement magnitude over 34 crystals x 2542 atoms:
+   median 0.0058 A   95th 0.0159   rms 0.0086   max 0.0737
+   per-crystal rms: mean 0.0081 A, range 0.0040 to 0.0163
+independent refinement, same quantity over 36 models:
+   median 0.0974 A   95th 0.4159   rms 0.2744   max 2.8955
+ratio, refinement over fields, like for like:
+   median  0.0974 / 0.0058 = 16.8
+   75th    0.1851 / 0.0088 = 20.9
+   95th    0.4159 / 0.0159 = 26.2
+   rms     0.2744 / 0.0086 = 32.1
