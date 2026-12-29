@@ -7,7 +7,8 @@ A smoke run of the approach in the note on `review/2026-12-28-1315-internal-warp
 - [ ] `general` **Adjust the claim on shifts, cell and warp.** Movement is a quarter of the gain here (F3).
 - [ ] `general` **Run the four-atom test.** Set aside for this run at the author's request.
 - [ ] `general` **Find out what the density layer is.** It predicts held-out crystals, and its map does not look like a change in atoms (F8, `solvent.md`).
-- [ ] `general` **Add a twin fraction per crystal.** The mean is 1 to 3% by two estimates, and it varies slightly between crystals (F10, `beyond.md`).
+- [ ] `general` **Twin fraction set aside.** The author assumes no twinning for now (F10).
+- [ ] `general` **Model alternate conformations in the reference.** None are present, and six side chains need them (F12, `waters_altlocs.md`).
 - [ ] `general` **Restrict the claim for the B fields.** They predict to about 1.9 A (F9).
 
 ## Feedback

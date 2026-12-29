@@ -39,3 +39,10 @@ Predicted 29 909 unseen reflections to 1.6 A in left-out crystals with frozen fi
 "What is the twin law?"
 ### agent
 k,h,-l. Comparing the two estimates gives a mean fraction of 1 to 3%, where 3% had been stated; corrected in beyond.md and review.md (F10).
+
+### 17:57 author
+"Assume no twinning for now. Can we identify water peaks in the perturbation maps?"
+### 18:12 author
+"What about altloc and unmodelled altlocs?"
+### agent
+Tested all modelled waters, searched for new sites, and scanned side-chain alternates in the average map and the components (F11, F12, waters_altlocs.md).

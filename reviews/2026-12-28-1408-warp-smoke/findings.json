@@ -132,5 +132,31 @@
   "receipts": [
    "R13"
   ]
+ },
+ {
+  "id": "F11",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "Some waters gain, lose or shift between crystals, mostly at the start of molecule A and the Lys102 loops. They carry a small part of the density pattern.",
+  "suggestion": "Give waters an occupancy term per crystal through shared numbers.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R14"
+  ]
+ },
+ {
+  "id": "F12",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The models hold no alternate conformations. Six side chains have an unmodelled alternate in the average map whose population changes between crystals.",
+  "suggestion": "Model the alternates in the reference before the density layer is interpreted, and test backbone alternates in the loops.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R15"
+  ]
  }
 ]
