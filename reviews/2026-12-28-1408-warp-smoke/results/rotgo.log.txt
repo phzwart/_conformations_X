@@ -1,0 +1,23 @@
+of the union list, side chains that can turn: [('A150', 'ASN'), ('B90', 'LYS'), ('A107', 'GLN'), ('B163', 'LYS'), ('A148', 'ARG'), ('A166', 'SER'), ('A105', 'ASP'), ('B104', 'GLU'), ('B99', 'ASN'), ('B105', 'ASP'), ('B102', 'LYS'), ('B132', 'PHE')]
+residuals of the 34 apo crystals
+   crystal 0
+   crystal 8
+   crystal 16
+   crystal 24
+   crystal 32
+  residue 0/12 A105 ASP
+saved 306 trials
+
+residue          chi   ang    best occ  crystal     mean       sd
+B104 GLU         2     200       0.059       33    0.004    0.013   4.8 sd above the rest
+B105 ASP         1     260      -0.042       27   -0.004    0.010   4.7 sd above the rest
+A105 ASP         1     280       0.050       27   -0.003    0.013   4.5 sd above the rest
+B163 LYS         2     300      -0.070       16   -0.000    0.020   4.3 sd above the rest
+A148 ARG         2     220       0.018       27   -0.000    0.005   4.0 sd above the rest
+B99 ASN          1     20        0.046       33    0.005    0.013   3.8 sd above the rest
+A150 ASN         1     240       0.032       10    0.004    0.009   3.8 sd above the rest
+B102 LYS         2     20       -0.068       16   -0.004    0.020   3.8 sd above the rest
+A107 GLN         2     40       -0.054       27    0.002    0.017   3.6 sd above the rest
+B90 LYS          1     140      -0.024       10   -0.001    0.008   3.5 sd above the rest
+A166 SER         1     120      -0.060       27   -0.001    0.020   3.4 sd above the rest
+B132 PHE         1     40       -0.020       17   -0.002    0.007   3.2 sd above the rest
