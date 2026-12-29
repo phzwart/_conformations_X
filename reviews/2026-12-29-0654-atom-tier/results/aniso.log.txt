@@ -1,0 +1,7 @@
+basis (7626, 474) V (450, 4) levels [0 1 2] s2 [1.12e-05, 9.6e-06, 1.16e-05]
+crystal loadings (34, 4) sd per field [1.04, 1.03035, 1.03981, 1.03378]
+atoms 2542, fields 4
+rms displacement the prior allows: median 0.0070 A, 5th 0.0039, 95th 0.0142
+eigenvalue ratio, largest over smallest:  5th 5.97  25th 15  50th 30.8  75th 78  95th 379
+eigenvalue ratio, largest over middle:    5th 1.46  25th 2.39  50th 4.02  75th 7.18  95th 18.1
+rank of the per-atom covariance: rank 1: 0 atoms, rank 2: 0, rank 3: 2542
