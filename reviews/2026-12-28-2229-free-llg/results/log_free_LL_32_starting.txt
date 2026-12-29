@@ -1,0 +1,7 @@
+rigid 0 259s free per reflection: series 2.0252 model -0.2066 | working 2.0097 error 0.00077
+scale 0 267s free per reflection: series 1.9730 model -0.2072 | working 1.9407 error 0.00088
+stretch 0 332s free per reflection: series 2.0500 model -0.2064 | working 2.0395 error 0.00071
+warp 0 327s free per reflection: series 2.0548 model -0.2063 | working 2.0661 error 0.00068
+density 0 105s free per reflection: series 2.3016 model nan | working 2.2762 error 0.00033
+B 0 241s free per reflection: series 2.0661 model -0.2061 | working 2.0841 error 0.00064
+DONE

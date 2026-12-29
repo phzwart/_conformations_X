@@ -1,0 +1,16 @@
+scale 0 267s free per reflection: series 1.9450 model -0.2077 | working 1.9054 error 0.00101
+rigid 0 280s free per reflection: series 1.9994 model -0.2070 | working 1.9830 error 0.00081
+stretch 0 260s free per reflection: series 2.0241 model -0.2068 | working 2.0118 error 0.00074
+warp 0 256s free per reflection: series 2.0316 model -0.2066 | working 2.0398 error 0.00074
+density 0 161s free per reflection: series 2.3095 model nan | working 2.2764 error 0.00032
+B 0 277s free per reflection: series 2.0432 model -0.2064 | working 2.0593 error 0.00068
+warp random 0 252s free per reflection: series 2.0238 model -0.2068 | working 2.0123 error 0.00074
+density random 0 139s free per reflection: series 2.0179 model nan | working 2.0315 error 0.00068
+B random 0 304s free per reflection: series 2.0355 model -0.2065 | working 2.0445 error 0.00068
+warp random 1 349s free per reflection: series 2.0254 model -0.2067 | working 2.0124 error 0.00074
+B random 1 334s free per reflection: series 2.0329 model -0.2066 | working 2.0424 error 0.00071
+density random 1 153s free per reflection: series 2.0370 model nan | working 2.0424 error 0.00068
+warp random 2 305s free per reflection: series 2.0246 model -0.2067 | working 2.0124 error 0.00074
+density random 2 134s free per reflection: series 2.0301 model nan | working 2.0389 error 0.00068
+B random 2 298s free per reflection: series 2.0327 model -0.2066 | working 2.0428 error 0.00068
+DONE

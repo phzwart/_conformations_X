@@ -1,0 +1,89 @@
+/home/claude/phzwart/phridge/src/phridge/contrib/intensity_ll/ground_state.py:314: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "k_sol": float(torch.sigmoid(lks)), "b_sol": float(10 + 140 * torch.sigmoid(lbs)), "sigma_a_shell": sa_sh, "D_shell": D,
+UCSF-P0068 n 10935 cell [88.84, 39.65] I/s 39.3 k_sol 0.35 B_sol 38 B -1.2 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.049, 0.046] 4s
+/home/claude/phzwart/phridge/src/phridge/contrib/intensity_ll/ground_state.py:314: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "k_sol": float(torch.sigmoid(lks)), "b_sol": float(10 + 140 * torch.sigmoid(lbs)), "sigma_a_shell": sa_sh, "D_shell": D,
+UCSF-P0067 n 10925 cell [88.76, 39.58] I/s 34.8 k_sol 0.34 B_sol 36 B -1.0 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.041, 0.038] 4s
+UCSF-P0070 n 10898 cell [88.69, 39.52] I/s 55.1 k_sol 0.35 B_sol 36 B -0.9 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.041, 0.04] 3s
+UCSF-P0071 n 10922 cell [88.76, 39.58] I/s 29.3 k_sol 0.34 B_sol 36 B -1.0 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.044, 0.041] 3s
+UCSF-P0072 n 10886 cell [88.7, 39.48] I/s 40.3 k_sol 0.35 B_sol 36 B -0.5 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.043, 0.046] 3s
+UCSF-P0073 n 10826 cell [88.74, 39.44] I/s 73.6 k_sol 0.35 B_sol 36 B 0.5 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.048, 0.053] 3s
+UCSF-P0074 n 10909 cell [88.71, 39.55] I/s 43.1 k_sol 0.35 B_sol 37 B -1.1 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.041, 0.041] 3s
+UCSF-P0075 n 10847 cell [88.73, 39.47] I/s 77.7 k_sol 0.35 B_sol 36 B 0.2 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.046, 0.049] 3s
+UCSF-P0076 n 10801 cell [88.7, 39.54] I/s 69.1 k_sol 0.35 B_sol 36 B -1.1 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.038, 0.036] 3s
+UCSF-P0077 n 10870 cell [88.67, 39.47] I/s 24.8 k_sol 0.34 B_sol 35 B -0.1 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.042, 0.044] 3s
+UCSF-P0078 n 10813 cell [88.67, 39.47] I/s 63.8 k_sol 0.35 B_sol 36 B -0.3 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.044, 0.044] 3s
+UCSF-P0079 n 10875 cell [88.74, 39.47] I/s 63.5 k_sol 0.35 B_sol 36 B 0.2 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.045, 0.05] 3s
+UCSF-P0080 n 10919 cell [88.82, 39.58] I/s 30.2 k_sol 0.35 B_sol 38 B -0.6 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.052, 0.055] 3s
+UCSF-P0083 n 10919 cell [88.71, 39.6] I/s 64.9 k_sol 0.34 B_sol 37 B -1.6 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.041, 0.038] 3s
+UCSF-P0084 n 10859 cell [88.6, 39.5] I/s 63.8 k_sol 0.35 B_sol 34 B -1.2 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.039, 0.039] 3s
+UCSF-P0085 n 10931 cell [88.88, 39.58] I/s 31.6 k_sol 0.35 B_sol 38 B -0.8 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.049, 0.046] 2s
+UCSF-P0087 n 10885 cell [88.78, 39.5] I/s 52.6 k_sol 0.35 B_sol 37 B -0.3 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.047, 0.052] 2s
+UCSF-P0086 n 10917 cell [88.75, 39.58] I/s 51.9 k_sol 0.35 B_sol 37 B -1.3 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.043, 0.04] 3s
+UCSF-P0088 n 10866 cell [88.66, 39.52] I/s 52.4 k_sol 0.35 B_sol 35 B -0.9 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.041, 0.041] 3s
+UCSF-P0091 n 10882 cell [88.7, 39.48] I/s 44.8 k_sol 0.35 B_sol 35 B -0.1 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.045, 0.051] 3s
+UCSF-P0092 n 10927 cell [88.82, 39.58] I/s 45.5 k_sol 0.35 B_sol 37 B -0.9 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.046, 0.043] 3s
+UCSF-P0096 n 10941 cell [88.81, 39.62] I/s 40.6 k_sol 0.34 B_sol 37 B -1.5 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.045, 0.043] 3s
+UCSF-P0097 n 10892 cell [88.77, 39.48] I/s 44.1 k_sol 0.35 B_sol 37 B -0.8 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.048, 0.053] 2s
+UCSF-P0098 n 10922 cell [88.79, 39.56] I/s 57.0 k_sol 0.35 B_sol 37 B -0.9 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.045, 0.042] 3s
+UCSF-P0099 n 10859 cell [88.66, 39.5] I/s 52.7 k_sol 0.35 B_sol 36 B -1.3 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.041, 0.04] 3s
+UCSF-P0100 n 10914 cell [88.77, 39.55] I/s 24.9 k_sol 0.35 B_sol 38 B -0.5 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.046, 0.046] 3s
+UCSF-P0101 n 10909 cell [88.76, 39.55] I/s 31.2 k_sol 0.34 B_sol 37 B -0.4 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.042, 0.042] 3s
+UCSF-P0102 n 10914 cell [88.78, 39.54] I/s 66.8 k_sol 0.35 B_sol 37 B -0.5 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.055, 0.055] 3s
+UCSF-P0103 n 10943 cell [88.86, 39.57] I/s 31.5 k_sol 0.35 B_sol 39 B -0.2 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.052, 0.054] 3s
+UCSF-P0108 n 10920 cell [88.77, 39.61] I/s 58.7 k_sol 0.35 B_sol 37 B -0.9 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.044, 0.043] 3s
+UCSF-P0107 n 10927 cell [88.81, 39.57] I/s 47.5 k_sol 0.34 B_sol 36 B -1.2 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.04, 0.038] 5s
+UCSF-P0110 n 10901 cell [88.7, 39.56] I/s 77.9 k_sol 0.34 B_sol 35 B -1.4 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.036, 0.036] 3s
+UCSF-P0111 n 10908 cell [88.69, 39.55] I/s 33.9 k_sol 0.34 B_sol 34 B -1.1 sigmaA [0.96, 0.97, 0.95, 0.96] placed to [0.036, 0.038] 3s
+UCSF-P0113 n 10900 cell [88.75, 39.51] I/s 50.2 k_sol 0.35 B_sol 37 B -0.7 sigmaA [0.96, 0.97, 0.95, 0.95] placed to [0.055, 0.057] 3s
+stage 1 51s
+reflections 10830 61s
+derivatives 0
+derivatives 1
+derivatives 2
+derivatives 3
+derivatives 4
+derivatives 5
+derivatives 6
+derivatives 7
+derivatives 8
+derivatives 9
+derivatives 10
+derivatives 11
+derivatives 12
+derivatives 13
+derivatives 14
+derivatives 15
+derivatives 16
+derivatives 17
+derivatives 18
+derivatives 19
+derivatives 20
+derivatives 21
+derivatives 22
+derivatives 23
+derivatives 24
+derivatives 25
+derivatives 26
+derivatives 27
+derivatives 28
+derivatives 29
+derivatives 30
+derivatives 31
+derivatives 32
+derivatives 33
+derivatives 0 446s
+solvent 489s
+work round 3 stretch 0.0031 molecule B 0.0078 warp [0.07791, 0.06179, 0.0409] B field [0.0908, 0.0665, 0.0396] level sd [[0.00363, 0.00304, 0.00257], [0.00723, 0.00656, 0.00541]] error 0.0007 density []
+all round 3 stretch 0.0031 molecule B 0.0078 warp [0.07698, 0.06156, 0.03961] B field [0.09, 0.0652, 0.0374] level sd [[0.0036, 0.00305, 0.00252], [0.00729, 0.00638, 0.00531]] error 0.0007 density []
+work round 7 stretch 0.0031 molecule B 0.0078 warp [0.07785, 0.06178, 0.04078] B field [0.0907, 0.0665, 0.0398] level sd [[0.00363, 0.00304, 0.00257], [0.00725, 0.00657, 0.00539]] error 0.0007 density []
+all round 7 stretch 0.0031 molecule B 0.0078 warp [0.07692, 0.06154, 0.0395] B field [0.0899, 0.0651, 0.0376] level sd [[0.0036, 0.00305, 0.00252], [0.00731, 0.00638, 0.0053]] error 0.0007 density []
+work round 11 stretch 0.0031 molecule B 0.0078 warp [0.07785, 0.06178, 0.04078] B field [0.0907, 0.0665, 0.0398] level sd [[0.00363, 0.00304, 0.00257], [0.00725, 0.00657, 0.00539]] error 0.0007 density []
+all round 11 stretch 0.0031 molecule B 0.0078 warp [0.07692, 0.06153, 0.0395] B field [0.0899, 0.0651, 0.0376] level sd [[0.0036, 0.00305, 0.00252], [0.00731, 0.00638, 0.0053]] error 0.0007 density []
+work round 17 stretch 0.0031 molecule B 0.0078 warp [0.07785, 0.06178, 0.04078] B field [0.0907, 0.0665, 0.0398] level sd [[0.00363, 0.00304, 0.00257], [0.00725, 0.00657, 0.00539]] error 0.0003 density [9.4e-05, 4.5e-05, 4.8e-05]
+work fit 211s reflections 10320 free 510
+all round 17 stretch 0.0031 molecule B 0.0078 warp [0.07692, 0.06153, 0.0395] B field [0.0899, 0.0651, 0.0376] level sd [[0.0036, 0.00305, 0.00252], [0.00731, 0.00638, 0.0053]] error 0.0003 density [9.1e-05, 5e-05, 4.7e-05]
+all fit 229s reflections 10830 free 510
+DONE 720s
