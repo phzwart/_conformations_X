@@ -1,0 +1,31 @@
+crystals 120, reflections 30, cell sd 0.012, shear sd 0.060 A
+variance shares, leading four
+   unrestricted PPCA : [0.668, 0.175, 0.112, 0.016]
+   displacement basis: [0.957, 0.025, 0.012, 0.005]
+leading mode cosine with the true shear (displacement basis): 1.000
+recovered amplitude against the truth:
+   unrestricted PPCA     r with motion 0.266 | cell 0.302 | scale 0.292 | B 0.930
+   displacement basis    r with motion 0.994 | cell 0.071 | scale 0.109 | B 0.164
+
+motion inside the basis, shrinking against fixed nuisances (cell sd 0.012, B sd 1.5)
+shear A    cosine    r disp    r ppca  r ppca-B
+0.120       1.000     0.996     0.663     0.587
+0.060       1.000     0.994     0.266     0.930
+0.030       0.999     0.980     0.211     0.938
+0.015       0.995     0.931     0.197     0.938
+0.008       0.895     0.749     0.194     0.938
+0.004       0.308     0.222     0.193     0.938
+0.002       0.203     0.130     0.193     0.938
+
+motion fixed at 0.030 A, nuisances growing
+cell sd    cosine    r disp    r ppca  r ppca-B
+0.004       0.999     0.981     0.207     0.953
+0.012       0.999     0.980     0.211     0.938
+0.030       0.999     0.978     0.206     0.856
+0.060       0.992     0.968     0.179     0.681
+0.120       0.022     0.052     0.129     0.382
+
+motion the basis cannot represent (orthogonal to every mode it holds)
+   planted motion's length inside the basis: 8.46e-16
+   r of the basis amplitude with the true motion: 0.085
+   r of unrestricted PPCA with the true motion:   0.193

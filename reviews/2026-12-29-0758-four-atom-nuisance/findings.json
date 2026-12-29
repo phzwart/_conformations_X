@@ -1,0 +1,28 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "On four atoms with varying cells, scale, B and solvent, an unrestricted principal-component analysis recovers the overall B (r 0.930) rather than the planted motion (r 0.266), while a projection onto the directions reachable by moving the reference's atoms recovers the motion at r 0.994 with cosine 1.000 to the planted shear and correlations of 0.071, 0.109 and 0.164 with cell, scale and B.",
+  "suggestion": "State the basis as an identifiability device rather than a description of the deformation, and give this as the controlled demonstration the outline marks as still to run.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R1"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The separation has measurable limits. Recovery holds to a planted motion of 0.015 A (cosine 0.995, r 0.931), degrades at 0.008 A (0.895, 0.749) and fails at 0.004 A (0.308, 0.222). Against growing nuisance it holds above cosine 0.99 to a cell spread of 0.060 and collapses to 0.022 at 0.120. A motion planted orthogonal to the basis is recovered at r 0.085 and nothing in the fit reports its presence.",
+  "suggestion": "Publish the boundary rather than the single favourable setting, and state the out-of-basis case as the limitation. Note that Mac1's own field displacement, 0.0086 A rms, sits where this test begins to degrade, with the caveat that the toy carries 30 reflections against 10830.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ }
+]
