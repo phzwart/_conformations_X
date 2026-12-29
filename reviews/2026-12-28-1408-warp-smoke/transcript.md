@@ -74,3 +74,8 @@ Read the deposit's README and file list, and searched the maps with four probes 
 Asks where to get the table, then "Can you go there?"
 ### agent
 The supplements could not be opened. A later paper gives 34 DMSO-soaked crystals for the background map (F16, second_state.md).
+
+### 19:54 author
+"If there is added density there that ain't in the others they could have swapped stuff"
+### agent
+Compared all ligand poses of the deposit with the maps of the two crystals (F16, second_state.md).

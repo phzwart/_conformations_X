@@ -68,3 +68,13 @@ Asked by the author at 19:31.
 ### Update, 19:51
 
 A later paper from the same laboratory (Correy et al., bioRxiv 10.1101/2024.08.25.609621) states that its PanDDA background map came from "34 DMSO-soaked crystals as described previously", with P0075 as the DMSO reference structure. The deposit holds exactly 34 crystals in the shared range without event files, P0075 among them, and P0102 and P0113 too. The two are therefore very likely DMSO controls. The match rests on the count and on P0075; the table with the names was not accessible. A compound soak is now an unlikely explanation. DMSO itself, or a more ordered contact, remains.
+
+### Swapped crystals?
+
+Raised by the author at 19:54: extra density that the others lack could mean that crystals were swapped. A label cannot exclude that, so the 153 ligand-bound models of the deposit (216 ligand poses) were compared with the maps.
+
+- One ligand lies near the contact: S7F of 5SPU, 3.6 Å from the A107 peak. The next is 7.9 Å away.
+- Placed in its deposited pose, S7F refines to 1.2% in P0102 and 0.6% in P0113 (largest of the 32: 1.7%). Its sulfur atom has no density. After small moves of the pose the average is 1.3%. The compound is therefore not present at a level that explains the peaks (11 to 19% of a water).
+- Every other pose of the deposit stays at about 2% or below with the two crystals taken together.
+
+A swap with one of the modelled ligand crystals is thus excluded at this level. A swap with a crystal whose compound was never seen to bind cannot be excluded.
