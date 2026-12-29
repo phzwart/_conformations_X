@@ -1,0 +1,8 @@
+bonds 2586, angles 3514
+energy at the starting geometry: 8.97548e-29
+  shaken by 0.02 A rms -> energy 6476
+  shaken by 0.05 A rms -> energy 3.999e+04
+  shaken by 0.10 A rms -> energy 1.556e+05
+  shaken by 0.25 A rms -> energy 9.883e+05
+curvature at the starting geometry: diag_min 7.846e-04, diag_median 718.33, diag_max 2824.16,
+condition_estimate 3.60e+06
