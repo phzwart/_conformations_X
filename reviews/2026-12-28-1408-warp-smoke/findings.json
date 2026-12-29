@@ -230,5 +230,18 @@
   "receipts": [
    "R27"
   ]
+ },
+ {
+  "id": "F18",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "Of 20 crystals PanDDA called empty, 7 sit inside the DMSO manifold with nothing above the base level, 13 sit outside it because their cell lies outside the training range, and 2 hold a feature above the base level at their own compound's pose.",
+  "suggestion": "Report all three outcomes, and read the cell before the map: distance from the series follows cell axis c at rank r -0.92.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R28"
+  ]
  }
 ]

@@ -91,3 +91,8 @@ Download a handful of structures with low ligand occupancy and explain them usin
 If we use Stein maps we get decent electron density levels. The residual maps that we can't explain are the base levels that we have to beat.
 ### agent
 Eight crystals, ligand strongest in all eight against the DMSO base level (F17, low_occupancy.md).
+
+### 21:25 author
+Show that either nothing is there and the fitted coefficients fall inside the manifold, or that something else happens.
+### agent
+20 crystals drawn at random. All three outcomes occur; the cell range of the training set decides most of them (F18, pandda_negative.md).
