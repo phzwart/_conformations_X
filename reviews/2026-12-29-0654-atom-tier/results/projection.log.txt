@@ -1,0 +1,17 @@
+shaken 0.05 A rms: max bond 0.2615 A (rms 0.0714), max angle 16.88 deg (rms 4.38)
+   lam 0.001  max bond 0.0449 (rms 0.0121)  max angle 6.18 (rms 1.74)  moved 0.0404 A
+   lam 0.004  max bond 0.0150 (rms 0.0041)  max angle 3.39 (rms 0.89)  moved 0.0518 A
+   lam 0.016  max bond 0.0058 (rms 0.0013)  max angle 1.54 (rms 0.37)  moved 0.0596 A
+  moved 0.0596 A from the data step, 0.0424 A from the start (step was 0.0802 A out), kept 53%
+
+shaken 0.15 A rms: max bond 0.7963 A (rms 0.2129), max angle 49.00 deg (rms 13.02)
+   lam 0.001  max bond 0.1196 (rms 0.0351)  max angle 20.88 (rms 5.32)  moved 0.1204 A
+   lam 0.004  max bond 0.0415 (rms 0.0116)  max angle 12.43 (rms 2.74)  moved 0.1542 A
+   lam 0.016  max bond 0.0152 (rms 0.0037)  max angle  5.04 (rms 1.17)  moved 0.1777 A
+   lam 0.064  max bond 0.0048 (rms 0.0011)  max angle  1.96 (rms 0.45)  moved 0.1916 A
+  moved 0.1916 A from the data step, 0.1125 A from the start (step was 0.2386 A out), kept 47%
+
+shaken 0.30 A rms: max bond 1.3578 A (rms 0.4168), max angle 84.28 deg (rms 24.76)
+   lam 0.001 .. 262 over ten stages; max bond stalls at 0.035-0.043 A from lam 0.016 to 65.5
+   while rms bond falls 0.0078 -> 0.0010; clears at lam 262
+  moved 0.4198 A from the data step, 0.2235 A from the start (step was 0.4754 A out), kept 47%
