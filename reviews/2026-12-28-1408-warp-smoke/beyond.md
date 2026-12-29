@@ -38,7 +38,7 @@ The gain is 0.216 (34/34). With the numbers shuffled over the crystals it is -0.
 
 - **Map to 1.6 Å.** Power per volume over fifteen component maps (three from each of five splits): protein 1.05 to 1.23, waters 1.24 to 1.83, bulk solvent 0.82 to 0.92. Noise gives 1.0 everywhere, and atoms that shift by themselves give 2.84 in the protein. At 2.5 Å the protein was at 0.91 to 0.96. The pattern is therefore partly density, on protein and waters, with a large even part.
 - **Residues.** A105, B105, A103, B2 and B5 exceed the largest value in 12 noise maps. The Ile131 loop does not pass this limit here (B132, 4.8 against 6.7).
-- **Twinning.** The common structure fits a mean twin fraction of about 3% (law k,h,-l). It varies between crystals by 0.2% and follows the third density number (r 0.81 to 2.5 Å, 0.89 beyond). The best mix of the three components correlates with the twin pattern at 0.20 to 0.31, so twinning is a small part.
+- **Twinning.** The twin law is k,h,-l. Regression of the common intensities on the atomic model and its twin mate gives a mean fraction of 2.9% to 2.5 Å and 3.6% beyond. The Yeates H statistic, taken relative to the atomic model (0.488 against 0.498, and 0.485 against 0.493), gives about 1%. The mean fraction is therefore 1 to 3%, and it is not settled that it differs from zero. It varies between crystals by 0.2% and follows the third density number (r 0.81 to 2.5 Å, 0.89 beyond). The best mix of the three components correlates with the twin pattern at 0.20 to 0.31, so twinning is a small part.
 
 ## How complete the model is
 

@@ -34,3 +34,8 @@ Let the solvent edge and the ordered waters follow the nearest protein atoms wit
 "How complete is our model? Also, let's use the field we generated and see if we can explain data beyond 2.5 that we didn't use"
 ### agent
 Predicted 29 909 unseen reflections to 1.6 A in left-out crystals with frozen fields, measured the share explained, and tested twinning as a source of the shared pattern (F9, F10, beyond.md).
+
+### 17:55 author
+"What is the twin law?"
+### agent
+k,h,-l. Comparing the two estimates gives a mean fraction of 1 to 3%, where 3% had been stated; corrected in beyond.md and review.md (F10).
