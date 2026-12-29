@@ -46,3 +46,10 @@ k,h,-l. Comparing the two estimates gives a mean fraction of 1 to 3%, where 3% h
 "What about altloc and unmodelled altlocs?"
 ### agent
 Tested all modelled waters, searched for new sites, and scanned side-chain alternates in the average map and the components (F11, F12, waters_altlocs.md).
+
+### 18:28 author
+Wants gradient, Tweedie and Stein maps per crystal from the model we have, "and then look at those and see if there's anything common".
+### 18:31 author
+Wants multidimensional scaling, UMAP or clustering of the 34 crystals to find "a natural partition", because "the harmonic expansion around a single mode might not be the best".
+### agent
+Computed the maps, tested leakage of the common model error, and tested groups and curvature (F13, F14, crystal_maps.md).

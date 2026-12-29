@@ -158,5 +158,31 @@
   "receipts": [
    "R15"
   ]
+ },
+ {
+  "id": "F13",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "The error of the common atomic model is the same in all crystals and lands in the mean. Its leakage into single crystals is about 5% of the deviations and does not explain the density layer.",
+  "suggestion": "Give the mean difference a weight per crystal; it is cheap.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R16"
+  ]
+ },
+ {
+  "id": "F14",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "P0102 and P0113 form a separate state, strongest at the start of molecule A. The other 32 crystals form one continuous spread that a single straight expansion describes as well as two centres or a curved one.",
+  "suggestion": "Fit the series on the 32 and treat the two as a second state.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R17"
+  ]
  }
 ]
