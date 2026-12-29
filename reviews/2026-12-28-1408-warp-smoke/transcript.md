@@ -96,3 +96,10 @@ Eight crystals, ligand strongest in all eight against the DMSO base level (F17, 
 Show that either nothing is there and the fitted coefficients fall inside the manifold, or that something else happens.
 ### agent
 20 crystals drawn at random. All three outcomes occur; the cell range of the training set decides most of them (F18, pandda_negative.md).
+
+### 22:13 author
+See what a native and ligand series mixed together yield for the protein part; the warp is the interesting one.
+### 22:15 author
+Treat it as an iterative scheme: all crystals share the warp and stretch, sub-cluster on the density.
+### agent
+62 crystals, one shared displacement model, density clustered. The warp keeps the native directions but tracks cell; no ligand signature survives cell, and no density cluster beats a random split of the same sizes (F19, mixed_series.md).

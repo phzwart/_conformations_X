@@ -243,5 +243,18 @@
   "receipts": [
    "R28"
   ]
+ },
+ {
+  "id": "F19",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "With native, ligand and soaked crystals in one series, the shared warp keeps the native directions but grows four times and tracks cell axis c; ligand presence moves nothing in the protein part once c is removed, and the density does not sub-cluster by ligand, group or cell.",
+  "suggestion": "Give the series the cell before reading a ligand off the protein part, and make the ligand a term of its own rather than a density cluster. Hold out crystals, never reflections, and orthogonalise each cluster's components against the shared block.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R29"
+  ]
  }
 ]
