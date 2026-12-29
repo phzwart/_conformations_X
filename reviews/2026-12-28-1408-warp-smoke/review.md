@@ -16,3 +16,4 @@ A smoke run of the approach in the note on `review/2026-12-28-1315-internal-warp
 ## Feedback
 ### What carries over from the earlier fit
 The leading warps place the crystals as the earlier modes did, although frame, prior and basis are new.
+- [ ] `general` **Low-occupancy ligands.** The frozen series leaves the ligand as the strongest feature in eight of eight crystals (F17, `low_occupancy.md`).

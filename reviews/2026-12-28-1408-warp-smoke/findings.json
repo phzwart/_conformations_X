@@ -217,5 +217,18 @@
    "R25",
    "R26"
   ]
+ },
+ {
+  "id": "F17",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The frozen DMSO series explains eight low-occupancy ligand crystals well enough that the ligand is the strongest unexplained feature in each. Difference maps used earlier in this review were dominated by noise from reflections with small model amplitudes; Stein maps correct this.",
+  "suggestion": "Use Stein maps and the DMSO base level throughout, and add the eight crystals as the demonstration.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R27"
+  ]
  }
 ]
