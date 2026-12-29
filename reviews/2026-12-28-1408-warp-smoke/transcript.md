@@ -53,3 +53,14 @@ Wants gradient, Tweedie and Stein maps per crystal from the model we have, "and 
 Wants multidimensional scaling, UMAP or clustering of the 34 crystals to find "a natural partition", because "the harmonic expansion around a single mode might not be the best".
 ### agent
 Computed the maps, tested leakage of the common model error, and tested groups and curvature (F13, F14, crystal_maps.md).
+
+### 18:40 author
+Refit the 32, keep the basis fixed for the other two, "refine the expansion coefficients, but then also look at the difference maps", because "I'm really wondering what is different in those crystals".
+### 18:41 author
+Asks for the common denominator of the two and whether the unit cell parameters explain them.
+### on the call, before 18:44, author
+The storyline for the paper: four atoms first; restraints appear as motion and a joint analysis with the SVD makes motion identifiable; this holds because everything else is constant; real crystals add packing and other effects, and the maps soak them up; hence the deformation fields; Mac1 at 2.5 A as the demonstration, predicting left-out crystals and unseen data beyond that resolution.
+### 18:44 author
+"So I would like you to work this theory and these descriptions into the outline of the paper. And tie the story up."
+### agent
+Refitted the 32 and tested the two (F15, second_state.md). Rewrote the outline (round 15) outside the repository.

@@ -184,5 +184,20 @@
   "receipts": [
    "R17"
   ]
+ },
+ {
+  "id": "F15",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "P0102 and P0113 lie far out along the second shared field and hold extra density that none of the 32 shows, mostly in the contact between residues 3 to 5 and 105 to 107 of molecule A along c. Cell and scaling do not set them apart.",
+  "suggestion": "Show them as the test of the series, and ask for the soak and collection records.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R18",
+   "R19",
+   "R20"
+  ]
  }
 ]

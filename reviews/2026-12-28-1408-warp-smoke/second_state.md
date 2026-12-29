@@ -1,0 +1,49 @@
+# P0102 and P0113 against the series of the other 32
+
+28 December 2026. Asked by the author: refit the 32, "take those basis functions and the starting model", keep them fixed, "refine the expansion coefficients, but then also look at the difference maps", and find what the two crystals have in common.
+
+## Series of the 32
+
+- The movement and B fields are the same as before (overlap 1.00, 1.00, 0.96 for both). The second warp field shrinks from 0.062 to 0.040, and the second B field from 0.065 to 0.045.
+- Prediction of the 32 with movement and B is unchanged (0.0009, 16 of 32 better). With density it is slightly worse (-0.019, 8 of 32 better). Leaving the two out makes the series cleaner to read and does not make it predict better.
+
+## The two with everything frozen but their numbers
+
+| | P0102 | P0113 | 32, largest |
+|---|---|---|---|
+| Warp numbers 1 to 3, in spreads | -0.5, -4.8, 0.1 | 0.2, -4.2, -0.4 | 2.7 in field 2 |
+| B numbers 1 to 3, in spreads | -0.4, -4.6, 1.6 | -1.0, -4.1, 0.8 | 2.3 in field 2 |
+| Share explained to 2.5 Å, movement and B | 0.39 | 0.32 | median 0.22 |
+| Share explained, with density | 0.76 | 0.68 | median 0.46 |
+
+They lie far out along the second field, which the 32 already contain.
+
+## What remains
+
+Difference maps to 1.6 Å after movement and B are 1.58 and 1.28 times the median of the 32 (largest of the 32: 1.16) and agree with each other (r 0.51). With the density components the agreement falls to 0.18.
+
+Four peaks of the average map pass 5.3 sd, all positive, in fractions of a full water:
+
+| Site | P0102 | P0113 | Range of the 32 |
+|---|---|---|---|
+| Near O of Ser A80 | 0.19 | 0.15 | -0.03 to 0.05 |
+| 3.8 Å from CG of Gln A107, 4.1 Å from O of A3 | 0.16 | 0.15 | -0.03 to 0.06 |
+| Beside OE1 of Gln A107 | 0.14 | 0.15 | -0.06 to 0.05 |
+| Near A106, at HOH 509 | 0.16 | 0.11 | -0.07 to 0.04 |
+
+The last three lie in a lattice contact: residues 3 to 5 of molecule A against residues 105 to 107 of the next copy along c. Within 7 Å of the A107 peak there are 17 further positive features above 3.5 sd and 3 negative ones, on side-chain atoms (OD1 and CB of A105, OE1 of A107) and waters (318, 376, 397, 509). This fits a contact that is more ordered, or an extra species at low occupancy. The data do not decide.
+
+A flipped side chain does not explain the contact (best exchange for A3 to A5 and A105 to A107: 3.2, limit 4.1). Four side chains elsewhere do exchange: Asn A150 (6.1), Lys A163 (4.5), Asn B20 (4.4), His A119 (4.2).
+
+Signs of the components in the earlier files are arbitrary. In these two crystals the waters at A3 to A5 and A104 to A107 gain density.
+
+## What the two have in common
+
+- Ordinary: a, c, volume, Wilson B, solvent terms (all within 1.7 spreads, ranks 8 to 30 of 34).
+- Processing: same day, same programs, same wavelength for all 34. The files hold no plate, drop, soak or collection date.
+- Unusual: strong data (median I/sigma rank 1 and 3 of 34), the poorest fit to the common model in molecule A (0.055 Å, ranks 1 and 2), and a high R work in the deposited refinement (ranks 2 and 4 of 34).
+
+## Limits
+
+- The two were picked out by their maps to 1.6 Å, so their distance from the 32 is partly selected.
+- The 32 helped to build the common structure and the fields. Counts of unusual residues are therefore not quoted. The peak heights are large against the whole range of the 32.
