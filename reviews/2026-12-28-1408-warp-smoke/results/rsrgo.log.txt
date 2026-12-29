@@ -1,0 +1,19 @@
+   residual, crystal 0
+   residual, crystal 8
+   residual, crystal 16
+   residual, crystal 24
+   residual, crystal 32
+ensemble map sigma 0.0112; residues 280
+  0/280 A3 VAL  0s
+  25/280 A31 LYS  8s
+  50/280 A66 ASP  14s
+  75/280 A98 PRO  20s
+  100/280 A126 LEU  28s
+  125/280 A156 PHE  34s
+  150/280 B13 THR  39s
+  175/280 B42 TYR  47s
+  200/280 B77 VAL  54s
+  225/280 B108 LEU  61s
+  250/280 B139 SER  67s
+  275/280 B165 VAL  75s
+saved 1399 refined candidate states
