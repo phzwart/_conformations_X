@@ -453,5 +453,18 @@
    "R30"
   ],
   "open": "The appendix is still titled for the four-atom simulation and describes it; it needs rewriting to the urea setup. The abstract's sentence on simulations of an unchanging structure still holds as written, since the claim is unchanged."
+ },
+ {
+  "id": "F34",
+  "severity": "important",
+  "where": "main.tex Figure 1 caption and paragraph",
+  "quote": "Those two components are the restraint network itself",
+  "finding": "Figure 1 showed that refined models spread and that a test calls components, which leaves open where the spread comes from. Decomposing the refined coordinates answers it: the two components called span the restraint curvature's two soft directions at principal cosines 0.982 and 0.927, and that curvature separates those two from the rest by a factor of six in eigenvalue, which is why exactly two are called. With one mode planted the leading component matches it at 1.000 and the softest restraint mode at 0.001.",
+  "suggestion": "Both numbers added to the caption and the paragraph. The claim is stated for the two-component subspace, since single cosines carry it poorly: the leading component alone matches the softest restraint mode at 0.775 against a null 95th of 0.810.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R31"
+  ]
  }
 ]
