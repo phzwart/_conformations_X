@@ -309,11 +309,26 @@
   "quote": "",
   "finding": "The overlap now exists. Per-crystal deformation from the density-free four-level fit, mapped to Cartesian displacement through the 954-column basis, against the displacement of each crystal's own dimple-refined model brought into the reference frame by the same per-chain superposition the fit uses. Over the 34 natives and all 2542 atoms, the mean matched cosine for the warp part is 0.2813 against a derangement null of -0.0073 with sd 0.0320, z 9.0, p at or below 5e-5 at 20000 derangements. The median squared cosine is 0.088, so the shared warp accounts for about nine per cent of the variance of the independently refined displacements. Every warp level agrees: level0 cosine 0.2299 z 7.7, level1 0.1344 z 8.8, level2 0.1049 z 8.8, level3 0.0789 z 8.8. The slope of refined on predicted is 0.76 per crystal, range 0.33 to 0.98.",
   "suggestion": "Report the agreement for the warp fields and not for strain. The stretch columns give a matched cosine of 0.0317 against a null sd of 0.0503, z 0.6, that is no agreement, and the rigid columns give z -1.5 because the superposition removes them by construction. The wording in the author's own statement of the story, that the strain map overlaps with individually refined models, does not hold as measured. The honest claim is that the shared smooth deformation agrees, at every length scale from 20 A down to 7 A. Also report that no single crystal clears the cross-crystal maximum, so the claim is distributional and the permutation test on the mean is what carries it.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R25",
+   "R26"
+  ],
+  "open": "The dimple-refined models also supplied the per-chain rigid placement of the reference into each crystal, so the rigid frame is shared by construction; the warp comparison is unaffected, since nothing in the fit saw the refined internal coordinates. Refined models of different crystals resemble each other with median cosine -0.0242 but sd 0.3478 and maximum 0.8922, which is the Figure 1 effect at the level of pairs and the reason the test is on the mean rather than on individual crystals. The quoted p is the floor set by 20000 derangements."
+ },
+ {
+  "id": "F24",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The overlap is partial, and partial is what Figure 1 predicts. Restrained refinement spreads a model population along the soft modes of its restraint network whether or not anything moved, so an independently refined model carries that spread on top of whatever real displacement it has. Agreement with a restraint-independent field is therefore bounded well below one by construction. The amplitudes say the same thing: the per-crystal coordinate error is 0.030 A, from each refinement's own ESU on R_free and matching a Cruickshank DPI of 0.027 A, while the shared smooth field has an rms of 0.0092 A per atom and the refined displacements 0.0642 A. The predicted field is about a third of the coordinate error of the models it is being compared with.",
+  "suggestion": "State four things with the result. The smooth deformation is extracted under no stereochemical restraints, so the two routes share no prior and only the data is common to them. The fit uses data truncated at 2.5 A while these crystals diffract to 1.05 A, so this is a fraction of what is available. A partial overlap is the predicted outcome rather than a weak one, and Figure 1 is the reason. No individual model difference is interpretable, since the predicted displacement sits below the coordinate error; the agreement exists only across the 34. Say that a fuller analysis is to follow.",
   "status": "open",
   "commits": [],
   "receipts": [
-   "R25"
+   "R26"
   ],
-  "open": "The dimple-refined models also supplied the per-chain rigid placement of the reference into each crystal, so the rigid frame is shared by construction; the warp comparison is unaffected, since nothing in the fit saw the refined internal coordinates. Refined models of different crystals resemble each other with median cosine -0.0242 but sd 0.3478 and maximum 0.8922, which is the Figure 1 effect at the level of pairs and the reason the test is on the mean rather than on individual crystals. The quoted p is the floor set by 20000 derangements."
+  "open": "Repeating the fit against the full resolution range is the obvious next measurement and has not been done."
  }
 ]
