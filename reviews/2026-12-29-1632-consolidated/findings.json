@@ -663,5 +663,15 @@
   "status": "open",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F50",
+  "severity": "major",
+  "where": "main.tex, agreement paragraph; figures/fig3_refined_overlap.pdf",
+  "finding": "The agreement cosines, the derangement null and the per-level breakdown were the four-level displacement-only fit's, and Figure 3 with them, while the amplitude beside them had already been changed to the warp-plus-modifier fit. The paragraph described two models at once, and its 7 A level does not exist in the reported fit.",
+  "suggestion": "Recomputed against the same refined-model displacements, so only the model side changes. Matched mean cosine 0.2777, median 0.2960; permuted-pair median -0.0167; derangement null mean -0.0069, sd 0.0339, z 8.4 over 20000 derangements. Per component, with 4000 label permutations each: rigid -0.0041 (null sd 0.0029), strain +0.0309 (0.0496), 20 A +0.2313 (0.0320), 14 A +0.1321 (0.0157), 10 A +0.1010 (0.0123). Figure 3 redrawn with five groups. The conclusions are unchanged: every length scale carries part of the agreement, and rigid motion and strain carry none.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
