@@ -401,5 +401,18 @@
    "R28"
   ],
   "note": "Its change to main.tex was written in the same pass as F28 and went in with commit af2dcae, so this finding has no commit of its own. Recorded here rather than rewriting pushed history."
+ },
+ {
+  "id": "F30",
+  "severity": "important",
+  "where": "main.tex Results, Appendix: Layered held-out gains",
+  "quote": "Each layer of the deformation is held out the same way.",
+  "finding": "Crystal holdout was reported only for the rank of the component model, K=3 against K=8. The layered deformation was scored the same way over six folds and left out of the paper, including its control: four fields drawn at random to the same dimension as the smooth fields. Figures 3 and 4 both rest on the smooth fields being real, and the random-field control is the argument that they buy likelihood by their direction rather than by their number.",
+  "suggestion": "One sentence added to Results pointing at a new appendix, and the appendix added with a table. Scale and B 1.9013; rigid 1.9515, +0.0501, 34/34; strain 1.9744, +0.0229, 33/34; the four smooth fields 1.9899, 1.9982, 2.0016, 2.0034 at +0.0155, +0.0083, +0.0034, +0.0018 improving 34, 32, 32 and 31 of 34. The four fields together are worth +0.0291 over strain, median +0.0273, range +0.0054 to +0.0630, in 34 of 34 crystals, while four random fields of the same dimension give -0.0002 and improve 10 of 34, and two random fields -0.0001 and 10 of 34.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R29"
+  ]
  }
 ]
