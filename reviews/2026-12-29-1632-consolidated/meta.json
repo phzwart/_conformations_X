@@ -27,7 +27,7 @@
   },
   {
    "started": "2026-12-30T09:56:37Z",
-   "ended": null,
+   "ended": "2026-12-30T10:12:00Z",
    "agent": "claude-opus via Claude chat",
    "topic": "Figure 1 rebuilt on p-values; warp-field whitening; map-gradient estimator"
   }
