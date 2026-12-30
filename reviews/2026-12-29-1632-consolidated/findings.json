@@ -425,5 +425,19 @@
   "status": "addressed",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F32",
+  "severity": "important",
+  "where": "main.tex Method",
+  "quote": "Movement enters as a displacement field on the reference model rather than as free coordinates.",
+  "finding": "The Method defined only the low-rank component model, a reference structure factor plus complex components with per-crystal coefficients. Rigid motion, strain, the four smooth fields and their length scales are used throughout the Results and in two figures and an appendix, and were never defined, so those results could not be read on the paper's own terms.",
+  "suggestion": "A Deformation paragraph added after the series model: the per-crystal displacement expanded in a basis of rigid motion and linear strain per copy and smooth fields at four length scales, 20, 14.1, 10 and 7.1 A, seeded on a Sobol sequence and orthogonalised against rigid motion, strain and the coarser scales; structure factors and derivatives of the displaced model from a fast Fourier transform; per-crystal coefficients with a shared-variance normal prior and fields common to the series. The Validation controls now name the random-field comparison and point at the layered appendix.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R29"
+  ],
+  "open": "One structural choice was made and should be checked: the text says the displaced model supplies the per-crystal reference and the low-rank components are carried separately, so deformation sits alongside the component model rather than replacing it. Table 1 and Figure 2 report the component model while Figures 3 and 4 report the deformation fitted without density, which is what that sentence describes."
  }
 ]
