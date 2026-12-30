@@ -631,5 +631,16 @@
    "R40",
    "R41"
   ]
+ },
+ {
+  "id": "F47",
+  "severity": "minor",
+  "where": "main.tex, method",
+  "quote": "\\textbf{Series model.} For crystal $n$ and reflection $\\vh$ the model structure factor is",
+  "finding": "The method opened in reciprocal space with components whose origin appeared only a paragraph later, which made the displacement field read as a second mechanism bolted onto the series rather than as the thing the series is.",
+  "suggestion": "Open on the perturbation series in model coordinates, state that the coefficients are confined to a few shared directions, then carry the whole construction to reciprocal space, where the components fall out as the structure-factor images of those directions. The set hierarchy moves to the introduction, where it belongs with the framing.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
