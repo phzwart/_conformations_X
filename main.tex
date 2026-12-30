@@ -74,6 +74,8 @@ Existing multi-dataset methods work with maps. PanDDA \citep{pearce2017} estimat
 \section{Method}
 \label{sec:method}
 
+\textbf{What is estimated.} Physics admits a wide set of conformations for a protein, bounded by chemistry and energy. A crystal realises a narrower one: crystallisation, cooling and the lattice select from what physics allows, and the measured intensities report a population average over that selection. Inference then widens the set again, since diffraction data determine only part of a model and every conformation reachable along the null space fits the same observations, so what is compatible with one dataset exceeds what the crystal holds. An isomorphous series narrows the target once more, because its crystals differ by a perturbation rather than by chemistry, leaving a small set of shared displacements to be described in place of the conformational freedom of the molecule. The model below estimates that small set, and pools the crystals so that the null space of the joint problem is smaller than the null space of any one of them.
+
 \textbf{Series model.} For crystal $n$ and reflection $\vh$ the model structure factor is
 $$
 F^{\mathrm{c}}_n(\vh) = F_0(\vh) + \sum_{k=1}^{K} a_{nk}\, U_k(\vh), \qquad \va_n \sim \mathcal{N}(\mathbf{0}, \mPsi),

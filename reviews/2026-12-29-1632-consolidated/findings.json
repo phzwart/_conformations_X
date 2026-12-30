@@ -580,5 +580,16 @@
    "R38",
    "R39"
   ]
+ },
+ {
+  "id": "F43",
+  "severity": "minor",
+  "where": "main.tex:77",
+  "quote": "",
+  "finding": "The Method opened on the series model without saying what the model is for. The quantity being estimated is a set, and which set it is changes through the argument: physics admits a wide set of conformations, a crystal realises a narrower one, incomplete data widen it again along the null space, and an isomorphous series narrows it to a few shared displacements.",
+  "suggestion": "Open the Method with that hierarchy, so the null space appears as the widening of a set rather than only as a matrix, and so pooling the crystals is read as shrinking the joint null space.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
