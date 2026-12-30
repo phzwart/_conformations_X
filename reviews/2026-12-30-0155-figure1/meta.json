@@ -1,6 +1,0 @@
-{"paper_id": "3df5eb411e41b485e8cccb966461473ccf7338ea", "review": "2026-12-30-0155-figure1",
-  "branch": "review/2026-12-30-0155-figure1",
-  "base_commit": "5646353d633d3f661421f3fce2c901a56b75af35",
-  "base_note": "AGENTS.md asks for origin/main. origin/main is 35 commits behind the live paper, whose text sits on review/2026-12-29-1632-consolidated; branching from main would give a main.tex without the current Figure 1 or Methods. This review therefore starts from that branch's head. Rebase onto main once the consolidated branch is merged.",
-  "agent": "claude-opus via Claude chat", "author": "Peter Zwart",
-  "started": "2026-12-30T09:56:37Z", "ended": null, "compiled": null}

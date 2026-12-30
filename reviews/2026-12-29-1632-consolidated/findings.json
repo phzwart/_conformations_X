@@ -466,5 +466,79 @@
   "receipts": [
    "R31"
   ]
+ },
+ {
+  "id": "F35",
+  "severity": "major",
+  "where": "main.tex:55",
+  "quote": "Where nothing moves, the two components called span the restraint network's two soft directions at principal cosines \\chk{0.982} and \\chk{0.927}; with the mode planted, the leading component matches it at \\chk{1.000}.",
+  "finding": "Figure 1 reported counts of called components and principal cosines against the restraint modes. Counts hide how far the leading share sits from its null, and the figure gave the reader no probability to judge. The arms were also not comparable panel by panel, since the map half showed a true and a recovered map rather than the two arms.",
+  "suggestion": "Rebuild the figure as four panels on one simulation: setup, individually refined structures, difference maps, warp field, each data panel carrying both arms on one molecule scale, labelled with a Monte-Carlo p-value for the leading share.",
+  "status": "edited",
+  "commits": [
+   "be6f5c7"
+  ],
+  "receipts": [
+   "R32",
+   "R33"
+  ]
+ },
+ {
+  "id": "F36",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Individually refined structures are significant at the floor of the test in both arms, p below 0.0002 with 5000 simulations, and the two leading directions agree with each other at cosine 0.999 while standing at cosine 0.01 or below from the motion that was planted. The restrained refinement returns the same confident answer whether or not a motion is present, and it is the wrong answer both times.",
+  "suggestion": "State this as the figure's result. It is a stronger claim than the previous one, which held only that the spread followed the soft modes.",
+  "status": "edited",
+  "commits": [
+   "be6f5c7"
+  ],
+  "receipts": [
+   "R32",
+   "R33"
+  ]
+ },
+ {
+  "id": "F37",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The isotropic null is wrong for the warp field's raw coefficients. Their covariance is the inverse of the fit's own normal matrix, whose eigenvalues span a factor of about three, so the leading direction of a noise-only ensemble reproduces the softest eigenvector of that matrix at cosine 0.996 and the test calls components that are not there. Whitening by the square root of that normal matrix makes the null exact: the whitened shares come out flat at 0.216, 0.205 and 0.200 against thresholds of 0.2202, 0.2114 and 0.2036, and nothing is called.",
+  "suggestion": "Whiten the coefficients by the fit covariance before any component test, and say so in the appendix. The same correction has not been applied to the 954-column Mac1 fit, whose conditioning is far worse, so its reported components are untested on this point.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R34",
+   "R37"
+  ]
+ },
+ {
+  "id": "F38",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "The displacement read from the difference map, by its gradient against the curvature of the reference density, recovers the planted motion at cosine 0.973, and the warp field recovers it at 0.998. The two estimators share no machinery and agree with each other at 0.960. In the arm where nothing moved the map estimator gives 0.030.",
+  "suggestion": "Use the agreement as an internal check in the text. Two independent routes to the same direction is stronger evidence than either alone.",
+  "status": "edited",
+  "commits": [
+   "be6f5c7"
+  ],
+  "receipts": [
+   "R35"
+  ]
+ },
+ {
+  "id": "F39",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "A Fourier phase-sign error was found in the scratch toy module used in this session, which inverted every real-space map it drew through the origin. The repository's own synth_maps is correct: on a single atom it peaks at the atom, and it reproduces the plain inverse transform to 1.7e-13.",
+  "suggestion": "No paper change. Recorded so that the inverted exploratory figures from this session are not mistaken for results.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R36"
+  ]
  }
 ]

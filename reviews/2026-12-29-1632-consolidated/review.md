@@ -4,6 +4,11 @@ Eight review branches were opened over three days as the multi-crystal series wa
 
 ## Action items
 
+- [ ] `general` **Whiten the Mac1 coefficients by the fit covariance before any component is reported.** The isotropic null is wrong for an unwhitened fit: on the toy it calls two components in a noise-only arm, and the leading one reproduces the softest eigenvector of the fit's own normal matrix at cosine 0.996. The 954-column fit has far worse conditioning and has never been tested on this point (F37).
+- [x] `main.tex:55` **Rebuild Figure 1 on p-values, with both arms in every panel.** Four panels from one simulation; the counts and principal cosines become Monte-Carlo p-values. Commit be6f5c7 (F35).
+- [ ] `general` **State the figure's result as the stronger claim.** Restrained refinement is significant in both arms, its two leading directions agreeing with each other at cosine 0.999 and standing at 0.01 or below from the planted motion, so it returns the same wrong answer whether or not a motion is present (F36).
+- [ ] `general` **Add the whitening to the appendix as part of the component test.** (F37)
+- [ ] `general` **Use the agreement of the two independent estimators as an internal check.** The map gradient and the warp field recover the planted motion at cosine 0.973 and 0.998 and agree with each other at 0.960, sharing no machinery (F38).
 - [ ] `general` **Put the interpretable residual maps in the paper: three pocket side chains in a double conformation, matched to named library rotamers.** Ile131, Phe132 and Phe156 each show density leaving a modelled atom and appearing where a library rotamer would place one, within 0.5 to 0.9 A, in a crystal whose deposited model carries no alternates (F15).
 - [ ] `general` **State that the shared components do not explain those features.** They take 18.3 per cent of the map's power and a tenth to a third of each lobe, and the lobes sharpen when the background is removed, so collective deformation and crystal-specific conformational change separate cleanly (F16).
 - [ ] `general` **Run the native null for the rotamer coincidence before either of the above goes in.** Three matches under 1 A out of fourteen positive peaks has no reference until the identical test is applied to a crystal where there should be nothing (F15).
@@ -61,3 +66,25 @@ Two things stand between this and a figure. The rotamer coincidence has no null,
 The ligand work stands as a pilot that confirms the absence of sensitivity: one crystal of eight is detected, and it is the one with the highest occupancy. The local version of that test, scoring residual density at each ligand's known site rather than its total power, has not been run and is the version that could work. The flip criterion remains uncalibrated. The rotation of the significant map components toward spatial sparsity, which F6 calls for, has not been run, and until it is, nothing should be concluded from the components' lack of localisation. The native null for the rotamer coincidence and the windowed local mean and spread are both unrun and both gate F15.
 
 The paper compiled: `latexmk -pdf -g main.tex`, 11 pages, no undefined citations or references. The only paper change on this branch is F18, two sentences of prior art in the related-work paragraph and one bibliography entry.
+
+### Figure 1 rebuilt on p-values (30 December, 01:55)
+
+The figure now runs setup, individually refined structures, difference maps, warp field, with both arms in
+every data panel and one molecule scale across the row. Counts of called components are replaced by
+Monte-Carlo p-values for the leading share, 5000 simulations each.
+
+The result is sharper than the one it replaces. Restrained refinement reaches the floor of the test in both
+arms, and its two leading directions agree with each other at cosine 0.999 while standing at cosine 0.01 or
+below from the motion that was planted. The earlier reading, that the spread follows the soft modes of the
+restraint network, understated this: the refinement does not merely scatter along soft directions, it returns
+one confident direction that is the same in both arms and is not the motion.
+
+Two corrections came out of the session. The isotropic null is wrong for an unwhitened warp fit, since the
+coefficient covariance is the inverse of the fit's normal matrix; whitening by that matrix makes the null
+exact and removes the spurious call. And a Fourier phase-sign error in the scratch toy module inverted every
+map it drew through the origin, which cost an hour and a wrong intermediate claim. The repository's own
+synthesis is correct, so no published figure is affected.
+
+The displacement can also be read straight off the difference map, by its gradient against the curvature of
+the reference density. That estimator recovers the planted motion at cosine 0.973 and agrees with the warp
+field at 0.960, which gives the figure an internal check that costs nothing.
