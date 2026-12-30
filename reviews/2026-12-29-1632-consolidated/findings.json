@@ -359,5 +359,17 @@
    "R26"
   ],
   "open": "Strain is left out of the paragraph on purpose: it shows no agreement and the six strain columns give the test little power, so an absence claim there would be unsupported either way. The paper's other results use a different resolution cut, so the 2.5 A truncation is stated in the paragraph."
+ },
+ {
+  "id": "F27",
+  "severity": "note",
+  "where": "main.tex:133",
+  "quote": "That fit is truncated at \\chk{2.5}\\,\\AA",
+  "finding": "The 2.5 A cut was written as an apology. The author's reason is that it was a shortcut and a way to hold the higher-resolution data out of the fit so that prediction into it can be tested.",
+  "suggestion": "Say what the truncation is for. The sentence now reads that the fit is truncated at 2.5 A, which keeps it cheap and holds the data beyond that limit out of the model, with no claim about prediction into it.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [],
+  "open": "Prediction into the held-out resolution range has not been measured. Scoring the fit's predictive likelihood on reflections between 2.5 A and the 1.05 A limit, against a scale-and-B-only baseline, is the test the truncation was set up for; the derivative columns exist only at 2.5 A, so the columns have to be rebuilt at the target resolution first, which is the cost."
  }
 ]
