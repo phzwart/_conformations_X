@@ -394,9 +394,12 @@
   "finding": "The abstract ended on what the method outlines and left the Mac1 numbers as a placeholder, so the note made no claim a reader could weigh.",
   "suggestion": "The placeholder replaced by the two headline results, agreement at 8.9 null standard deviations and 0.0045 nats of prediction past the fit resolution in 26 of 34 crystals, followed by the point of the piece: movement estimated this way comes with nulls and error bars, and gives dynamical models something to be scored against. One sentence added to the Discussion limits saying that a field transferring outside its own resolution range describes movement rather than one structure.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "af2dcae"
+  ],
   "receipts": [
    "R28"
-  ]
+  ],
+  "note": "Its change to main.tex was written in the same pass as F28 and went in with commit af2dcae, so this finding has no commit of its own. Recorded here rather than rewriting pushed history."
  }
 ]
