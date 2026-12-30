@@ -711,9 +711,21 @@
   "severity": "minor",
   "where": "scoring of the current fit",
   "finding": "The current fit scores randomised modifier fields and randomised density components, but no randomised displacement fields. The claim that the displacement fields beat random rests on the earlier displacement-only fit's control.",
-  "suggestion": "Run a randomised-displacement control on this fit, as the earlier code did with its 'warp, random shared' stage. Marked in the text with a todo meanwhile, so the gap is visible rather than covered by the old fit's number.",
-  "status": "open",
+  "suggestion": "Run done (warprand.py, scores the saved folds without refitting). Against the validated baseline: fitted displacement fields +0.0199 over strain in 34/34; randomised fields of the same size and per-level variance -0.0001, improving 14/34; fitted over random +0.0200 in 34/34, smallest +0.0033, largest +0.0478. The randomised figure now matches the earlier fit's control (-0.0002, 10/34), which is the consistency check. Todo removed.",
+  "status": "closed",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F55",
+  "severity": "minor",
+  "where": "my own control script, not the paper",
+  "finding": "The control script first reported the fitted fields as +0.0211 over strain where the table says +0.0199. The scoring was shown to be deterministic (five repeats identical, no order dependence), so one source had to be wrong. bf.log agrees with the stored fold scores in 34 of 34, and with my recomputation in only 21, so the error was in my script's baseline stage, for 13 crystals. The fitted warp 3 stage reproduced the stored value to 1.22e-14 in all 34, so the kw>0 path was sound and the fitted-over-random comparison was never affected.",
+  "suggestion": "Report the control against the stored, log-validated baseline rather than the script's own. Keep the run log as the arbiter: it is the only record of what the original scoring actually computed, and it settled this in one comparison. The cause in the script's kw=0 branch is unresolved and worth finding before that script is reused.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "warprand.py"
+  ]
  }
 ]
