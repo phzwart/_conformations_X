@@ -243,5 +243,19 @@
   "receipts": [
    "R22"
   ]
+ },
+ {
+  "id": "F19",
+  "severity": "note",
+  "where": "main.tex:72",
+  "quote": "The low-rank likelihood models the second moment across crystals at the level of intensities.",
+  "finding": "The comparison with Careless stopped at the coupling and left out the parameterisation, which is where the structural difference sits. Careless carries amplitudes as free parameters per dataset, so it needs a surrogate posterior on each with positivity enforced; the truncated normal chosen has finite density at the origin where an acentric posterior vanishes, and the reverse Kullback-Leibler objective of an ELBO is mode-seeking, so the fitted widths narrow. Both act on the weak reflections the double-Wilson prior exists to support, and the prior variance scales as 1 - r^2 with r selected on ligand peak height, so the two choices push the same way. The paper also stated the error-model freedom only in the likelihood section, where it does no comparative work.",
+  "suggestion": "Four sentences added after the second-moment sentence: amplitudes as free parameters call for a surrogate and a positivity device; the truncated normal and the reverse-KL objective both bear on weak reflections; under the low-rank likelihood amplitudes follow from the model and the basis, so positivity and the surrogate family fall away; the fits use normal errors and the quadrature admits Student-t or any other error model at the same cost. The F18 sentences were also moved below the first-moment pair, since placing them above made 'These methods' read as including Careless.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R23"
+  ],
+  "open": "Whether Careless treats centric and acentric reflections with separate surrogate families is not established; the centric posterior has a different shape at the origin. The compounding of under-coverage with peak-height selection of r is an argument, not a measurement, and is left out of the paper."
  }
 ]
