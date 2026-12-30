@@ -60,4 +60,4 @@ Two things stand between this and a figure. The rotamer coincidence has no null,
 
 The ligand work stands as a pilot that confirms the absence of sensitivity: one crystal of eight is detected, and it is the one with the highest occupancy. The local version of that test, scoring residual density at each ligand's known site rather than its total power, has not been run and is the version that could work. The flip criterion remains uncalibrated. The rotation of the significant map components toward spatial sparsity, which F6 calls for, has not been run, and until it is, nothing should be concluded from the components' lack of localisation. The native null for the rotamer coincidence and the windowed local mean and spread are both unrun and both gate F15.
 
-The paper compiled: not compiled. No paper source was changed on this branch, so nothing was built.
+The paper compiled: `latexmk -pdf -g main.tex`, 10 pages, no undefined citations. The only paper change on this branch is F18, two sentences of prior art in the related-work paragraph and one bibliography entry.
