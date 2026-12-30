@@ -295,8 +295,25 @@
   "quote": "",
   "finding": "The intended spine of the paper is that strain and warp extracted from the median structure relate to known motions, that the same motions are recoverable by individual refinement, and that the two overlap at some stated percentage, which licenses the claim that at least that part is real. The overlap figure does not exist. Nothing computed in this session measures it: the torsional share (0.72 to 0.82 against a null of 0.2017) measures how much of the warp lies in the torsional subspace, and the 91 per cent figure is warp field 1 against measured lattice strain. Neither compares the shared-basis deformation with the displacements of independently refined models.",
   "suggestion": "Compute it. Per-crystal deformation from the shared-basis fit against the median structure, per-crystal displacement from the independently refined model of the same crystal, overlap in displacement space as a cosine or a variance-explained share, reported per crystal and as a distribution. Refinement results for the individual datasets are available. The reference distribution is required: Figure 1 establishes that the spread of restrained refined models follows the restraint network, so an overlap means nothing until the same statistic is computed for a pair of restrained refinements that share no real signal. The argument is stronger than a bare overlap, because the two routes carry different regularisers, stereochemical restraints against a smooth field, so agreement across them is evidence about the data rather than about either prior. That should be stated as the reason the overlap validates.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R25"
+  ],
+  "open": "The claim holds for the smooth warp fields and fails for strain. Stated as strain it would be wrong."
+ },
+ {
+  "id": "F23",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The overlap now exists. Per-crystal deformation from the density-free four-level fit, mapped to Cartesian displacement through the 954-column basis, against the displacement of each crystal's own dimple-refined model brought into the reference frame by the same per-chain superposition the fit uses. Over the 34 natives and all 2542 atoms, the mean matched cosine for the warp part is 0.2813 against a derangement null of -0.0073 with sd 0.0320, z 9.0, p at or below 5e-5 at 20000 derangements. The median squared cosine is 0.088, so the shared warp accounts for about nine per cent of the variance of the independently refined displacements. Every warp level agrees: level0 cosine 0.2299 z 7.7, level1 0.1344 z 8.8, level2 0.1049 z 8.8, level3 0.0789 z 8.8. The slope of refined on predicted is 0.76 per crystal, range 0.33 to 0.98.",
+  "suggestion": "Report the agreement for the warp fields and not for strain. The stretch columns give a matched cosine of 0.0317 against a null sd of 0.0503, z 0.6, that is no agreement, and the rigid columns give z -1.5 because the superposition removes them by construction. The wording in the author's own statement of the story, that the strain map overlaps with individually refined models, does not hold as measured. The honest claim is that the shared smooth deformation agrees, at every length scale from 20 A down to 7 A. Also report that no single crystal clears the cross-crystal maximum, so the claim is distributional and the permutation test on the mean is what carries it.",
   "status": "open",
   "commits": [],
-  "receipts": []
+  "receipts": [
+   "R25"
+  ],
+  "open": "The dimple-refined models also supplied the per-chain rigid placement of the reference into each crystal, so the rigid frame is shared by construction; the warp comparison is unaffected, since nothing in the fit saw the refined internal coordinates. Refined models of different crystals resemble each other with median cosine -0.0242 but sd 0.3478 and maximum 0.8922, which is the Figure 1 effect at the level of pairs and the reason the test is on the mean rather than on individual crystals. The quoted p is the floor set by 20000 derangements."
  }
 ]
