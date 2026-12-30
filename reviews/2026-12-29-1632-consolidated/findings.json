@@ -330,5 +330,19 @@
    "R26"
   ],
   "open": "Repeating the fit against the full resolution range is the obvious next measurement and has not been done."
+ },
+ {
+  "id": "F25",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The spectrum of the refined difference coordinates is concentrated the way Figure 1's simulation predicts. Across 34 crystals and 7626 coordinates the leading three components hold 0.69 of the variance against 0.10 for isotropic noise of the same shape and total variance, the participation ratio is 5.8 of a possible 33, and five components stand above the isotropic 95th percentile. Concentration alone separates nothing, since real collective motion concentrates too. The projection onto the restraint-free field does separate: components 1 to 5 place 0.076 to 0.193 of their length inside that field's 4-dimensional span, 59 to 158 times a random-subspace null of about 0.0012, and from component 6 the ratio falls to 13 and below. Variance-weighted, the field accounts for 0.1096 of the refined spread, the same number as its least-squares R squared on that span.",
+  "suggestion": "Report that the leading coordinate components are not manufactured by the restraint network, because each of the five carries intensity support far above chance, and that each is still a blend: roughly one part in six of the leading component lies in a direction the intensities confirm. Do not attribute the remaining 0.89 to restraints. The fitted field has rank 4 across these crystals by construction, so 0.1096 is a floor on the real motion and not a ceiling, and the comparison cannot see any real motion outside four directions.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R27"
+  ],
+  "open": "The experiment that would separate restraint artefact from unmodelled real motion is to refine each crystal twice against disjoint halves of its reflections, holding the restraint library fixed, and ask which coordinate components survive a change of data. Raising the rank of the fitted field and repeating at full resolution are the two cheaper steps before it."
  }
 ]
