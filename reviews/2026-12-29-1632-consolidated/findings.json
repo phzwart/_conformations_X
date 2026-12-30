@@ -414,5 +414,16 @@
   "receipts": [
    "R29"
   ]
+ },
+ {
+  "id": "F31",
+  "severity": "note",
+  "where": ".gitignore, main.pdf",
+  "quote": "*.pdf",
+  "finding": "The repository ignores built PDFs, keeping only figures/*.pdf. The author asked for the compiled paper on the branch.",
+  "suggestion": "main.pdf added with a forced add for this build. The ignore rule is left in place, so later builds are not picked up unless forced again, and the file rides into main if the branch is merged.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": []
  }
 ]
