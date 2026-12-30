@@ -257,5 +257,19 @@
    "R23"
   ],
   "open": "Whether Careless treats centric and acentric reflections with separate surrogate families is not established; the centric posterior has a different shape at the origin. The compounding of under-coverage with peak-height selection of r is an argument, not a measurement, and is left out of the paper."
+ },
+ {
+  "id": "F20",
+  "severity": "note",
+  "where": "main.tex:70",
+  "quote": "removes the need for French--Wilson amplitude estimates",
+  "finding": "The clause named the French-Wilson step as unnecessary under an intensity likelihood and stopped there, leaving the consequence unstated. Amplitude estimation applies the Wilson prior at full strength as the location of the estimate, and the sigma_A refinement target then applies the same expected intensity again as its variance, scaled by 1 - sigma_A^2. The shrinkage is strongest where the observation is weak relative to its error, which is where the modelled amplitude is small, so an inflated observation reads as unmodelled scattering and pulls sigma_A and D down. Shrinkage strength tracks I/sigma and therefore resolution, so the distortion is a tilt in the sigma_A profile against resolution rather than a constant offset, and that profile sets the map coefficients.",
+  "suggestion": "Three sentences added after the French-Wilson clause, with the accounting stated as a ratio: a model accounting for three quarters of the scattering carries prior weight 1.25 times the expected intensity against the 0.25 that is genuinely unknown, and the ratio grows as the model improves. Placed at main.tex:70 rather than in the related-work paragraph, which had taken three additions already.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R24"
+  ],
+  "open": "The resolution tilt is reasoning from the form of the shrinkage, not a measurement, and is left out of the paper. Measuring it would mean refining one dataset from French-Wilson amplitudes and from the intensity likelihood and comparing the sigma_A profiles."
  }
 ]
