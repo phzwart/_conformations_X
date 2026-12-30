@@ -642,5 +642,16 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F48",
+  "severity": "minor",
+  "where": "main.tex, method and limitations",
+  "quote": "through per-crystal scale, bulk solvent and a resolution-dependent $\\sigma_A$",
+  "finding": "The per-crystal nuisance list omitted the B modifier, which the code fits per crystal and per resolution shell alongside the scale. A reader comparing the text with the implementation would find an unlisted parameter, and the limitations paragraph credited the absorption of unit-cell variation to scale and sigma_A alone.",
+  "suggestion": "List the B modifier with the scale in both places, and say that each is carried per resolution shell.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
