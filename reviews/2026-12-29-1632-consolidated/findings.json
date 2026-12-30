@@ -540,5 +540,16 @@
   "receipts": [
    "R36"
   ]
+ },
+ {
+  "id": "F40",
+  "severity": "minor",
+  "where": "main.tex:48",
+  "quote": "Interpreting a crystal series through its refined models requires care.",
+  "finding": "The introduction carried the three beats a reader needs, why the series is worth having, why reading motion out of it is hard, and what the paper does, but spread them over five paragraphs, and two of those opened on current practice rather than on a need.",
+  "suggestion": "Name the quantity of interest and the difficulty at the end of the opportunity paragraph, and reopen both difficulty paragraphs on a need. The abstract was replaced with a statement of the mission in the same session.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
