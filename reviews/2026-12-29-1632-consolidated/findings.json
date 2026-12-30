@@ -439,5 +439,19 @@
    "R29"
   ],
   "open": "One structural choice was made and should be checked: the text says the displaced model supplies the per-crystal reference and the low-rank components are carried separately, so deformation sits alongside the component model rather than replacing it. Table 1 and Figure 2 report the component model while Figures 3 and 4 report the deformation fitted without density, which is what that sentence describes."
+ },
+ {
+  "id": "F33",
+  "severity": "important",
+  "where": "main.tex Figure 1 and its paragraph",
+  "quote": "Urea in two dimensions, 200 datasets that differ by measurement noise",
+  "finding": "Figure 1 rested on four point atoms on a square. That lattice is degenerate: 12 of its 30 reflections are systematically absent and the leading component's top three reflections hold 0.860 of its power, against 0.306 for urea. The figure carrying the paper's opening claim should not rest on a case whose geometry does the work.",
+  "suggestion": "Rebuilt on urea heavy atoms in two dimensions, at a generic orientation in an oblique cell so no symmetry is shared with the lattice, with one internal mode planted rather than two. Each dataset is refined on its own against intensities and distance restraints, bonds at 0.02 A and one-three distances at 0.04 A, and the same datasets are read as intensity residuals against the fixed reference. Where nothing moves, the refined models call two components in 20 of 20 replicates and the maps call none in 20 of 20. With one mode of 0.060 A rms planted, both call one in 20 of 20, the maps holding 0.95 of their variance there.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R30"
+  ],
+  "open": "The appendix is still titled for the four-atom simulation and describes it; it needs rewriting to the urea setup. The abstract's sentence on simulations of an unchanging structure still holds as written, since the claim is unchanged."
  }
 ]
