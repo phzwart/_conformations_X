@@ -602,5 +602,20 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F45",
+  "severity": "major",
+  "where": "main.tex:83",
+  "quote": "where the basis holds a rigid motion and a linear strain for each copy in the asymmetric unit, and warp fields at four length scales",
+  "finding": "The deformation paragraph did not match the code. It put rigid motion and strain in the basis that carries the series, when the fit uses the 930 warp columns and drops all 24 rigid and strain columns; it never said the basis functions are Gaussian kernels whitened by the kernel matrix of their centres, nor that centres are Sobol points kept within 3 A of an atom, nor that their number grows as the cube of the inverse scale; and it never said how the field reaches the atoms, which is that columns are carried on atomic coordinates and each atom moves by the field at its own position. It also claimed movement and the low-rank components were carried separately, when the components are the low-rank directions of the deformation itself.",
+  "suggestion": "Rewrite from the code. Four levels are now the model, so the amplitude and every ratio against the refined models change with it.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R40",
+   "R41",
+   "R42"
+  ]
  }
 ]
