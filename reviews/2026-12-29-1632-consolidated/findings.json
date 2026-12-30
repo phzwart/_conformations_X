@@ -371,5 +371,32 @@
   "commits": [],
   "receipts": [],
   "open": "Prediction into the held-out resolution range has not been measured. Scoring the fit's predictive likelihood on reflections between 2.5 A and the 1.05 A limit, against a scale-and-B-only baseline, is the test the truncation was set up for; the derivative columns exist only at 2.5 A, so the columns have to be rebuilt at the target resolution first, which is the cost."
+ },
+ {
+  "id": "F28",
+  "severity": "note",
+  "where": "main.tex Results, Figure 4",
+  "quote": "A deformation estimated from intensities admits a sharper test than agreement with models",
+  "finding": "Agreement with refined models shows the deformation is real; it does not show the fields carry information outside the data that produced them. Holding the coefficients at their 2.5 A values and scoring reflections between 2.5 and 1.5 A, which the fit never saw, supplies that test and it passes in the shells adjacent to the limit.",
+  "suggestion": "Figure 4 and one Results paragraph added. The smooth field gains 0.0045 nats per reflection in the shell next to the fit limit and improves 26 of 34 crystals; a permuted field costs 0.0006 to 0.0009 nats at every resolution; the gain falls to 0.0020 nats in the next shell and meets the permuted level by 2.0 A, bounded by the 7.07 A length scale of the finest field. Rigid motion and strain are worth 0.0067 nats in the first shell and cost 0.0021 by 1.5 A, where 5 of 34 improve.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R28"
+  ],
+  "open": "This is the frozen-coefficient version. Refitting coefficients at the new resolution under a work/test/calibrate/audit split is the stronger test and would separate a band-limit explanation of the decay from an amplitude one; the 1.5 A derivative columns for it are being built. Random reflection splits leak through the real-space model, so only the matched-against-permuted contrast is safe to read; the absolute gain against no field is not."
+ },
+ {
+  "id": "F29",
+  "severity": "note",
+  "where": "main.tex abstract, Discussion",
+  "quote": "Movement described this way carries the null distributions and error bars that statistical practice expects",
+  "finding": "The abstract ended on what the method outlines and left the Mac1 numbers as a placeholder, so the note made no claim a reader could weigh.",
+  "suggestion": "The placeholder replaced by the two headline results, agreement at 8.9 null standard deviations and 0.0045 nats of prediction past the fit resolution in 26 of 34 crystals, followed by the point of the piece: movement estimated this way comes with nulls and error bars, and gives dynamical models something to be scored against. One sentence added to the Discussion limits saying that a field transferring outside its own resolution range describes movement rather than one structure.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R28"
+  ]
  }
 ]
