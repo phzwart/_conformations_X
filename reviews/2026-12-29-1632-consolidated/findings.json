@@ -344,5 +344,20 @@
    "R27"
   ],
   "open": "The experiment that would separate restraint artefact from unmodelled real motion is to refine each crystal twice against disjoint halves of its reflections, holding the restraint library fixed, and ask which coordinate components survive a change of data. Raising the rank of the fitted field and repeating at full resolution are the two cheaper steps before it."
+ },
+ {
+  "id": "F26",
+  "severity": "note",
+  "where": "main.tex:125, main.tex:138",
+  "quote": "Because each map comes from intensities alone, a region of high series variance with low refined $B$ factors indicates variation that per-crystal refinement absorbed elsewhere.",
+  "finding": "The Results section carried no validation of the fitted deformation against anything outside the fit. The measurement in F23 supplies one, and the restraint decomposition in F25 does not belong in a workshop paper: it opens a question the paper cannot answer at rank 4 and 2.5 A, and the experiment that would answer it is a refinement of every crystal against split halves of its reflections.",
+  "suggestion": "Figure 3 and one paragraph added after the maps paragraph, reporting the agreement alone with its permutation null, the per-scale breakdown, the partial overlap as Figure 1 predicts, and the amplitude bound against coordinate error. One sentence added to the Discussion limits, scoping the remainder to a larger series. The spectrum work stays out of the paper and remains in F25 and R27.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R25",
+   "R26"
+  ],
+  "open": "Strain is left out of the paragraph on purpose: it shows no agreement and the six strain columns give the test little power, so an absence claim there would be unsupported either way. The paper's other results use a different resolution cut, so the 2.5 A truncation is stated in the paragraph."
  }
 ]
