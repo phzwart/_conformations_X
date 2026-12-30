@@ -673,5 +673,15 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F51",
+  "severity": "major",
+  "where": "Figure 2 design; Mac1 residual maps",
+  "finding": "The shared motion is not visible as localised residual density, by either route tested. Rigid-body-only residuals over the 34 crystals: total rms 0.02248, falling only to 0.02097 with the warp and modifier fields in (6.7 per cent). Per residue, normalised, the moving loops are not peaks and do not clean up: B71 0.96 -> 1.09, B102 0.73 -> 0.85, both rising relative to the mean. The largest rigid-only residuals sit elsewhere (A92 2.18, A81 2.09, A79 2.05) and are unrelated to the fitted motion. Differencing the eight highest against the eight lowest crystals on the leading warp coefficient gives z +1.65 at B102 and +1.21 at B70, with the largest z anywhere 2.8 over 336 residues, which is what 336 draws give by chance. On the leading modifier coefficient the largest are B1 3.8, B97 3.4, B104 3.1, the last two in the region the modifier residue search already flagged, but the target loops reach only 1.5.",
+  "suggestion": "Do not build a residual-map panel for Figure 2. The amplitudes are 0.0075 to 0.017 A, so the density change per crystal is far below the noise at 2.5 A; the fields are recoverable only by pooling 34 crystals across a 450-column basis, which is what the fit does. Report this as the result it is: the motion is invisible to the standard move of looking at a difference map, which is the paper's own thesis demonstrated directly. Build Figure 2 from the fitted fields instead, with the per-residue profile showing motion at B70-B72 against disorder at B99-B106, and keep the null difference map as the specificity control.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
  }
 ]
