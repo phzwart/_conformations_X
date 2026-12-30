@@ -683,5 +683,15 @@
   "status": "open",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F52",
+  "severity": "minor",
+  "where": "anticipated referee objection: stereochemistry",
+  "finding": "Measured, not argued. Applying each crystal's fitted displacement fields to the reference model and comparing with the reference's own geometry: bond changes rms 0.00114 A (0.057 of a 0.02 A library sigma), worst bond anywhere across all 34 crystals 0.01917 A (0.96 sigma); no bond exceeds one sigma and only 9 of 2586 exceed half. Angle changes rms 0.059 deg (0.03 of a 2 deg sigma), worst 0.85 deg (0.42 sigma). Eleven of the fifteen worst bonds lie in the first or last three residues of a chain, where the fitted displacement is largest. Excluding those residues: rms 0.00107 A (0.053 sigma), worst 0.01187 A (0.59 sigma). At ten times the fitted amplitude the worst bond reaches 0.188 A (9.4 sigma) and the worst angle 7.8 deg (3.9 sigma), so geometry breaks between about two and ten times the fitted amplitude.",
+  "suggestion": "State this in the paper as a measured result, with the termini named as where the margin is thinnest. It answers the objection that a continuous field distorts stereochemistry without being told to keep it, and it shares a cause with F51: a field this small and this smooth cannot show in a per-crystal map and cannot distort geometry. Do not claim that the fields are torsion-based or that rotation about rotatable bonds preserves geometry by construction: the basis is Gaussian kernels on Sobol centres, with no torsion decomposition anywhere in the fit.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
  }
 ]
