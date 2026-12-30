@@ -1,0 +1,194 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The shared density components, fitted inside the model, act as a sink: they are flexible enough to absorb whatever the displacement layers fail to explain, so a displacement improvement is cancelled downstream and reads as worthless. Removing them from the fit (not merely from the scoring) nearly doubles the measurable warp gain and makes it unanimous.",
+  "suggestion": "State the model as scale/B, solvent, rigid motion, stretch and warp, with no density term, and present the Tweedie-Stein maps as the readout rather than as a fitted layer. Any future comparison of displacement bases must hold the density components fixed or absent, or the answer is predetermined.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R1",
+   "R2"
+  ],
+  "supersedes": "2026-12-28-1408-warp-smoke F3 (density is the largest layer)"
+ },
+ {
+  "id": "F2",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The fourth warp level was judged while the sink was present. With density fitted, the four-level fields are the least torsional of the three field sets measured; with density removed they recover. The fourth level was not the weak step, the sink was.",
+  "suggestion": "Re-state the fourth level's value from the density-free fit, and withdraw the reading that it is real but redundant.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R3"
+  ],
+  "supersedes": "2026-12-28-1408-warp-smoke F25 (a fourth warp level improves the displacement layers but is redundant)"
+ },
+ {
+  "id": "F3",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Residual maps computed against the series' fitted common amplitude are nearly empty by construction. That amplitude is the EM posterior common value fitted to the same crystals, so it has already absorbed the discrepancy a map is meant to show: R1 against it is about 2 per cent where R1 against the atomic model is about 17 per cent, and sigma_A then rails at the top of its grid in every shell, leaving the Stein estimator nothing to estimate.",
+  "suggestion": "Compute every map against the atomic model plus the fitted displacement, never against the fitted common. Check sigma_A is in a physical range (it is 0.964 against the atomic model, 0.999 against the fitted common) before reading any map result.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R4",
+   "R5"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "major",
+  "where": "main.tex:55",
+  "quote": "springs; bonds stiff, diagonals soft",
+  "finding": "The four-atom square is a parallelogram, so the arrangement is itself a pseudo-translation and a large share of reflections vanish exactly. In the nuisance extension 12 of 30 reflections were exactly absent and the top three reflections, all exact zeros, carried 86 per cent of the leading component's power, because a motion turns an exact zero into something finite, the largest relative change available. Sensitivity measured on that geometry does not transfer to a protein, which has no exact absences.",
+  "suggestion": "The restraint half of Figure 1, that refinement manufactures a shear while difference maps call none, does not depend on this and stands. The detection half, maps calling the planted shear in 18 of 20 replicates, uses the same geometry and should be checked for the same assistance. The urea geometry in F5 is a ready replacement.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R6"
+  ],
+  "supersedes": "2026-12-29-0758-four-atom-nuisance F1 and F2 (the displacement basis separates motion from scale, B and cell; recovery holds to 0.015 A)"
+ },
+ {
+  "id": "F5",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "Urea in 2D replaces the square: planar, four heavy atoms, not a parallelogram and not centrosymmetric, placed in an oblique cell at a generic orientation so that no molecular symmetry is shared with the lattice. Minimum model intensity is 0.0010 of the mean, so there are no absences. Two planted modes of opposite mirror parity are recovered, they separate along the planted axes, they collapse into one component when their amplitudes are correlated, and recovery now fails at large amplitude rather than small. The mechanism that remains is ensemble aggregation, roughly a factor of eleven from 120 crystals, which is the argument the Mac1 series itself rests on.",
+  "suggestion": "Use urea for the identifiability figure and the appendix, and present the sensitivity as coming from aggregation across crystals rather than from any property of the toy.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R7",
+   "R8",
+   "R9"
+  ]
+ },
+ {
+  "id": "F6",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "A decomposition promises orthogonality, not localisation. Several distinct local features that vary together across crystals are mixed into one spread-out component, so a delocalised component map does not imply a delocalised signal. The reading that the shared map structure is solvent or scaling because it is not localised on protein was therefore premature; unmixing is a rotation within the subspace, which leaves the span and its significance untouched.",
+  "suggestion": "Before concluding anything from localisation, rotate the significant components toward spatial sparsity in real space and retest. The flip search must also be rerun on the rotated basis, since a paired signature can be smeared across components and invisible to a per-component peak search.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R10"
+  ]
+ },
+ {
+  "id": "F7",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The shared structure in the residual maps is real. Against a null that permutes crystals within each reflection, the leading singular value stands at 2.30 times the null and seven of 33 components clear the null's maximum. An earlier reading that the structure was noise came from a null that flipped the sign of each reflection row, which is an orthogonal transformation of the matrix and leaves every singular value mathematically unchanged, so it tested nothing.",
+  "suggestion": "Use the permuted-crystal null for spectra. The sign-flip null remains valid for real-space map power, where it genuinely scrambles phases; the two uses must not be confused.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R11"
+  ]
+ },
+ {
+  "id": "F8",
+  "severity": "minor",
+  "where": "general",
+  "quote": "",
+  "finding": "Where a double conformation is modelled by only one of its states, the choice of state changes the recovered component, not merely the mean map. Mean-centring removes the constant offset but not what that offset did to the per-crystal scale, B and solvent refinement, and the residual is nonlinear in the model. Phasing on a half-and-half copy gives the purest component, the best conditioning and a mean map an order of magnitude cleaner at the affected sites.",
+  "suggestion": "Model at the mean occupancy. State this as a practical recommendation, and note that components recovered under single-state models can be nearly orthogonal to each other.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R12"
+  ]
+ },
+ {
+  "id": "F9",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "A double conformation present at the same ratio in every crystal produces no across-crystal component at all, however large it is: the loading's correlation with the true ratio is exactly zero, and the feature appears only in the mean residual map. Only a varying ratio is visible to the components, and detection dies when the spread of the ratio falls below about 0.06.",
+  "suggestion": "State this as a limit of the method rather than as a negative detection. It bears directly on Mac1, where none of the 34 apo models carries an alternate conformation: a static alternate would be invisible to the components whatever the sensitivity.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R13"
+  ],
+  "supersedes": "qualifies 2026-12-28-1408-warp-smoke F12 (six side chains have an unmodelled alternate in the average map)"
+ },
+ {
+  "id": "F10",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "With the displacement fields frozen from the 34 natives and each new crystal given only its own scale, solvent and coefficients under the natives' prior, the residual map test detects one ligand crystal of eight. P0577, the highest occupancy of the set, stands at 3.68 times the native spread, the highest of all 62, and is also the most deviant ligand crystal in its coefficients; the other seven sit at or below the native median. Separately, the 20 crystals PanDDA called empty deviate further from the native coefficient manifold than the ligand-bound ones do.",
+  "suggestion": "Report the ligand work as a pilot that confirms the absence of sensitivity rather than as a detection method. A global residual-power test spreads a local ligand across the whole reflection list; the local version, scoring the residual at each ligand's known site, is the one that could work and has not been run.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R14",
+   "R15"
+  ],
+  "supersedes": "confirms 2026-12-28-1408-warp-smoke F24 (the per-crystal residual has no sensitivity)"
+ },
+ {
+  "id": "F11",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "About three quarters of each warp field's displacement lies in the torsional subspace, against an analytic null of 0.2017 and a random control at 0.2091, so the fields move the molecule in the way rotations about rotatable bonds would. This is independent of the held-out prediction and is the strongest evidence that the fields are motion rather than a fitting artefact.",
+  "suggestion": "State the torsional share alongside the held-out gain. Note the qualification that the subspace includes the peptide omega, so the measure is slightly generous.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R3"
+  ]
+ },
+ {
+  "id": "F12",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "Derivative columns can be built from the FFT engine by central differences on f_calc at about 0.9 seconds a column with flat memory, reproducing the direct-summation columns at correlation 0.999998 and slope 0.9993. The engine's own jvp gives the same answer but retains the whole FFT graph through its double backward, costing 15.2 GB and 15 seconds a column, which is unusable. Direct summation does not get cheaper with fewer basis columns, since its cost is the structure-factor derivative itself.",
+  "suggestion": "Use central differences for any future column build. The 28 ligand crystals took 593 seconds this way.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R16"
+  ]
+ },
+ {
+  "id": "F13",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "The flip-detection criterion used on Mac1, a negative peak on a modelled atom with a positive peak 2 to 6 A away in empty space, has never been calibrated. On Mac1 it found nothing; on the methylurea case built to calibrate it, it found nothing either, but the null and the no-flip control also found nothing, so the test has no discriminating power at that scale and cannot validate or invalidate the Mac1 result.",
+  "suggestion": "Do not report the Mac1 flip search as evidence of absence. Calibration needs a three-dimensional case with a realistic reflection count.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R17"
+  ]
+ },
+ {
+  "id": "F14",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The fields displace atoms by about 0.0086 A rms where the authors' own refined models differ from the reference by 0.0974 A at the median and 0.2744 A rms, a factor of 17 to 32, and the deficit is at every quantile rather than only in the tail. The series therefore describes a small, smooth, collective part of what distinguishes one crystal from another, not the whole difference.",
+  "suggestion": "Keep this ratio in the text as the honest bound on the claim. First-order linearisation is not the cause: at B near 30 the atom's density width is about 0.62 A, so 0.0086 A is 1.4 per cent of it.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R18"
+  ]
+ }
+]
