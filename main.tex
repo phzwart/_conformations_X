@@ -112,7 +112,7 @@ Random basis, $K=3$ & \todo{} & \todo{} & \todo{} \\
 \end{tabular}
 \end{table}
 
-A rank of three is supported on both held-out partitions; a rank of eight overfits (\Tabref{tab:mac1}). Random and fixed coefficients predict equally well on held-out crystals, with a median difference of \chk{$-0.013$}, and the random-effect version is retained because it supplies the ensemble distribution against which new crystals are judged. The rank-8 fit contains the rank-3 subspace, with principal cosines of \chk{0.98, 0.94 and 0.91}.
+A rank of three is supported on both held-out partitions; a rank of eight overfits (\Tabref{tab:mac1}). Random and fixed coefficients predict equally well on held-out crystals, with a median difference of \chk{$-0.013$}, and the random-effect version is retained because it supplies the ensemble distribution against which new crystals are judged. The rank-8 fit contains the rank-3 subspace, with principal cosines of \chk{0.98, 0.94 and 0.91}. Each layer of the deformation is held out the same way. Rigid motion, strain and the four smooth fields each raise the predictive likelihood of crystals left out of the fit, the fields together being worth \chk{+0.029} per observation over strain in \chk{34} of \chk{34} crystals, while four random fields of equal dimension give \chk{-0.0002} and improve \chk{10} (\Appref{app:layers}).
 
 \begin{figure}[t]
 \centering
@@ -189,6 +189,37 @@ Integration over the phase gives the Rice (acentric) or Woolfson (centric) distr
 \label{app:estimation}
 
 The complete-data log-likelihood is $\ell = \sum_n \sum_{\vh} \log L_n(\vh;\va_n) + \sum_n \log \mathcal{N}(\va_n;\mathbf{0},\mPsi)$. Per crystal, the coefficient posterior is approximated by a Gaussian at its mode with covariance from the negative Hessian. The basis update maximises the expected complete-data log-likelihood under these posteriors, reflection by reflection, followed by projection onto structure factors of real densities (Friedel symmetry). Nuisance parameters (scale, bulk solvent, $D_n$ and $\sigma_{\Delta,n}$ per resolution shell) are refitted per crystal at each cycle. For basis uncertainty, the common mean and basis are refitted six times, each omitting one fold of crystals, and the leading eigenvectors of the delete-$d$ jackknife covariance are appended as components with $\mathcal{N}(0,1)$ coefficients. The per-crystal fit can have several local optima, so every likelihood-ratio test refits the null model from the alternative's solution and keeps the better value.
+
+\section{Layered held-out gains}
+\label{app:layers}
+
+The deformation is built in layers, and each is scored on crystals outside the fit. Six folds partition the \chk{34} ground-state crystals; for a left-out crystal the nuisances are fitted on one half of its reflections and the predictive likelihood evaluated on the other. \Tabref{tab:layers} gives the mean over the \chk{34} crystals as layers are added, the gain each brings, and how many crystals it improves. Fields drawn at random to the same dimension as the smooth fields supply the control for the parameters they spend.
+
+\begin{table}[h]
+\caption{Layers of the deformation scored on held-out crystals. Log-likelihood per observation, mean over the \chk{34} crystals. The upper block adds one layer at a time, each gain measured against the line above. The lower block replaces the four smooth fields and is measured against strain.}
+\label{tab:layers}
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+Layer & Held-out mean & Gain & Crystals improved \\
+\midrule
+Scale and $B$ & \chk{1.9013} & -- & -- \\
+Rigid motion & \chk{1.9515} & \chk{+0.0501} & \chk{34/34} \\
+Strain & \chk{1.9744} & \chk{+0.0229} & \chk{33/34} \\
+Smooth field 1 & \chk{1.9899} & \chk{+0.0155} & \chk{34/34} \\
+Smooth field 2 & \chk{1.9982} & \chk{+0.0083} & \chk{32/34} \\
+Smooth field 3 & \chk{2.0016} & \chk{+0.0034} & \chk{32/34} \\
+Smooth field 4 & \chk{2.0034} & \chk{+0.0018} & \chk{31/34} \\
+\midrule
+Four smooth fields & \chk{2.0034} & \chk{+0.0291} & \chk{34/34} \\
+Four random fields & \chk{1.9742} & \chk{-0.0002} & \chk{10/34} \\
+Two random fields & \chk{1.9742} & \chk{-0.0001} & \chk{10/34} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The four smooth fields gain \chk{+0.0291} per observation over strain, with a median of \chk{+0.0273} and a range of \chk{+0.0054} to \chk{+0.0630} across the \chk{34} crystals. Random fields of the same dimension spend the same parameters and return \chk{-0.0002}, which places the gain in the directions the fields occupy rather than in their number.
 
 \section{Restraint-induced covariance and the four-atom simulation}
 \label{app:restraints}
