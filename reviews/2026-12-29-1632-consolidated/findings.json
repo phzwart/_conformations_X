@@ -230,5 +230,18 @@
   "receipts": [
    "R20"
   ]
+ },
+ {
+  "id": "F18",
+  "severity": "note",
+  "where": "main.tex:72",
+  "quote": "Existing multi-dataset methods work with maps.",
+  "finding": "The related-work paragraph covered map-based multi-dataset methods only. Careless (Hekstra et al. 2025, Sci Adv 11(49) eadj2921) is the nearest prior art at the level of intensities: amplitudes for several datasets estimated jointly, coupled by a double-Wilson prior. Leaving it out invited the reading that no intensity-level multi-dataset estimator exists.",
+  "suggestion": "Cite it as prior art addressing a different problem. Careless couples a child dataset to a parent through a correlation set as a hyperparameter and scanned, which sharpens a pairwise difference map between two known states; the series here calls for the covariance across many crystals, carried by a shared low-rank basis with per-crystal coefficients estimated from the data. Two sentences added after the PanDDA sentences, with a bibliography entry whose DOI is verified in R22.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R22"
+  ]
  }
 ]
