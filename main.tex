@@ -120,7 +120,7 @@ Random basis, $K=3$ & \todo{} & \todo{} & \todo{} \\
 \end{tabular}
 \end{table}
 
-A rank of three is supported on both held-out partitions; a rank of eight overfits (\Tabref{tab:mac1}). Random and fixed coefficients predict equally well on held-out crystals, with a median difference of \chk{$-0.013$}, and the random-effect version is retained because it supplies the ensemble distribution against which new crystals are judged. The rank-8 fit contains the rank-3 subspace, with principal cosines of \chk{0.98, 0.94 and 0.91}. Each layer of the deformation is held out the same way. Rigid motion, strain and the four warp fields each raise the predictive likelihood of crystals left out of the fit, the fields together being worth \chk{+0.029} per observation over strain in \chk{34} of \chk{34} crystals, while four random fields of equal dimension give \chk{-0.0002} and improve \chk{10} (\Appref{app:layers}).
+A rank of three is supported on both held-out partitions; a rank of eight overfits (\Tabref{tab:mac1}). Random and fixed coefficients predict equally well on held-out crystals, with a median difference of \chk{$-0.013$}, and the random-effect version is retained because it supplies the ensemble distribution against which new crystals are judged. The rank-8 fit contains the rank-3 subspace, with principal cosines of \chk{0.98, 0.94 and 0.91}. Each layer of the deformation is held out the same way. Rigid motion, strain, the three displacement fields and the three modifier fields each raise the predictive likelihood of crystals left out of the fit, the three displacement fields together being worth \chk{+0.0199} per observation over strain in \chk{34} of \chk{34} crystals and the three modifier fields a further \chk{+0.0153} in \chk{34} of \chk{34}, while randomised modifier fields of equal dimension give \chk{+0.0009} and improve \chk{20}\todo{This fit scores randomised modifier fields and randomised density components, but no randomised displacement fields; that control exists only for the earlier displacement-only fit and needs rerunning here.} (\Appref{app:layers}).
 
 \begin{figure}[t]
 \centering
@@ -216,17 +216,21 @@ The deformation is built in layers, and each is scored on crystals outside the f
 \toprule
 Layer & Held-out mean & Gain & Crystals improved \\
 \midrule
-Scale and $B$ & \chk{1.9013} & -- & -- \\
-Rigid motion & \chk{1.9515} & \chk{+0.0501} & \chk{34/34} \\
-Strain & \chk{1.9744} & \chk{+0.0229} & \chk{33/34} \\
-Warp field 1 & \chk{1.9899} & \chk{+0.0155} & \chk{34/34} \\
-Warp field 2 & \chk{1.9982} & \chk{+0.0083} & \chk{32/34} \\
-Warp field 3 & \chk{2.0016} & \chk{+0.0034} & \chk{32/34} \\
-Warp field 4 & \chk{2.0034} & \chk{+0.0018} & \chk{31/34} \\
+Scale and $B$ & \chk{1.9019} & -- & -- \\
+Rigid motion & \chk{1.9520} & \chk{+0.0501} & \chk{34/34} \\
+Strain & \chk{1.9749} & \chk{+0.0229} & \chk{33/34} \\
+Displacement field 1 & \chk{1.9864} & \chk{+0.0116} & \chk{33/34} \\
+Displacement field 2 & \chk{1.9921} & \chk{+0.0057} & \chk{33/34} \\
+Displacement field 3 & \chk{1.9948} & \chk{+0.0027} & \chk{31/34} \\
+Per-copy $B$ contrast & \chk{1.9967} & \chk{+0.0019} & \chk{27/34} \\
+Modifier field 1 & \chk{2.0077} & \chk{+0.0110} & \chk{31/34} \\
+Modifier field 2 & \chk{2.0110} & \chk{+0.0033} & \chk{28/34} \\
+Modifier field 3 & \chk{2.0120} & \chk{+0.0010} & \chk{31/34} \\
 \midrule
-Four warp fields & \chk{2.0034} & \chk{+0.0291} & \chk{34/34} \\
-Four random fields & \chk{1.9742} & \chk{-0.0002} & \chk{10/34} \\
-Two random fields & \chk{1.9742} & \chk{-0.0001} & \chk{10/34} \\
+Three displacement fields, over strain & \chk{1.9948} & \chk{+0.0199} & \chk{34/34} \\
+Three modifier fields, over the contrast & \chk{2.0120} & \chk{+0.0153} & \chk{34/34} \\
+Randomised modifier fields & \chk{1.9976} & \chk{+0.0009} & \chk{20/34} \\
+Modifier fields, no displacement & \chk{1.9911} & \chk{+0.0162} & \chk{33/34} \\
 \bottomrule
 \end{tabular}
 \end{table}

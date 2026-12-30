@@ -693,5 +693,27 @@
   "status": "open",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F53",
+  "severity": "major",
+  "where": "main.tex, tab:layers and the results sentence",
+  "finding": "The appendix layer table and the sentence citing it were the four-level displacement-only fit's: four warp fields worth +0.029 over strain, against four random fields at -0.0002. The paper reports the warp-plus-modifier fit, which has three displacement fields and three modifier fields, so the table described a model the paper no longer uses.",
+  "suggestion": "Rebuilt from the current fit's held-out folds (receipt: bf_heldout_layers.csv). Rigid motion +0.0501 (34/34) and strain +0.0229 (33/34) reproduce the old table exactly, as they must, since both precede the fields. Displacement fields +0.0116, +0.0057, +0.0027, together +0.0199 over strain in 34/34. Modifier fields +0.0110, +0.0033, +0.0010, together +0.0153 in 34/34. Randomised modifier fields give +0.0009 and improve 20/34, which is chance; the real modifier fields beat them by 0.0144 in 34 of 34. Modifier fields with no displacement are worth +0.0162 over strain, so neither field substitutes for the other. Everything over scale and B alone is +0.3175 in 34/34, which is the cost of doing nothing. Two layers are weakly supported and should be read as such: the per-copy B contrast at 27/34 and modifier field 2 at 28/34. Density components dominate the held-out gain (+0.0968, +0.0554, +0.0491) at about ten times the displacement fields, though the series excludes them.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "bf_heldout_layers.csv"
+  ]
+ },
+ {
+  "id": "F54",
+  "severity": "minor",
+  "where": "scoring of the current fit",
+  "finding": "The current fit scores randomised modifier fields and randomised density components, but no randomised displacement fields. The claim that the displacement fields beat random rests on the earlier displacement-only fit's control.",
+  "suggestion": "Run a randomised-displacement control on this fit, as the earlier code did with its 'warp, random shared' stage. Marked in the text with a todo meanwhile, so the gap is visible rather than covered by the old fit's number.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
  }
 ]
