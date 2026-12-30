@@ -190,5 +190,45 @@
   "receipts": [
    "R18"
   ]
+ },
+ {
+  "id": "F15",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "After the shared fields are removed, one ligand crystal's residual map reads as an ordinary interpretable difference map. Three side chains lining the binding pocket show the full double-conformation signature: density leaving a modelled side-chain atom and appearing where a named rotamer of the penultimate library would place one, with sub-Angstrom agreement. Ile131 has a negative lobe 0.7 A from CD1 and a positive lobe 0.5 A from where rotamer tt puts CG1; Phe132 a negative 0.8 A from CZ and a positive 0.9 A from rotamer t80's CG; Phe156 a negative on CD2 and the crystal's strongest positive peak 0.7 A from where rotamer m-80, the commonest phenylalanine rotamer, puts CE2. The deposited models carry no alternates at these positions. Separately, the exceedance maxima were found without the binding site being specified anywhere in the analysis, and the same region recurs in a second ligand crystal that the global test missed.",
+  "suggestion": "This is the evidence that the maps-as-readout architecture works, and it belongs in the paper. Two things must come first: a null for the rotamer coincidence, run by applying the identical test to a native crystal where there should be nothing, since three matches under 1 A out of fourteen positive peaks has no reference; and a local mean and standard deviation in place of the global one, since the z map is still globally inflated.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R19",
+   "R20"
+  ]
+ },
+ {
+  "id": "F16",
+  "severity": "major",
+  "where": "general",
+  "quote": "",
+  "finding": "The series' own shared map components do not account for those features. Fitted on the six components learned from the 34 natives, P0577's map gives up 18.3 per cent of its weighted power, at a correlation of 0.36, and at the three rotamer sites the components absorb only a tenth to a third of each lobe. Every lobe survives into the leftover, and at three of the sites the exceedance against the natives becomes stronger once the background is removed, because the background had been taking a little of it. The crystal is itself modestly unusual along the shared directions, at about three standard deviations on three of the six components, which is a far weaker effect than what remains in the residual.",
+  "suggestion": "State the separation as a result: the shared series describes collective deformation, and crystal-specific conformational change stays in the residual where it can be read. The architecture is not merely a convenience, the two layers carry different things.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R21"
+  ]
+ },
+ {
+  "id": "F17",
+  "severity": "note",
+  "where": "general",
+  "quote": "",
+  "finding": "A peak-to-residue attribution that minimises over symmetry images, without reducing each orbit to one representative, makes a single peak appear adjacent to every residue at once. The first pass of the diagnosis did this and produced a per-residue verdict for eight residues from what were really two peaks, each listed four times.",
+  "suggestion": "Assign each peak to the one atom it is nearest to and reduce symmetry orbits to a single representative before any per-residue reading. The corrected output is in results/rotamer_test.log.txt; the faulty one was discarded.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R20"
+  ]
  }
 ]

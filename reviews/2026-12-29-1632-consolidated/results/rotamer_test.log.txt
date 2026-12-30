@@ -1,0 +1,51 @@
+$ python3 -W ignore -u xdiag2.py
+UCSF-P0577  peaks above |z| 6 before dedup 1892, distinct orbits kept 25
+
+z        map sd  nearest atom           distance
+   +28.9    +3.9  A156  CB                3.3 A
+   +17.1    +2.9  A130  O                 1.5 A
+   -16.1    +0.6  A156  CD2               3.3 A
+   -14.9    -1.1  A131  N                 2.9 A
+   -14.5    -2.2  A131  CD1               0.7 A
+   +14.5    +0.7  A130  CA                2.4 A
+   -14.0    -0.0  A126  O                 2.7 A
+   +13.0    +1.6  A132  CB                2.1 A
+   +12.8    +1.8  A131  CB                1.7 A
+   +12.4    -0.5  A166  OG                1.5 A
+   -12.3    -0.9  A17   OH                0.9 A
+   -12.1    -1.9  A10   CD1               0.9 A
+   +11.5    +0.5  A105  OD2               3.6 A
+   -11.5    +2.0  A22   N                 3.0 A
+   +11.4    +0.3  A134  CA                1.7 A
+   -11.4    -2.0  A100  C                 0.7 A
+   +11.4    +0.6  B72   OD1               2.2 A
+   +11.2    +2.1  A6    N                 1.2 A
+   -11.0    -2.9  A133  O                 2.5 A
+   +10.9    +1.1  A131  O                 1.7 A
+   +10.4    +1.1  A20   ND2               2.2 A
+   +10.2    +2.0  A17   CE2               3.2 A
+   +10.1    +2.0  A126  CA                1.3 A
+   -10.1    -0.5  A132  CZ                0.8 A
+   -10.0    -1.4  A157  N                 2.3 A
+
+for each POSITIVE peak, can a rotamer change or a peptide flip put an atom there?
+   +28.9 z at A156 CB (PHE, 3.3 A): 0.7 A to rotamer m-80 (47.4%) atom CE2  <-- geometry matches
+   +17.1 z at A130 O (GLY, 1.5 A): 1.7 A to peptide flip 130-131, N+1 flipped
+   +14.5 z at A130 CA (GLY, 2.4 A): 3.9 A to peptide flip 130-131, N+1 flipped
+   +13.0 z at A132 CB (PHE, 2.1 A): 0.9 A to rotamer t80 (34.3%) atom CG  <-- geometry matches
+   +12.8 z at A131 CB (ILE, 1.7 A): 0.5 A to rotamer tt (5.8%) atom CG1  <-- geometry matches
+   +12.4 z at A166 OG (SER, 1.5 A): 3.1 A to rotamer p (48.5%) atom OG
+   +11.5 z at A105 OD2 (ASP, 3.6 A): 3.3 A to rotamer m-30 (51.5%) atom OD2
+   +11.4 z at A134 CA (ALA, 1.7 A): 2.3 A to peptide flip 134-135, O flipped
+   +11.4 z at B72 OD1 (ASN, 2.2 A): 2.1 A to rotamer m110 (7.4%) atom ND2
+   +11.2 z at A6 N (PHE, 1.2 A): 2.7 A to peptide flip 6-7, O flipped
+   +10.9 z at A131 O (ILE, 1.7 A): 1.9 A to peptide flip 131-132, N+1 flipped
+   +10.4 z at A20 ND2 (ASN, 2.2 A): 2.2 A to rotamer t0 (29.2%) atom OD1
+   +10.2 z at A17 CE2 (TYR, 3.2 A): 4.2 A to rotamer t80 (34.6%) atom CE1
+   +10.1 z at A126 CA (LEU, 1.3 A): 1.7 A to rotamer pp (0.5%) atom CG
+
+NOTE: an earlier pass (xdiag.py) took the minimum peak-to-residue distance over all symmetry
+images per residue and did not deduplicate the images, so one peak appeared adjacent to every
+residue at once and each was listed four times.  Its per-residue verdicts were an artefact of
+that and are not used.  This output assigns each peak to the one atom it is nearest to, with
+symmetry orbits reduced to one representative.

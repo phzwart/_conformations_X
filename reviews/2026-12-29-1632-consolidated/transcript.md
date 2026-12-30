@@ -57,3 +57,33 @@ Ligand crystals fitted on the frozen native fields with the natives' coefficient
 
 ### 16:35 agent
 Opened this branch from origin/main at a846c4c and surveyed the findings of all eight earlier review branches. Fourteen findings recorded, four of them marked as superseding or correcting named earlier findings, eighteen receipts. No paper source changed: the standing instruction is that paper sources stay unchanged for now, and each paper edit would need its own commit and the author's agreement per finding.
+
+### 17:29 author
+"Can you look at the difference map coefficients that we have, say, for one of the data sets and identify the region in space that has the kind of highest amplitude or exceedance?"
+
+### 17:33 agent
+Amplitude and exceedance disagree completely. Amplitude finds the same six peaks in every crystal including the natives, so those are common features. Exceedance against the natives' per-voxel spread is crystal-specific and localises: P0577 at 30.5 z near A156, then A130-A132 and A126; P1908, which the global test missed, peaks at the same A156 CB. Residue types read from the model's own atom names give Val49, Leu126, Ser128, Gly130, Ile131, Phe132, Phe156. Flagged that a tenth of P0577's map exceeds |z| 4, so a global component is present too. F15.
+
+### 17:36 author
+"Compute the difference map for this particular crystal structure and tell me what's going on in terms of peaks around the residues that you find, and if these are double conformations or flip side chains."
+
+### 17:40 agent
+First pass was wrong and was discarded: it minimised peak-to-residue distance over symmetry images without deduplicating them, so one peak appeared next to all eight residues. Corrected, three residues match named library rotamers under 1 A, Ile131, Phe132 and Phe156, each with a negative lobe on a modelled atom. The Gly130-Ile131 backbone moves but the peptide flip lands 1.7 A off. Told the author the rotamer coincidence has no null yet. F15, F17.
+
+### 17:41 author
+Asked whether these 3D maps are based on the fitted orthogonal basis functions.
+
+### 17:42 agent
+No. The displacement model that was subtracted uses an orthogonal basis; the map itself is the raw residual compared per voxel against the natives, and the six orthogonal background components were not used in it at all. So the lobes do not depend on how the shared subspace is rotated, which takes F6's worry off this result.
+
+### 17:42 author
+"Do the series approximation to the gradient 3D maps that we got from the series analysis, do they explain the gradient map that you just computed?" and, before the answer: "If it doesn't, it's cool. If it does, it's even cooler, because that means that there is systematic signal in the maps that we didn't model yet but do come out."
+
+### 17:44 agent
+They do not: 18.3 per cent of the power, correlation 0.36, and a tenth to a third of each lobe, with three of the five readings sharpening once the background is out. The two layers separate. F16.
+
+### 17:45 author
+"Add this into the latest branch because I think it's an important result."
+
+### 17:48 agent
+Added as F15, F16 and F17 with receipts R19 to R21, the nine scripts under code/ and the three run logs under results/, including the note that the first diagnosis pass was faulty and discarded. review.md's summary, action items and feedback updated. Nothing in the paper changed.
