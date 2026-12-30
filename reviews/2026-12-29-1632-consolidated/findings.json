@@ -551,5 +551,19 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F41",
+  "severity": "minor",
+  "where": "main.tex:50",
+  "quote": "",
+  "finding": "Reading motion from a population of crystal structures is long-established practice, and the introduction claimed the route without crediting it.",
+  "suggestion": "Cite structure correlation at the point where the route through refined models is introduced: Burgi, Dunitz and Shefter 1973 for the method, Burgi and Dunitz 1983 for the statement of it.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R38",
+   "R39"
+  ]
  }
 ]
