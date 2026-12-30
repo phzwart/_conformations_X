@@ -617,5 +617,19 @@
    "R41",
    "R42"
   ]
+ },
+ {
+  "id": "F46",
+  "severity": "major",
+  "where": "main.tex, agreement with independent refinement",
+  "quote": "the fitted field standing at \\chk{0.0092}\\,\\AA\\ rms per atom",
+  "finding": "The quoted amplitude does not reproduce from the only four-level fit on disk. That fit gives 0.0107 A rms per atom; eight natural statistics of it were tested and none returns 0.0092, the nearest being the mean rather than root-mean-square per-atom displacement at 0.0088 and copy B's mean alone at 0.0092.",
+  "suggestion": "Corrected to 0.0107 with the six-fold jackknife standard error of 0.0009 beside it, which also gives the field its first stated uncertainty. If 0.0092 came from a fit not in the working directory, this should be reversed and the introduction's 0.0074 and 26 matched to that fit instead.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R40",
+   "R41"
+  ]
  }
 ]
