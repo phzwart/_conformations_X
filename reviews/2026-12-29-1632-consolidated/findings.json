@@ -591,5 +591,16 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F44",
+  "severity": "minor",
+  "where": "main.tex:67",
+  "quote": "\\section{A likelihood across intensities}",
+  "finding": "A section between the introduction and the method carried two unrelated things: the rationale for working on intensities, whose equations already sat in app:likelihood, and a related-work paragraph on PanDDA, Careless and random-matrix theory.",
+  "suggestion": "Move the rationale to the head of app:likelihood so it reads with its own algebra, and the related work into the discussion. The main text then runs introduction, method, results, discussion.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
