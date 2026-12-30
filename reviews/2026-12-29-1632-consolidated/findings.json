@@ -185,7 +185,7 @@
   "quote": "",
   "finding": "The fields displace atoms by about 0.0086 A rms where the authors' own refined models differ from the reference by 0.0974 A at the median and 0.2744 A rms, a factor of 17 to 32, and the deficit is at every quantile rather than only in the tail. The series therefore describes a small, smooth, collective part of what distinguishes one crystal from another, not the whole difference.",
   "suggestion": "Keep this ratio in the text as the honest bound on the claim. First-order linearisation is not the cause: at B near 30 the atom's density width is about 0.62 A, so 0.0086 A is 1.4 per cent of it.",
-  "status": "open",
+  "status": "edited",
   "commits": [],
   "receipts": [
    "R18"
@@ -562,6 +562,21 @@
   "status": "edited",
   "commits": [],
   "receipts": [
+   "R38",
+   "R39"
+  ]
+ },
+ {
+  "id": "F42",
+  "severity": "major",
+  "where": "main.tex:50",
+  "quote": "",
+  "finding": "Structure correlation is cited as the precedent, but it holds under two conditions this work does not meet: differences larger than the error in each structure, and genuinely independent systems. Here the movement is a factor of 17 to 32 below the per-atom spread of the refined models, and the crystals share protein, lattice, restraint library and pipeline.",
+  "suggestion": "State both conditions where the precedent is cited, with the scale gap from R18, so the citation carries the argument instead of only the credit. This also discharges F14.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R18",
    "R38",
    "R39"
   ]
