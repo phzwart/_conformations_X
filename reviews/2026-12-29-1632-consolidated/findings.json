@@ -238,7 +238,7 @@
   "quote": "Existing multi-dataset methods work with maps.",
   "finding": "The related-work paragraph covered map-based multi-dataset methods only. Careless (Hekstra et al. 2025, Sci Adv 11(49) eadj2921) is the nearest prior art at the level of intensities: amplitudes for several datasets estimated jointly, coupled by a double-Wilson prior. Leaving it out invited the reading that no intensity-level multi-dataset estimator exists.",
   "suggestion": "Cite it as prior art addressing a different problem. Careless couples a child dataset to a parent through a correlation set as a hyperparameter and scanned, which sharpens a pairwise difference map between two known states; the series here calls for the covariance across many crystals, carried by a shared low-rank basis with per-crystal coefficients estimated from the data. Two sentences added after the PanDDA sentences, with a bibliography entry whose DOI is verified in R22.",
-  "status": "addressed",
+  "status": "superseded by F21",
   "commits": [],
   "receipts": [
    "R22"
@@ -251,7 +251,7 @@
   "quote": "The low-rank likelihood models the second moment across crystals at the level of intensities.",
   "finding": "The comparison with Careless stopped at the coupling and left out the parameterisation, which is where the structural difference sits. Careless carries amplitudes as free parameters per dataset, so it needs a surrogate posterior on each with positivity enforced; the truncated normal chosen has finite density at the origin where an acentric posterior vanishes, and the reverse Kullback-Leibler objective of an ELBO is mode-seeking, so the fitted widths narrow. Both act on the weak reflections the double-Wilson prior exists to support, and the prior variance scales as 1 - r^2 with r selected on ligand peak height, so the two choices push the same way. The paper also stated the error-model freedom only in the likelihood section, where it does no comparative work.",
   "suggestion": "Four sentences added after the second-moment sentence: amplitudes as free parameters call for a surrogate and a positivity device; the truncated normal and the reverse-KL objective both bear on weak reflections; under the low-rank likelihood amplitudes follow from the model and the basis, so positivity and the surrogate family fall away; the fits use normal errors and the quadrature admits Student-t or any other error model at the same cost. The F18 sentences were also moved below the first-moment pair, since placing them above made 'These methods' read as including Careless.",
-  "status": "addressed",
+  "status": "superseded by F21",
   "commits": [],
   "receipts": [
    "R23"
@@ -265,11 +265,38 @@
   "quote": "removes the need for French--Wilson amplitude estimates",
   "finding": "The clause named the French-Wilson step as unnecessary under an intensity likelihood and stopped there, leaving the consequence unstated. Amplitude estimation applies the Wilson prior at full strength as the location of the estimate, and the sigma_A refinement target then applies the same expected intensity again as its variance, scaled by 1 - sigma_A^2. The shrinkage is strongest where the observation is weak relative to its error, which is where the modelled amplitude is small, so an inflated observation reads as unmodelled scattering and pulls sigma_A and D down. Shrinkage strength tracks I/sigma and therefore resolution, so the distortion is a tilt in the sigma_A profile against resolution rather than a constant offset, and that profile sets the map coefficients.",
   "suggestion": "Three sentences added after the French-Wilson clause, with the accounting stated as a ratio: a model accounting for three quarters of the scattering carries prior weight 1.25 times the expected intensity against the 0.25 that is genuinely unknown, and the ratio grows as the model improves. Placed at main.tex:70 rather than in the related-work paragraph, which had taken three additions already.",
-  "status": "addressed",
+  "status": "superseded by F21",
   "commits": [],
   "receipts": [
    "R24"
   ],
   "open": "The resolution tilt is reasoning from the form of the shrinkage, not a measurement, and is left out of the paper. Measuring it would mean refining one dataset from French-Wilson amplitudes and from the intensity likelihood and comparing the sigma_A profiles."
+ },
+ {
+  "id": "F21",
+  "severity": "note",
+  "where": "main.tex:70, main.tex:72",
+  "quote": "Careless \\citep{hekstra2025} couples datasets at the level of intensities under a double-Wilson prior.",
+  "finding": "F18, F19 and F20 had grown into six sentences of body text about another group's inference machinery, which displaces the paper's own argument. The distinction that matters is the estimand: Careless places a child dataset against a parent, so what is estimated is the difference between two states. The series here is one continuum whose coordinates are sampled.",
+  "suggestion": "Body text cut to one clause naming the coupling, with the two-state against continuum distinction and the parameterisation point moved into a footnote. The Wilson double-application moved into a footnote on the French-Wilson clause at main.tex:70. The sentence on error-model freedom was dropped: the body already states that the quadrature evaluates any error model and that a Student-t bounds outlier influence, so it was a repeat.",
+  "status": "addressed",
+  "commits": [],
+  "receipts": [
+   "R22",
+   "R23",
+   "R24"
+  ],
+  "open": "The paper's own argument, as the author states it, rests on an overlap between the strain field from the median structure and the displacements of independently refined models. That number is not measured (see F22)."
+ },
+ {
+  "id": "F22",
+  "severity": "blocking",
+  "where": "general",
+  "quote": "",
+  "finding": "The intended spine of the paper is that strain and warp extracted from the median structure relate to known motions, that the same motions are recoverable by individual refinement, and that the two overlap at some stated percentage, which licenses the claim that at least that part is real. The overlap figure does not exist. Nothing computed in this session measures it: the torsional share (0.72 to 0.82 against a null of 0.2017) measures how much of the warp lies in the torsional subspace, and the 91 per cent figure is warp field 1 against measured lattice strain. Neither compares the shared-basis deformation with the displacements of independently refined models.",
+  "suggestion": "Compute it. Per-crystal deformation from the shared-basis fit against the median structure, per-crystal displacement from the independently refined model of the same crystal, overlap in displacement space as a cosine or a variance-explained share, reported per crystal and as a distribution. Refinement results for the individual datasets are available. The reference distribution is required: Figure 1 establishes that the spread of restrained refined models follows the restraint network, so an overlap means nothing until the same statistic is computed for a pair of restrained refinements that share no real signal. The argument is stronger than a bare overlap, because the two routes carry different regularisers, stereochemical restraints against a smooth field, so agreement across them is evidence about the data rather than about either prior. That should be stated as the reason the overlap validates.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
  }
 ]
