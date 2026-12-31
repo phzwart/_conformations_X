@@ -1011,5 +1011,29 @@
   "receipts": [
    "R63"
   ]
+ },
+ {
+  "id": "F80",
+  "severity": "major",
+  "where": "main.tex, Figure 4 and the transfer paragraph",
+  "finding": "Figure 4 and its paragraph cannot be rebuilt from anything on disk. The stored 1.5 angstrom derivative columns are the superseded basis: the builder sets KW to 4 by default and its own comment names four shared warp fields, so the 34 column files carry warp1 to warp4 at 20, 14.14, 10 and 7.07 angstroms with no modifier columns at all. That matches the paragraph's 7.07 angstrom finest scale exactly, which settles that both figure and paragraph belong to the four-level displacement-only fit. Rebuilding them for the reported fit was attempted and blocked: freshly built columns at 1.5 angstroms correlate with the stored ones at 0.003, -0.006, 0.010 and -0.016 by shell for rigid motion and at 0.000, -0.011, -0.004 and -0.009 for the first warp field, with slopes near zero, including in the shell beyond 2.5 angstroms where agreement should be trivial. Mapping the common reflection list onto each crystal's stage-1 list by Miller index matched 49394 of 49409, so row misalignment is not the cause. The stored columns use a placement or normalisation that a fresh build does not reproduce.",
+  "suggestion": "Cut Figure 4 and the transfer paragraph. The stability case stands on five other items, including transfer to crystals outside the fit set (F76), which is the stronger result. Resolving the column reproduction is open-ended and the figure cannot be made current in the time available; a figure whose every number comes from a superseded fit is the most dangerous thing now in the paper. Two checks did pass and are worth keeping for whoever rebuilds this: the density engine resolves 1.5 angstroms regardless of the nominal d_min, columns rebuilt at 2.375 against 1.425 agreeing at correlation 0.997 to 1.000 with amplitude ratios 0.999 to 1.003; and the cost is modest, about 12 minutes of engine time for three displacement and three modifier columns across 34 crystals.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R64"
+  ]
+ },
+ {
+  "id": "F81",
+  "severity": "minor",
+  "where": "the analysis code, resolution handling",
+  "finding": "The resolution limit is set by an environment variable that two modules overwrite. mac.py reads MAC_DMIN with a default of 2.0 and derives its output directory from it, while iw.py and iwz.py each hard-set MAC_DMIN to 2.5 at import, before mac is imported. Every chain that reaches mac through iw therefore runs at 2.5 regardless of what the caller asked, and every chain that reaches mac directly runs at 2.0 and writes to a different directory. This is the root of the resolution confusion behind the earlier irreproducible scores, and it is silent in both directions.",
+  "suggestion": "Pass the resolution explicitly rather than through the environment, and have any scoring path assert the reflection count it expects. Until then, any script must set the variable and import mac before anything pulls in iw.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R64"
+  ]
  }
 ]
