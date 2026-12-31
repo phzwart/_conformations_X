@@ -823,5 +823,17 @@
    "R45",
    "R46"
   ]
+ },
+ {
+  "id": "F65",
+  "severity": "note",
+  "where": "my own attempt to correct the distance for the cell",
+  "finding": "Regressing the a and c dependence out of the coefficients, with the dependence learned on the apo crystals, makes the distances worse rather than better: the ligand median rises from 20.30 to 29.52 and the soaked median from 106.48 to 130.42, while the apo median stays near 5. The apo crystals span a narrow slice of cell space, where the cell accounts for 26.8 per cent of the coefficient variance, so a linear dependence fitted there overshoots when extrapolated to crystals many standard deviations outside it.",
+  "suggestion": "Record this so the correction is not attempted again as written. Making the comparison fair needs either a cell-matched subset or fields refitted over the wider cell range, which is follow-up work rather than a correction to the present fit.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R47"
+  ]
  }
 ]
