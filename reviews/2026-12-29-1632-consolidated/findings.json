@@ -848,5 +848,17 @@
    "R48",
    "R49"
   ]
+ },
+ {
+  "id": "F67",
+  "severity": "minor",
+  "where": "my own held-out scoring pipeline",
+  "finding": "The stored per-crystal scores in .ovl/armB.pkl cannot be regenerated from the saved fits. Recomputing P1908 with a zero offset gives a held-out score of 1.9173 against the stored 1.9220, and five variants fail to reach it: the snapshot fit 1.9267, the draw-1 fits 1.8974 and 1.9067, iteration counts of 5, 7 and 9, and the full 611-column prior in place of the reduced field projection 1.9294. The stored value lies among the variants but matches none, and the stored coefficients match no variant either. Only draw-0 columns exist, so the draw is not the difference.",
+  "suggestion": "The matched apo reference that F64 rests on comes from this file, so the F64 ordering should be treated as provisional until the scoring call is pinned down and the apo reference regenerated from a recorded script. Keep the scoring call in a file under the review folder rather than in an ad-hoc cell.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R50"
+  ]
  }
 ]
