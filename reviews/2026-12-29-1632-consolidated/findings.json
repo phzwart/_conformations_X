@@ -802,13 +802,14 @@
   "id": "F63",
   "severity": "note",
   "where": "my own analysis of the apo coefficients",
-  "finding": "The spread of the per-crystal numbers in the reported fit is three-dimensional, not one-dimensional. The six numbers (three displacement, three modifier) carry 34, 33 and 32 per cent of the correlation spread in their first three directions and 1, 0 and 0 per cent in the last three, so displacement and modifier are locked together and the ensemble has three degrees of freedom rather than six. The crystals at the edge of the distribution do not share one shape: the two most extreme fields point almost identically (P0102 and P0113, cosine 0.96; P0091 and P0100, 0.95) within each of two groups that are anti-aligned with each other (-0.35 to -0.47). Amplitude and unusualness are separable: amplitude spans 0.00225 to 0.01469 A across the 34 crystals, 6.5-fold, and correlates with the Mahalanobis distance at r = 0.713, but P0100 reaches distance 12.92 on an amplitude of 0.00658 A, below the apo mean of 0.00696, and five crystals exceed the mean amplitude while sitting in the quietest half of the distances. Splitting the 34 by field direction gives 17 against 17 with mean c of 39.5543 and 39.5226 against an apo spread of 0.0504, so direction is not a restatement of the lattice response. Every extreme picks out the same regions, B1 and A3 at the termini, B70-B72, B99-B107 and B169, so what differs between crystals is the combination and sense of a fixed set of soft places.",
+  "finding": "The spread of the per-crystal numbers in the reported fit is three-dimensional, not one-dimensional. The six numbers (three displacement, three modifier) carry 34, 33 and 32 per cent of the correlation spread in their first three directions and 1, 0 and 0 per cent in the last three, so displacement and modifier are locked together and the ensemble has three degrees of freedom rather than six. The crystals at the edge of the distribution do not share one shape: the two most extreme fields point almost identically (P0102 and P0113, cosine 0.96; P0091 and P0100, 0.95) within each of two groups that are anti-aligned with each other (-0.35 to -0.47). Amplitude and unusualness are separable: amplitude spans 0.00225 to 0.01469 A across the 34 crystals, 6.5-fold, and correlates with the Mahalanobis distance at r = 0.713, but P0100 reaches distance 12.92 on an amplitude of 0.00658 A, below the apo mean of 0.00696, and five crystals exceed the mean amplitude while sitting in the quietest half of the distances. Splitting the 34 by field direction gives 17 against 17 with mean c of 39.5543 and 39.5226 against an apo spread of 0.0504, so direction is not a restatement of the lattice response. Every extreme picks out the same regions, B1 and A3 at the termini, B70-B72, B99-B107 and B169, so what differs between crystals is the combination and sense of a fixed set of soft places. Correction to the region list above: the per-residue ranking is of displacement, and only part of that list is elevated in displacement. Across the six folds B1 ranks first, A3 second, B102 third or fourth, B71 third or fourth, B169 fifth to eighth, B70 eighth to thirteenth and B72 eighth to fifteenth, while B99 ranks 51st to 63rd and B106 ranks 204th to 226th of 336 residues. B99 to B107 is a modifier feature rather than a displacement region, which is what Figure 2 already reports, at 1.5 times the mean in displacement against 2.6 in the modifier.",
   "suggestion": "If the agreement result or the limitations describe the ensemble as one breathing mode, correct that: it is three comparable modes with displacement and order locked together. Report amplitude and direction separately wherever a distance is quoted, since the two come apart.",
   "status": "open",
   "commits": [],
   "receipts": [
    "R43",
-   "R44"
+   "R44",
+   "R59"
   ]
  },
  {
@@ -842,12 +843,13 @@
   "severity": "note",
   "where": "general, the relation to published Mac1 flexibility",
   "finding": "Checked the regions the fit picks out against the two Fraser-group papers that report Mac1 conformational heterogeneity. B99-B107 overlaps directly and in two independent ways: Schuller 2021 describes a flexible side-chain network of Phe132, Asn99 and Lys102 that ADP-ribose binding locks into one conformation, with a 2 A shift in the Phe132 loop, and Correy 2022 reports the Lys102 loop gaining backbone disorder from pH 4 to 10. B169 falls in the 156-169 helix whose disorder rises with pH, and inside the 165-170 stretch excluded there from B-factor normalisation for high B; B1 and A3 fall inside residues 1-10, excluded on the same grounds. The residues those papers emphasise most are absent from the fit's list, and that absence should be stated specifically: Asp22 and Phe156, the two most flexible at the adenosine site, with residues 155-159 modelled as two backbone conformations and Phe156 needing three; His45, which shifts 8 A at pH 4; Ile131, whose loop takes a low-occupancy alternative conformation in protomer B at pH 4; and Tyr42. Those are side-chain alternates at the active site, a different observable from a smooth backbone field at 10 to 20 A. B70-B72, the largest displacement in the fit, is named as mobile in neither paper, though Correy 2022 reports a close contact from Ala69 of a symmetry mate that rotates the Ile131 side chain into the phosphate water position, and backbone deuterium occupancy differing between crystal forms for the 50-70 helices, 82 per cent in P2(1) against 52 per cent in C2. Correy 2022 also reports a pH-dependent contraction along c in the same P4(3) form as these crystals.",
-  "suggestion": "Add a short paragraph relating the regions to the published heterogeneity, naming both the overlap and the residues that do not overlap, and the difference in observable that explains the latter. The c-axis response in the same crystal form is worth citing beside the lattice-coupling limitation. Verify each residue number against the typeset papers first: these came through a connector's full text.",
-  "status": "open",
+  "suggestion": "Do not put the overlap in as evidence: it fails its null (F75). It may stand as a descriptive remark with the null stated, which is the honest form given that non-significance is to be reported as specifically as significance.",
+  "status": "discussed",
   "commits": [],
   "receipts": [
    "R48",
-   "R49"
+   "R49",
+   "R60"
   ]
  },
  {
@@ -924,6 +926,42 @@
   "commits": [],
   "receipts": [
    "R58"
+  ]
+ },
+ {
+  "id": "F73",
+  "severity": "note",
+  "where": "main.tex, the rank argument and the stability subsection",
+  "finding": "The three-direction structure of the coefficient spread is a property of the series rather than of one fit. Every fold gives the same split, 34, 33 and 32 per cent against 1, 0 and 0, with one fold at 35, 33 and 31. This is the rank argument measured on the fit's own output, and it stands beside the held-out reflection partitions and the decaying layer gains without needing a rank-eight fit for comparison.",
+  "suggestion": "Stated in the text with the rank argument. A rank-eight fit over the crystal folds was considered and dropped: it would convert an already supported claim from one held-out axis to two, which is a consistency check rather than new evidence.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R59"
+  ]
+ },
+ {
+  "id": "F74",
+  "severity": "note",
+  "where": "main.tex, the stability subsection",
+  "finding": "The per-residue amplitude profile reproduces across the six folds at a correlation of 0.979 to 0.995, so dropping a sixth of the crystals leaves the localisation in place. The ranks of individual residues also hold, which is what exposed the correction recorded against F63.",
+  "suggestion": "Stated in the stability subsection, together with the solvent robustness.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R59"
+  ]
+ },
+ {
+  "id": "F75",
+  "severity": "minor",
+  "where": "general, the overlap with published heterogeneity",
+  "finding": "The overlap between the regions the fit picks out and the residues the Fraser-group papers flag does not survive its null. Over all residues it appears decisive at p = 0.0000, but the flagged set includes residues 1 to 10 and 165 to 170, which are termini and carry the highest amplitude trivially. Excluding termini the rank test gives p = 0.0488. Comparing only within quartiles of the reference B factor, with termini excluded, gives 0.999, 0.336, 0.166 and 0.041, which combine to p = 0.14. The overlap is accounted for by B, which the displacement amplitude already tracks at 0.691.",
+  "suggestion": "Keep the overlap out of the paper as evidence. If it is mentioned at all, state the null with it. This also means the apparent agreement with published flexibility adds no independent support to the fields, so the stability case rests on the folds, the randomised fields, the solvent variation, the agreement with independent refinement and the transfer beyond the fit range.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R60"
   ]
  }
 ]
