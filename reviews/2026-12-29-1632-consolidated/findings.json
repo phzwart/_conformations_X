@@ -999,5 +999,17 @@
   "receipts": [
    "R62"
   ]
+ },
+ {
+  "id": "F79",
+  "severity": "major",
+  "where": "main.tex, Method, after the random-effect definition",
+  "finding": "The field describes the disorder of the mean model, and the paper did not say so. A diffraction pattern reports the average over the unit cells of its crystal, so the fitted displacement moves that average and the induced covariance is a covariance over mean structures with one draw per crystal. The spread of molecules about each mean is a separate quantity carried by the atomic B factors. The two sit on different scales by construction: the model's induced per-atom covariance traces to 5.86e-05 square angstroms, an equivalent isotropic B of 0.0015, against 0.585 and 15.4 for refined anisotropic ADPs of the same protein, a ratio near ten thousand. Read as a fraction of the ADP that would be 0.010 per cent, which is the wrong comparison to make, and an earlier reading in this review that treated the ratio as a weakness was mistaken on two counts: a mean must vary less than the individuals composing it, and a comparison of directions is scale-free.",
+  "suggestion": "Stated in the Method where the field is defined, with the consequence that an amplitude is read against the series and not against a B factor. The same argument supports the field being physical: a mean over N cells varies as the inverse square root of N, so an amplitude of 0.0075 angstroms could arise from the within-crystal spread by sampling alone only in a crystal of a few thousand cells, and the differences between these crystals are therefore systematic. It also means direction is the whole of the comparison with anisotropy (F77), which raises the value of obtaining anisotropic models for the ground-state series.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R63"
+  ]
  }
 ]
