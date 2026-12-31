@@ -727,5 +727,15 @@
   "receipts": [
    "warprand.py"
   ]
+ },
+ {
+  "id": "F56",
+  "severity": "major",
+  "where": "main.tex, fig:maps and app:restraints",
+  "finding": "Figure 2 was a grey placeholder with the caption 'Generate panels', and the appendix section describing the toy still set out the four-atom square with its shear and bond-mode eigenvalues, although the toy became urea.",
+  "suggestion": "Figure 2 built from the fitted fields rather than from residual maps, which F51 showed cannot carry it: leading displacement field as arrows on the C-alpha trace, the same trace coloured by the leading modifier field, and a per-residue profile of both over the protein mean. It makes the point that motion and disorder fall in different places (B70-B72 at 2.2x the mean in displacement against 1.5x in the modifier; B99-B106 at 1.5x and 2.6x), which answers the objection the 0.99 coefficient collinearity invites. The appendix now describes urea from the committed toy code: the real geometry, the oblique cell at 6.10 by 7.00 A with gamma 99.4 and an axis ratio of 0.871, library restraints at 0.02 A and 2 degrees, 72 reflections to 0.97 A at B 12, mean I/sigma 0.63, 2000 crystals an arm, scale and B held at truth.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
