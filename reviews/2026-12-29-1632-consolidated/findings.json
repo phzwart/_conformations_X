@@ -815,13 +815,14 @@
   "id": "F64",
   "severity": "major",
   "where": "main.tex, tab:hits and any use of the coefficient distance as a detector",
-  "finding": "Scoring all 62 crystals against the apo reference inverts the control the experiment was built on. Against a matched apo null (the apo crystals put through the same half-reflection refinement: median 5.14, 90th 11.61, max 14.34), the 8 ligand crystals give median 20.30, 90th 37.36 and max 70.03, with 6 of 8 above every apo crystal. But the 20 soaked crystals, which carry no modelled ligand and were meant as the matched comparison, run far further out: median 106.48, 90th 843.78, max 2002.68, with 19 of 20 above the apo maximum. The reason is that the soaked crystals are not isomorphous with the apo set. Their c edge averages 39.277 against the apo 39.538 and spreads 0.245 against 0.050, placing the group a mean 5.3 apo standard deviations away in c, the worst at 38.620. Across all 62, the logarithm of the distance tracks the held-out predictive score at r = -0.924, and the group mean scores fall 2.0632, 1.6529, 0.9733 for apo, ligand and soaked. So the statistic measures how badly the frozen apo model fits a new crystal, with departure from the reference lattice state dominating, rather than unmodelled ligand density.",
+  "finding": "Scoring all 62 crystals against the apo reference inverts the control the experiment was built on. Against a matched apo null (the apo crystals put through the same half-reflection refinement: median 5.14, 90th 11.61, max 14.34), the 8 ligand crystals give median 20.30, 90th 37.36 and max 70.03, with 6 of 8 above every apo crystal. But the 20 soaked crystals, which carry no modelled ligand and were meant as the matched comparison, run far further out: median 106.48, 90th 843.78, max 2002.68, with 19 of 20 above the apo maximum. The reason is that the soaked crystals are not isomorphous with the apo set. Their c edge averages 39.277 against the apo 39.538 and spreads 0.245 against 0.050, placing the group a mean 5.3 apo standard deviations away in c, the worst at 38.620. Across all 62, the logarithm of the distance tracks the held-out predictive score at r = -0.924, and the group mean scores fall 2.0632, 1.6529, 0.9733 for apo, ligand and soaked. So the statistic measures how badly the frozen apo model fits a new crystal, with departure from the reference lattice state dominating, rather than unmodelled ligand density. Confirmed on a reproducible baseline (F71): the freshly computed apo reference gives median 4.68, 90th 11.74 and max 15.03 against the stored 5.14, 11.61 and 14.34, the soaked median is 86.46 with a maximum of 1817.68 and 19 of 20 above the apo maximum, and the correlation of the logarithm of the distance with the held-out score is r = -0.922.",
   "suggestion": "Do not read the ligand crystals' elevation as missing-ligand drag: crystals with no ligand at all sit further out. Either drop the detection table or state in the text that the statistic responds to any structural departure from the reference series, isomorphism included, and restrict any ligand claim to crystals whose cells lie inside the apo range. The within-crystal comparison, ligand modelled against ligand omitted, is the only version of this test that removes the confound.",
   "status": "open",
   "commits": [],
   "receipts": [
    "R45",
-   "R46"
+   "R46",
+   "R56"
   ]
  },
  {
@@ -853,12 +854,13 @@
   "id": "F67",
   "severity": "minor",
   "where": "my own held-out scoring pipeline",
-  "finding": "The stored per-crystal scores in .ovl/armB.pkl cannot be regenerated from the saved fits. Recomputing P1908 with a zero offset gives a held-out score of 1.9173 against the stored 1.9220, and five variants fail to reach it: the snapshot fit 1.9267, the draw-1 fits 1.8974 and 1.9067, iteration counts of 5, 7 and 9, and the full 611-column prior in place of the reduced field projection 1.9294. The stored value lies among the variants but matches none, and the stored coefficients match no variant either. Only draw-0 columns exist, so the draw is not the difference.",
-  "suggestion": "The matched apo reference that F64 rests on comes from this file, so the F64 ordering should be treated as provisional until the scoring call is pinned down and the apo reference regenerated from a recorded script. Keep the scoring call in a file under the review folder rather than in an ad-hoc cell.",
-  "status": "open",
+  "finding": "The stored per-crystal scores in .ovl/armB.pkl cannot be regenerated from the saved fits. Recomputing P1908 with a zero offset gives a held-out score of 1.9173 against the stored 1.9220, and five variants fail to reach it: the snapshot fit 1.9267, the draw-1 fits 1.8974 and 1.9067, iteration counts of 5, 7 and 9, and the full 611-column prior in place of the reduced field projection 1.9294. The stored value lies among the variants but matches none, and the stored coefficients match no variant either. Only draw-0 columns exist, so the draw is not the difference. Cause found: prep() builds the 34-crystal apo matrix while the 62-crystal work needs prepmix(), and the resolution limit is read from the environment, so without MAC_DMIN=2.5 the whole pipeline runs silently at 2.0 A against a different reflection list. The stored file most likely mixed the two.",
+  "suggestion": "Superseded by F71, which recomputes both arms from one script with the reflection list checked against the fit before use. Set the resolution limit explicitly rather than by environment default, and have the scoring path assert its reflection count.",
+  "status": "discussed",
   "commits": [],
   "receipts": [
-   "R50"
+   "R50",
+   "R54"
   ]
  },
  {
@@ -866,8 +868,8 @@
   "severity": "minor",
   "where": "my own ligand-offset builder for the within-crystal arm",
   "finding": "The bulk-solvent mask ignores ligand occupancy, which would have made the within-crystal test measure the wrong thing. For P1908 the solvent term contributes 1.768 per cent of protein scattering whether the ligand sits at occupancy 0.08 or at 1.00, while the atom term scales by exactly 12.50, which is 1/0.08; the same holds for P1936 at 0.20. So the masker empties the whole pocket of bulk solvent as though the ligand were fully present, while the ligand itself returns only 8 or 20 per cent of its electrons. In the offset as first built the solvent term therefore exceeds the ligand term, 1.768 against 0.828 per cent for P1908 and 2.427 against 1.861 for P1936, so the arm would mostly have reported pocket desolvation and would have looked like a strong effect. Separately, the ligand's atoms come to 0.83 to 1.86 per cent of protein scattering as a structure-factor ratio against the 0.098 to 0.36 per cent quoted earlier in this work; the earlier figure appears to be an occupancy-weighted electron share rather than a structure-factor share, which for P1908 comes to roughly 0.06 per cent.",
-  "suggestion": "Scale the mask difference by the ligand's occupancy, or compute the pocket change at full occupancy and weight it; the change moves the offset by more than a factor of two, so nothing should be read off the arm until it is applied and rechecked. Decide which of the two scattering-share quantities the paper means wherever that figure is quoted, and say which.",
-  "status": "open",
+  "suggestion": "Scale the mask difference by the ligand's occupancy, or compute the pocket change at full occupancy and weight it; the change moves the offset by more than a factor of two, so nothing should be read off the arm until it is applied and rechecked. Decide which of the two scattering-share quantities the paper means wherever that figure is quoted, and say which. Applied in F71: the weighted term comes to exactly 0.0800 of the unweighted for P1908 against q = 0.08, and the solvent-to-atom ratio falls from above 1 to between 0.09 and 0.32, so the ligand dominates its own offset.",
+  "status": "edited",
   "commits": [],
   "receipts": [
    "R51",
@@ -897,6 +899,19 @@
   "receipts": [
    "R55",
    "R57"
+  ]
+ },
+ {
+  "id": "F71",
+  "severity": "minor",
+  "where": "my own scoring pipeline, resolving F67 and F68",
+  "finding": "Both arms are now computed from one script with the two defects fixed, so they differ only by the offset. The reflection list was checked against the fit before anything was run: prepmix() carries the fit's list identically, 10830 reflections in the same order, with apo intensities matching prep() to 0.000e+00. The fresh apo reference over the 34 crystals gives score mean 2.0532, distance median 4.68, 90th 11.74, max 15.03 and amplitude median 0.00670 A, close enough to the stored values that the earlier ordering stands on reproducible numbers.",
+  "suggestion": "Use this reference for every distance the paper quotes, and cite the script rather than the stored pickle. Keep the reflection-count assertion in the scoring path: the silent fallback to a different resolution limit is what produced the earlier discrepancy.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R54",
+   "R56"
   ]
  }
 ]
