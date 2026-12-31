@@ -787,5 +787,15 @@
   "status": "open",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F62",
+  "severity": "minor",
+  "where": "main.tex, limitations",
+  "finding": "The limitations named the lattice coupling but not what already absorbs it, which left a reader to suppose the frames or cells were handled loosely. Verified in the derivative builder: each crystal uses its own cell (O is that crystal's fractionalisation matrix), the reference is placed per copy by rigid superposition onto that crystal's own refined CA positions, and the chain rule s = hR @ O @ Rm carries a reference-frame displacement through the copy's rotation and then that cell, so the field is re-expressed per copy rather than applied in the wrong frame.",
+  "suggestion": "Added the quantities that show the design works and locate what is left: a uniform strain per copy accounts for 70.9 per cent of the variance in c, with two of the twelve strain modes opened by the fit (prior sd 0.0065 and 0.0077) and the other ten held near 0.001; what reaches the fields is the non-uniform remainder. One approximation does use a common cell: the form factors and the Debye-Waller term are evaluated at a reference d-spacing, so for a given reflection |s| differs between crystals by the cell variation, 0.07 to 0.25 per cent. The error is smooth in resolution and the per-crystal per-shell scale absorbs it. Not in the text; worth a line in the supporting information if a referee asks.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
