@@ -810,5 +810,18 @@
    "R43",
    "R44"
   ]
+ },
+ {
+  "id": "F64",
+  "severity": "major",
+  "where": "main.tex, tab:hits and any use of the coefficient distance as a detector",
+  "finding": "Scoring all 62 crystals against the apo reference inverts the control the experiment was built on. Against a matched apo null (the apo crystals put through the same half-reflection refinement: median 5.14, 90th 11.61, max 14.34), the 8 ligand crystals give median 20.30, 90th 37.36 and max 70.03, with 6 of 8 above every apo crystal. But the 20 soaked crystals, which carry no modelled ligand and were meant as the matched comparison, run far further out: median 106.48, 90th 843.78, max 2002.68, with 19 of 20 above the apo maximum. The reason is that the soaked crystals are not isomorphous with the apo set. Their c edge averages 39.277 against the apo 39.538 and spreads 0.245 against 0.050, placing the group a mean 5.3 apo standard deviations away in c, the worst at 38.620. Across all 62, the logarithm of the distance tracks the held-out predictive score at r = -0.924, and the group mean scores fall 2.0632, 1.6529, 0.9733 for apo, ligand and soaked. So the statistic measures how badly the frozen apo model fits a new crystal, with departure from the reference lattice state dominating, rather than unmodelled ligand density.",
+  "suggestion": "Do not read the ligand crystals' elevation as missing-ligand drag: crystals with no ligand at all sit further out. Either drop the detection table or state in the text that the statistic responds to any structural departure from the reference series, isomorphism included, and restrict any ligand claim to crystals whose cells lie inside the apo range. The within-crystal comparison, ligand modelled against ligand omitted, is the only version of this test that removes the confound.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R45",
+   "R46"
+  ]
  }
 ]
