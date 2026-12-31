@@ -183,3 +183,17 @@ rather than ligand placement (F68).
 Asked how partial occupancy is handled in ordinary refinement, then: "do the stuff that you need to do
 in order to get the results and the baselines correct", away for about two hours. Both arms to be
 recomputed from one script, with the mask difference weighted by the ligand's occupancy.
+
+### 04:51 author
+"do the stuff that you need to do in order to get the results and the baselines correct", away for
+about two hours, and asked how partial occupancy is treated in ordinary refinement.
+
+### 05:10 agent
+Both arms recomputed from one script. The baseline discrepancy is explained: the 62-crystal work needs
+prepmix() rather than prep(), and the resolution limit falls back to 2.0 A unless set in the
+environment. The solvent mask is now weighted by the ligand's occupancy, exactly 0.0800 of the
+unweighted term for P1908. The within-crystal test comes back negative: holding the ligand in place
+moves the coefficients nowhere, median distance 20.56 to 22.74, four crystals each way, so the ligand
+crystals' elevation is a structural difference rather than missing ligand density. Ordered waters
+cannot be carried as scenery, since adding them exchanges the reference's own waters and collapses the
+score. F70, F71, F72. No paper text changed.
