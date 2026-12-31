@@ -963,5 +963,17 @@
   "receipts": [
    "R60"
   ]
+ },
+ {
+  "id": "F76",
+  "severity": "note",
+  "where": "main.tex, the stability subsection",
+  "finding": "The fields transfer to crystals of another condition with no loss. The eight fragment-bound crystals entered no fit and carry a bound fragment, an independently rebuilt model and occupancies of their own. Scored with the fields frozen at their ground-state values, the three displacement fields are worth +0.0197 per observation over strain in 8 of 8, against +0.0199 in 34 of 34 for the ground-state crystals held out of their own folds, while randomised fields of equal dimension and smoothness give -0.0000 and improve 4 of 8. Per field the gains are +0.0071, +0.0086 and +0.0040, the last improving 7 of 8, and the modifier fields improve 8, 6 and 8 of 8.",
+  "suggestion": "This is the strongest item in the stability case, since the fold tests only show that a crystal drawn from the same thirty-four is predicted, while this shows the estimate holds in a condition it was not fitted in. It also restores a use for the fragment-bound crystals after the detection material was cut: they serve as out-of-condition validation rather than as a detection test.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R61"
+  ]
  }
 ]
