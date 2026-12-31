@@ -747,5 +747,25 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F58",
+  "severity": "major",
+  "where": "main.tex, limitations",
+  "finding": "The unit-cell caveat was a worry rather than a measurement. Tested directly at the 431 atoms within 5 A of a symmetry copy: the fitted displacement carries a net radial component with respect to the neighbouring molecule, mean cosine with the local contact direction 0.160 for the leading field and 0.167 for the second, against 0.063 for random fields of the same smoothness drawn through the same basis, p 0.004 for both; the third field is consistent with that null. The effect is collective, not local: mean absolute cosine is 0.501 against 0.498, and the variation over the 34 crystals is isotropic at contacts (1.028 against 0.995 +- 0.047). Contacting residues move 1.43 times as far as the rest (0.0080 against 0.0056 A).",
+  "suggestion": "Stated in the limitations as a measurement: the nuisance parameters' absorption of unit-cell variation is incomplete, and a breathing of the molecule against its lattice neighbours survives into the leading fields. Each field's sign is arbitrary, so the magnitude is established but not whether it is expansion or contraction; the text claims only the magnitude.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
+ },
+ {
+  "id": "F59",
+  "severity": "major",
+  "where": "analysis code reusing the fit's fields",
+  "finding": "F.wi is not in sorted column order, and the rows of F.V[0] follow F.wi. Pairing the fields with columns selected in sorted order therefore mismatches coefficients to columns silently, with no error and a plausible-looking result. My first direction test did this and returned a confident null (p 0.81) where the correct answer is p 0.004. It was caught only because the same quantity came out as -0.160 one way and -0.019 the other.",
+  "suggestion": "Always index the field matrices through F.wi and F.bi, never through a freshly built column list. Anything that indexes F.c is safe, since the coefficient vector and the basis are then selected with the same index set. Checked: the Figure 2 data, the amplitudes and the per-residue profiles all index correctly; only the one null cell was wrong.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
  }
 ]
