@@ -913,5 +913,17 @@
    "R54",
    "R56"
   ]
+ },
+ {
+  "id": "F72",
+  "severity": "note",
+  "where": "general, the limits of holding content fixed",
+  "finding": "Ordered waters cannot be held as fixed scenery in this framework. Adding each crystal's own waters to the offset collapses the held-out score: P1908 falls from 1.9169 to 0.3752 with the solvent term and 0.2004 without, P2385 from 1.3536 to 0.2070, P0604 from 1.5353 to 0.2924. The reason is that the swap is not an addition but an exchange, about 20 per cent of the atom content plus some 10 per cent in solvent, because the reference model's five hundred-odd waters have to come out as the crystal's own go in. The ligand-only arm, where the content is genuinely added rather than exchanged, is the measurement that answers the question.",
+  "suggestion": "State the limit where the method is described: content that replaces part of the reference cannot be treated as an offset, so the perturbative series is defined against a fixed solvent model. This also bears on how much of the fields' signal the water model could be absorbing.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R58"
+  ]
  }
 ]
