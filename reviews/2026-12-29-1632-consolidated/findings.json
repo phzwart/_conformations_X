@@ -797,5 +797,18 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F63",
+  "severity": "note",
+  "where": "my own analysis of the apo coefficients",
+  "finding": "The spread of the per-crystal numbers in the reported fit is three-dimensional, not one-dimensional. The six numbers (three displacement, three modifier) carry 34, 33 and 32 per cent of the correlation spread in their first three directions and 1, 0 and 0 per cent in the last three, so displacement and modifier are locked together and the ensemble has three degrees of freedom rather than six. The crystals at the edge of the distribution do not share one shape: the two most extreme fields point almost identically (P0102 and P0113, cosine 0.96; P0091 and P0100, 0.95) within each of two groups that are anti-aligned with each other (-0.35 to -0.47). Amplitude and unusualness are separable: amplitude spans 0.00225 to 0.01469 A across the 34 crystals, 6.5-fold, and correlates with the Mahalanobis distance at r = 0.713, but P0100 reaches distance 12.92 on an amplitude of 0.00658 A, below the apo mean of 0.00696, and five crystals exceed the mean amplitude while sitting in the quietest half of the distances. Splitting the 34 by field direction gives 17 against 17 with mean c of 39.5543 and 39.5226 against an apo spread of 0.0504, so direction is not a restatement of the lattice response. Every extreme picks out the same regions, B1 and A3 at the termini, B70-B72, B99-B107 and B169, so what differs between crystals is the combination and sense of a fixed set of soft places.",
+  "suggestion": "If the agreement result or the limitations describe the ensemble as one breathing mode, correct that: it is three comparable modes with displacement and order locked together. Report amplitude and direction separately wherever a distance is quoted, since the two come apart.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R43",
+   "R44"
+  ]
  }
 ]
