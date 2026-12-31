@@ -835,5 +835,18 @@
   "receipts": [
    "R47"
   ]
+ },
+ {
+  "id": "F66",
+  "severity": "note",
+  "where": "general, the relation to published Mac1 flexibility",
+  "finding": "Checked the regions the fit picks out against the two Fraser-group papers that report Mac1 conformational heterogeneity. B99-B107 overlaps directly and in two independent ways: Schuller 2021 describes a flexible side-chain network of Phe132, Asn99 and Lys102 that ADP-ribose binding locks into one conformation, with a 2 A shift in the Phe132 loop, and Correy 2022 reports the Lys102 loop gaining backbone disorder from pH 4 to 10. B169 falls in the 156-169 helix whose disorder rises with pH, and inside the 165-170 stretch excluded there from B-factor normalisation for high B; B1 and A3 fall inside residues 1-10, excluded on the same grounds. The residues those papers emphasise most are absent from the fit's list, and that absence should be stated specifically: Asp22 and Phe156, the two most flexible at the adenosine site, with residues 155-159 modelled as two backbone conformations and Phe156 needing three; His45, which shifts 8 A at pH 4; Ile131, whose loop takes a low-occupancy alternative conformation in protomer B at pH 4; and Tyr42. Those are side-chain alternates at the active site, a different observable from a smooth backbone field at 10 to 20 A. B70-B72, the largest displacement in the fit, is named as mobile in neither paper, though Correy 2022 reports a close contact from Ala69 of a symmetry mate that rotates the Ile131 side chain into the phosphate water position, and backbone deuterium occupancy differing between crystal forms for the 50-70 helices, 82 per cent in P2(1) against 52 per cent in C2. Correy 2022 also reports a pH-dependent contraction along c in the same P4(3) form as these crystals.",
+  "suggestion": "Add a short paragraph relating the regions to the published heterogeneity, naming both the overlap and the residues that do not overlap, and the difference in observable that explains the latter. The c-axis response in the same crystal form is worth citing beside the lattice-coupling limitation. Verify each residue number against the typeset papers first: these came through a connector's full text.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R48",
+   "R49"
+  ]
  }
 ]
