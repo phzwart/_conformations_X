@@ -873,5 +873,17 @@
    "R51",
    "R52"
   ]
+ },
+ {
+  "id": "F69",
+  "severity": "note",
+  "where": "general, how the fields are described against normal modes",
+  "finding": "Describing the fitted fields as learned from the data without a prior is wrong, as the author pointed out. The basis is built from Gaussian kernels on Sobol inducing points, whitened by the Cholesky of the kernel Gram matrix and orthogonalised against rigid motion, strain and the coarser levels, so atoms are coupled by distance through the inducing points and then carried back to the atoms. That is a smoothness prior and a close relative of an elastic network. The difference from normal-mode refinement is what each fixes: an elastic network fixes the modes and their stiffness from the contact graph, while this construction fixes only the function space and lets the data choose the directions and their sizes, with one variance per level.",
+  "suggestion": "State the relation in those terms wherever the comparison with normal-mode refinement appears. The comparison remains a real test rather than a circular one, since the modes are not imposed, but the paper should not claim the fields carry no prior.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R53"
+  ]
  }
 ]
