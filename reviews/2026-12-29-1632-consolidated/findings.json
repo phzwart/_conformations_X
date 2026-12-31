@@ -860,5 +860,18 @@
   "receipts": [
    "R50"
   ]
+ },
+ {
+  "id": "F68",
+  "severity": "minor",
+  "where": "my own ligand-offset builder for the within-crystal arm",
+  "finding": "The bulk-solvent mask ignores ligand occupancy, which would have made the within-crystal test measure the wrong thing. For P1908 the solvent term contributes 1.768 per cent of protein scattering whether the ligand sits at occupancy 0.08 or at 1.00, while the atom term scales by exactly 12.50, which is 1/0.08; the same holds for P1936 at 0.20. So the masker empties the whole pocket of bulk solvent as though the ligand were fully present, while the ligand itself returns only 8 or 20 per cent of its electrons. In the offset as first built the solvent term therefore exceeds the ligand term, 1.768 against 0.828 per cent for P1908 and 2.427 against 1.861 for P1936, so the arm would mostly have reported pocket desolvation and would have looked like a strong effect. Separately, the ligand's atoms come to 0.83 to 1.86 per cent of protein scattering as a structure-factor ratio against the 0.098 to 0.36 per cent quoted earlier in this work; the earlier figure appears to be an occupancy-weighted electron share rather than a structure-factor share, which for P1908 comes to roughly 0.06 per cent.",
+  "suggestion": "Scale the mask difference by the ligand's occupancy, or compute the pocket change at full occupancy and weight it; the change moves the offset by more than a factor of two, so nothing should be read off the arm until it is applied and rechecked. Decide which of the two scattering-share quantities the paper means wherever that figure is quoted, and say which.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R51",
+   "R52"
+  ]
  }
 ]
