@@ -134,3 +134,52 @@ Replaced the counts with Monte-Carlo p-values, 5000 simulations each.
 
 ### 01:53 author
 "make it so"
+
+### 04:14 author
+Asked what distinguishes the apo crystals that sit furthest apart, or carry the highest coefficient
+distance: "what the differences in perturbation vectors for the apo crystals that are most far apart
+or have the highest Mahalanobis distance".
+
+### 04:18 agent
+Rebuilt the per-crystal fields from the reported fit and checked them first: raw coefficients against
+the field decomposition, difference 0.00e+00, and total rms 0.00751 A against the reported value.
+The spread is three-dimensional, 34/33/32 per cent against 1/0/0, with two anti-aligned groups at the
+edge rather than one mode turned up, and amplitude separable from direction. F63.
+
+### 04:20 author
+"start building the tools to make that work with the ligands and the waters back in"
+
+### 04:23 author
+Stopped the build from the chat while returning to voice, then asked for it to be restarted.
+
+### 04:26 author
+Asked whether the random-field and permutation controls are rigorous enough to establish that the
+fields are evidence of real motion.
+
+### 04:27 agent
+Said the controls carry "the fields catch real signal" but not "this is motion", since a random-field
+null separates directions from parameter count and nothing more: lattice response, order leaking in
+through the 0.94 collinearity with the modifier, and one batch on one day all remain.
+
+### 04:29 author
+Corrected the claim that the fields are learned without a prior: "I am building in essence also an
+elastic network but that is extrapolated out to inducing points that then extrapolate in to see
+alphas again." F69, agreed in session.
+
+### 04:31 author
+On the pH-driven c-axis contraction: "Not necessarily pH or whatever it is, but it is more that these
+are motions that we have, that we can track." The driver is a separate question from the tracking.
+
+### 04:33 author
+"Any of the other results that we just discussed, can you push this to the repo?"
+
+### 04:38 agent
+Recorded F63 to F69 with receipts R43 to R53, one commit each; no paper text changed. The within-crystal
+arm stopped at its validation gates: the stored held-out scores do not regenerate (F67), and the
+bulk-solvent mask ignored ligand occupancy, which would have made the arm measure pocket desolvation
+rather than ligand placement (F68).
+
+### 04:40 author
+Asked how partial occupancy is handled in ordinary refinement, then: "do the stuff that you need to do
+in order to get the results and the baselines correct", away for about two hours. Both arms to be
+recomputed from one script, with the mask difference weighted by the ligand's occupancy.
