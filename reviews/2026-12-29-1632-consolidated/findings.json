@@ -1035,5 +1035,17 @@
   "receipts": [
    "R64"
   ]
+ },
+ {
+  "id": "F82",
+  "severity": "major",
+  "where": "main.tex, Results and the limits paragraph",
+  "finding": "The lattice coupling was filed as a limitation, which has the causality backwards. A cell is built from the molecules that fill it, so conformation and packing are two readings of one thing and a field that tracks crystal contacts reports the structure. The paper already carried the evidence for this and drew the weaker conclusion from it: the c edge accounts for 27.2 per cent of the across-crystal variance in the fields and 25.5 per cent in the independently refined models, which places the coupling in the structures rather than in the parameterisation, and at the 431 atoms within 5 angstroms of a symmetry copy the displacement carries a net radial component against the neighbouring molecule, mean cosine 0.160 and 0.167 for the first two fields against 0.063 for random fields of the same smoothness, p = 0.004 for both. This also explains the failed cell correction recorded earlier: regressing the cell out of the coefficients removes part of the signal, so its failure has a cause beyond extrapolation from a narrow range.",
+  "suggestion": "Moved into Results as its own paragraph, since a molecule breathing against its own lattice is a quantity no single crystal reports and is the strongest candidate for what the series teaches. The limits paragraph keeps what still limits: linearity in structure factors, the separation of restraint-induced from unmodelled plasticity, the fixed solvent model, one campaign on one protein in one lattice, and the point that conformation and packing being mutually determined leaves open which of the two leads.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R47"
+  ]
  }
 ]
