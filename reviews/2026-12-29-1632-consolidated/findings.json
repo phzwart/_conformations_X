@@ -885,5 +885,18 @@
   "receipts": [
    "R53"
   ]
+ },
+ {
+  "id": "F70",
+  "severity": "major",
+  "where": "main.tex, the ligand paragraph and tab:hits",
+  "finding": "The within-crystal test returns a clean negative. Holding each crystal's own ligand in place as fixed scenery, with the occupancy-weighted solvent term, moves the refined coefficients nowhere: the distance median goes from 20.56 to 22.74, slightly further from the apo centre rather than nearer, with four of the eight crystals moving toward it and four away (Wilcoxon p = 0.383, sign test p = 1.000); the held-out score median falls slightly, 1.7209 to 1.6987 (p = 0.148); the displacement amplitude is unchanged at 0.01022 against 0.01042 A. Six of the eight sit above the apo maximum in both arms. The test had the power to see an effect: the ligand contributes 0.83 to 2.25 per cent of protein scattering against a deformation that changes the structure factors by about 1.9 per cent at 2.5 A, so this is a real negative rather than an underpowered one. The elevation of the ligand crystals is therefore a structural difference in those crystals, not unmodelled ligand density pulling the fields.",
+  "suggestion": "This settles the attribution that F64 left open, and it is the stronger result: the series responds to a real change in the ligand-soaked crystals, and the response survives accounting for the ligand's own scattering. Say that explicitly rather than reporting the distance as a ligand detector. Per-crystal distances are noisy between reflection halves (P1908 gives 17.96 and 31.27, P2385 21.69 and 52.06), so quote the group medians and not individual values.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R55",
+   "R57"
+  ]
  }
 ]
