@@ -114,13 +114,11 @@ Model & Held-out reflections & Held-out crystals & Held-out crystals \\
 \midrule
 Fixed coefficients, $K=3$ & \chk{+0.168 / +0.175} & \chk{+0.200} & \chk{33/34} \\
 Random coefficients, $K=3$ & \chk{+0.163 / +0.159} & \chk{+0.201} & \chk{33/34} \\
-Random coefficients, $K=8$ & \chk{+0.094 / +0.109} & \todo{} & \todo{} \\
-Random basis, $K=3$ & \todo{} & \todo{} & \todo{} \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-A rank of three is supported on both held-out partitions; a rank of eight overfits (\Tabref{tab:mac1}). Random and fixed coefficients predict equally well on held-out crystals, with a median difference of \chk{$-0.013$}, and the random-effect version is retained because it supplies the ensemble distribution against which new crystals are judged. The rank-8 fit contains the rank-3 subspace, with principal cosines of \chk{0.98, 0.94 and 0.91}. Each layer of the deformation is held out the same way. Rigid motion, strain, the three displacement fields and the three modifier fields each raise the predictive likelihood of crystals left out of the fit, the three displacement fields together being worth \chk{+0.0199} per observation over strain in \chk{34} of \chk{34} crystals and the three modifier fields a further \chk{+0.0153} in \chk{34} of \chk{34}, while randomised fields of equal dimension give \chk{-0.0001} for the displacement and \chk{+0.0009} for the modifier, improving \chk{14} and \chk{20} crystals; the fitted displacement fields beat randomised ones of the same size and smoothness by \chk{+0.0200} per observation in \chk{34} of \chk{34} (\Appref{app:layers}).
+Rank three is supported on both held-out reflection partitions, where rank eight falls to \chk{+0.094} and \chk{+0.109} per observation while containing the rank-three subspace, at principal cosines of \chk{0.98}, \chk{0.94} and \chk{0.91}. The fitted coefficients say as much on their own: their spread collapses onto three directions carrying \chk{34}, \chk{33} and \chk{32} per cent of the correlation, with the remaining three at \chk{1}, \chk{0} and \chk{0}, in the fit over all \chk{34} crystals and in each of the six folds. Random and fixed coefficients predict equally well on held-out crystals (\Tabref{tab:mac1}), with a median difference of \chk{$-0.013$}, and the random-effect version is retained because it supplies the ensemble distribution against which new crystals are judged. Each layer of the deformation is held out the same way. Rigid motion, strain, the three displacement fields and the three modifier fields each raise the predictive likelihood of crystals left out of the fit, the three displacement fields together being worth \chk{+0.0199} per observation over strain in \chk{34} of \chk{34} crystals and the three modifier fields a further \chk{+0.0153} in \chk{34} of \chk{34}, while randomised fields of equal dimension give \chk{-0.0001} for the displacement and \chk{+0.0009} for the modifier, improving \chk{14} and \chk{20} crystals; the fitted displacement fields beat randomised ones of the same size and smoothness by \chk{+0.0200} per observation in \chk{34} of \chk{34} (\Appref{app:layers}).
 
 \begin{figure}[t]
 \centering
@@ -139,6 +137,21 @@ A rank of three is supported on both held-out partitions; a rank of eight overfi
 \end{figure}
 
 \paragraph{Agreement with independent refinement.} A series fitted without restraints affords a test the maps leave open: every crystal of the campaign also carries a model refined on its own, under stereochemistry the series never sees. Displacements from the warp field of a three-level fit, taken jointly with the modifier fields, are set against the displacement of each crystal's refined model from the reference, over all \chk{2542} protein atoms of the \chk{34} ground-state crystals (\Figref{fig:overlap}). That fit is truncated at \chk{2.5}\,\AA, which keeps it cheap and holds the data beyond that limit out of the model. Matched crystals give a mean cosine of \chk{0.28}, against \chk{-0.02} with the crystal labels permuted, \chk{8.4} null standard deviations above zero over \chk{20000} derangements. Every length scale carries part of it, from \chk{0.23} at \chk{20}\,\AA\ to \chk{0.10} at \chk{10}\,\AA. Rigid motion and strain agree with nothing, at \chk{-0.00} and \chk{+0.03} against null standard deviations of \chk{0.003} and \chk{0.050}. Removing each crystal's $c$ edge from both sides, coordinate by coordinate, leaves the mean cosine at \chk{0.25} and \chk{9.5} null standard deviations above zero, so the agreement is not the two sides following the cell. The overlap is partial, which \Figref{fig:approach} predicts: a restrained model population spreads along the soft modes of its restraint network whatever the data hold. Amplitudes set the same bound, the fitted field standing at \chk{0.0075}\,\AA\ rms per atom, with a jackknife standard error of \chk{0.0008} over the six crystal folds, against a coordinate error of \chk{0.030}\,\AA\ for the individual models, so the agreement belongs to the \chk{34} crystals together.
+
+\subsection{Stability of the estimate}
+\label{sec:res_stability}
+
+\paragraph{What the estimate survives.} A field read from a single fit carries no evidence of its own
+stability, so the estimate is varied where it could reasonably differ. Dropping a sixth of the crystals
+leaves the per-residue amplitude profile in place, reproducing across the six folds at \chk{0.979} to
+\chk{0.995}. The treatment of the solvent is the sharper variation, since the reference carries
+\chk{582} ordered waters that the fields otherwise move with the rigid part alone. Letting those waters
+and the edge of the bulk solvent ride the same displacement raises the predictive likelihood of every one
+of the \chk{34} held-out crystals, by \chk{+0.0119} to \chk{+0.0139} per observation across the layers,
+and returns the same field: the two fits agree at a cosine of \chk{0.944} over all crystals and atoms,
+with per-crystal values from \chk{0.934} to \chk{0.952}, while the amplitude moves from \chk{0.00751}
+to \chk{0.00761}\,\AA\ and the modifier coefficients correlate at \chk{1.00}, \chk{0.999} and
+\chk{0.998}.
 
 \begin{figure}[t]
 \centering
