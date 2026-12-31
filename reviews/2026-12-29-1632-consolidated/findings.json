@@ -993,8 +993,8 @@
   "severity": "major",
   "where": "main.tex, the abstract and the introduction",
   "finding": "Disorder is not motion, and the paper's language does not keep them apart. What the series measures is displacement between crystals, which is conformational difference, and a multiplier on atomic B, which is disorder mixing thermal vibration with static heterogeneity. Calling either motion imports the structure-correlation premise, that a population of structures samples the coordinate a single molecule traverses. That premise is what the anisotropy comparison would have probed, and the comparison is inconclusive (F77). The simulation is the exception: there a displacement is planted by construction, so motion is defined and the word is earned. The Mac1 results carry the word without that warrant, in the abstract and twice in the introduction.",
-  "suggestion": "Keep motion where there is ground truth, in the simulation and its figure, and name the measured object elsewhere: reproducible conformational variation across a near-isomorphous series. The claim then rests on what was shown rather than on an interpretation, and the structure-correlation step becomes an explicit open question instead of a silent assumption.",
-  "status": "open",
+  "suggestion": "Resolved by naming the object plasticity, which states the capacity for conformational variation without importing a time axis, and which matches how the author frames the wider programme. Changed in the abstract twice, in the introduction four times, in the Figure 2 caption where displacement was called motion, and in the limits where unmodelled motion became unmodelled plasticity. Motion is kept where a displacement is planted by construction, in the simulation, its figure and the appendix, and in the technical term rigid motion. The Discussion's closing line now says that a field transferring beyond its resolution range describes a distribution over structures, which also removes a negation pair.",
+  "status": "edited",
   "commits": [],
   "receipts": [
    "R62"
