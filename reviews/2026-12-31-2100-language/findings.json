@@ -1,0 +1,70 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "main.tex, the contribution paragraph of the Introduction",
+  "finding": "The contribution was a lettered inline list of noun phrases, '(i) A statement of the problem: ... (iv) A route back to models'. Neither the geometry manuscript nor the accountable-experiments manuscript uses a lettered inline list anywhere; both name each part in its own ordinal sentence, as in 'The protocol we develop has three parts. The first is the measurement plan: ... The second part is the set of claims ... The third part is a budget'.",
+  "suggestion": "Rewritten as four sentences in that form, opening 'The work we report has four parts.' The section cross-references moved out to the roadmap sentence so they are not stated twice.",
+  "status": "edited",
+  "commits": [
+   "e4195db"
+  ],
+  "receipts": [
+   "R1",
+   "R2"
+  ],
+  "author_decision": "agreed in session"
+ },
+ {
+  "id": "F2",
+  "severity": "major",
+  "where": "main.tex, the end of the Introduction",
+  "finding": "The introduction ended on the multiple-isomorphous-replacement sentence with no section roadmap. Both manuscripts close their introduction by naming what each section does: 'Section 2 places the work among adaptive mapping and distribution-free inference, Section 3 describes the protocol and its guarantee, Section 4 the datasets, predictors and scores...' and 'The Discussion sets out what geometry guarantees and what a model adds to it'.",
+  "suggestion": "One closing sentence added naming the Method, the two Results subsections and the Discussion, impersonal as in both manuscripts.",
+  "status": "edited",
+  "commits": [
+   "a991c27"
+  ],
+  "receipts": [
+   "R1",
+   "R2"
+  ],
+  "author_decision": "agreed in session"
+ },
+ {
+  "id": "F3",
+  "severity": "note",
+  "where": "main.tex, throughout",
+  "finding": "First-person plural runs at 1.5 per ten thousand words (one instance in 6770) against 9.4 in the geometry manuscript and 11.5 in the accountable manuscript.",
+  "suggestion": "No edit. The author's stated rule keeps method steps impersonal and reserves first person for the authors' own contributions, which is what the paper does; the two manuscripts concentrate their first person in the what-the-paper-does sentence and in a framework outline, and their closing roadmaps are impersonal. The structural forms now match. Raising the count by inserting pronouns would satisfy a measurement and not the style.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "note",
+  "where": "main.tex, throughout",
+  "finding": "Negation markers run at 60.6 per ten thousand words against 27.1 and 45.4 in the two manuscripts.",
+  "suggestion": "No edit proposed. The densest instances carry the claim: 'No crystal is refined, so no restraint enters the estimate of variability' and 'The tests that earn trust are the ones that report nothing when nothing has moved'. A paper whose results rest on what its nulls reject will sit above a paper about what a geometry delivers, and rewriting these positively would cost the claim.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F5",
+  "severity": "minor",
+  "where": "main.tex, three places",
+  "finding": "Three 'rather than' constructions, against one in the geometry manuscript and none in the accountable manuscript. Two were written in the same session as the R-free appendix.",
+  "suggestion": "Recorded, not edited. Below the level that warrants a change, noted so it does not accumulate.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ }
+]
