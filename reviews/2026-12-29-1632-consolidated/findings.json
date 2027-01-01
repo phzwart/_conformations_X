@@ -1047,5 +1047,15 @@
   "receipts": [
    "R47"
   ]
+ },
+ {
+  "id": "F83",
+  "severity": "minor",
+  "where": "main.tex, the ground-state set description",
+  "finding": "The provenance argument was stated slightly wrong and carried an open check that cannot pay. The text said only intensities and one reference model enter the fit, while each crystal's own automatic refinement does enter, through the per-chain rigid superposition that places the reference into that crystal's frame. The argument survives the correction and is stronger for it: those refinements come from one automatic pipeline across all 34 crystals, so no modelling-choice variation reaches the coefficients. The check the placeholder called for, whether the coefficients separate the two clusters of deposited Mac1 models, has nothing to find for the same reason, since the 34 crystals are one campaign on one day through one pipeline and the fields are fitted to intensities.",
+  "suggestion": "Placeholder cut and the sentence corrected to name the one place a per-crystal model enters and why it carries no provenance. The deposited-model point stays as the single sentence in the introduction.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
