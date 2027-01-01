@@ -1083,5 +1083,15 @@
    "R26",
    "R65"
   ]
+ },
+ {
+  "id": "F86",
+  "severity": "major",
+  "where": "main.tex, the abstract, the rank paragraph, Figure 2's caption and the appendix",
+  "finding": "The abstract named no result. It gave the order of the work, data side first and models afterwards, and the honesty of the tests, and stopped: no Mac1, no field, no number, no finding, while the paper now delivers three comparable directions, an agreement with independent refinement at 0.28 and 8.4 null standard deviations, fields holding in crystals no fit saw, and a molecule breathing against its own lattice. It also promised that models enter afterwards as hypotheses tested against the description, which the Discussion only sketches. Four smaller faults went with it: the rank paragraph restated the whole lower block of the appendix layer table in the same units, Figure 2's caption gave the arrow magnification as 260-fold where the figure was drawn at 300, and six antithesis constructions stood in the introduction, Method, the component definition, Figure 2's caption and the whitening appendix.",
+  "suggestion": "The abstract keeps its opening and its closing line and now carries the results between them, with the route back to ensembles named as a sketch. The rank paragraph keeps the claim and sends the numbers to the appendix, where the table and its paragraph already hold them. One antithesis construction is left in the whitening appendix, where it names two candidate causes and carries content rather than rhetoric.",
+  "status": "edited",
+  "commits": [],
+  "receipts": []
  }
 ]
