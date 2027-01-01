@@ -1156,5 +1156,32 @@
    "R68"
   ],
   "author_decision": "agreed in session"
+ },
+ {
+  "id": "F92",
+  "severity": "major",
+  "where": "main.tex, Results (Stability of the estimate) and a new appendix",
+  "finding": "The paper reported held-out log-likelihood gains with nothing to anchor them for a reader who judges a model by R-free, which invited the obvious referee question. Measured by scaling the fitted displacement field with every nuisance held, the response follows G t(2-t) with G = 0.02158 per observation against 0.02159 measured at t=1, and R-free follows the field in the same direction to a minimum at the same amplitude, improving by 3.5e-05 where the likelihood gains 117 log units over 5410 held-out reflections. R-free's standard error on that partition is 0.00163, so the improvement is one forty-seventh of its noise, and an amplitude of 0.146 A, nineteen times the fitted field, would move it by one standard error.",
+  "suggestion": "Added as a Results paragraph with the headline numbers, pointing to a new appendix that derives the weighting difference, states the Neyman-Pearson result (neyman1933, verified) with the profiled-nuisance caveat, and reports the two normality results.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R69",
+   "R70"
+  ],
+  "author_decision": "agreed in session"
+ },
+ {
+  "id": "F93",
+  "severity": "important",
+  "where": "the framing of the weighting argument",
+  "finding": "The intended claim was that R places its information weight on strong intensities. The measurement does not support it: over 367874 held-out reflection contributions sorted by |Fo|, R-free's response is close to uniform, its strongest half carrying 51.6 per cent and its quintile shares running 0.194, 0.192, 0.193, 0.202, 0.219, so the strongest quintile pulls only 1.13 times the weakest. The asymmetry runs the other way: the likelihood's quintile shares are 0.287, 0.225, 0.185, 0.164, 0.139, drawing 2.1 times as much from the weakest quintile as from the strongest.",
+  "suggestion": "The appendix states the measured direction, that the likelihood draws disproportionately from weak reflections rather than that R neglects them, with the caveat that the per-shell scale is held and the bins mix resolution shells. A claim of magnitude-weighted R would have been checkable and wrong.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R69"
+  ],
+  "author_decision": "agreed in session"
  }
 ]
