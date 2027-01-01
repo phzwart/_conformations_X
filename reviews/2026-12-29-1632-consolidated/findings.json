@@ -1069,5 +1069,19 @@
   "receipts": [
    "R65"
   ]
+ },
+ {
+  "id": "F85",
+  "severity": "major",
+  "where": "main.tex, introduction, validation, Results captions and the reproducibility statement",
+  "finding": "Eight faults left by the cut material and by numbers that did not agree with each other. The contribution list promised real-space maps of the series components, where Figure 2 draws arrows and a colouring and no map figure survives. The validation paragraph and the reproducibility statement both described the site likelihood-ratio tests, which went with the detection material. The agreement paragraph said the 2.5 angstrom truncation holds the data beyond that limit out of the model, which was the setup for the cut transfer test. The introduction compared the field with the models at 0.0074 angstroms, a four-level figure, where three levels give 0.0058, and it called the models' spread from the reference their coordinate error, which is a different quantity from the 0.030 angstrom coordinate ESU quoted later, so the paper used one term for both. The Figure 2 caption put the copy-B modifier amplitude at twice copy A's where the text says 1.55 times, the measurement being 0.0188 against 0.0121. The caption and the text both gave the inter-copy agreement of 0.33 and 0.56 against a shuffled 0.00. The text claimed B70 to B72, B98 to B100 and B133 to B134 are the regions Figure 2 marks, where B133 to B134 is marked nowhere.",
+  "suggestion": "All corrected. The inter-copy agreement now sits in the caption alone, where the panels show it, and the text keeps the copy-B asymmetry with its covariate control. The validation paragraph gains the sign test over crystals, which is now what sets the rank alongside held-out likelihood and the principal angles.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R18",
+   "R26",
+   "R65"
+  ]
  }
 ]
