@@ -1093,5 +1093,19 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F87",
+  "severity": "major",
+  "where": "main.tex, end of Results",
+  "finding": "The paper reported every control that passed and none that failed, while three checks bearing directly on its claims came back empty. The overlap between the regions the fields pick out and the residues reported as mobile in room-temperature and multi-temperature work on the same protein does not survive its null: decisive over all residues, p = 0.0488 with the termini set aside, and 0.999, 0.336, 0.166 and 0.041 within quartiles of the reference B, combining to 0.14, so the reference B accounts for it. Within B99 to B107 only B102 stands out in displacement, B99 ranking 51st to 63rd and B106 204th to 226th of 336 residues across the six folds. The direction of the fields bears no relation to refined anisotropic displacement parameters, at mean absolute cosine 0.447 with the major axis over the eight anisotropically refined crystals, 0.95 null standard deviations below random smooth fields and 1.5 below a rotation of the anisotropy, with the null spread bounding the detectable effect at some eight per cent. A reader who sees these regions will make the literature connection unaided, so silence would let them assume a check that was made and failed.",
+  "suggestion": "Added as a closing Results paragraph, with the author's reading of what a null means at these amplitudes: an absence of evidence divides into the plasticity lying outside what the basis represents and its leaving no mark the data carry, and neither licenses its absence. Correy 2022 added to the bibliography, DOI checked. This also answers the author's rule that residues which are not significant be named as specifically as those which are.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R59",
+   "R60",
+   "R62"
+  ]
  }
 ]
