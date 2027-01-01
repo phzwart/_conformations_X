@@ -1,0 +1,17 @@
+[
+ {"id": "F1", "severity": "major", "where": "main.tex:96",
+  "quote": "within crystals, a tenth of reflections is withheld (\\emph{held-out reflections})",
+  "finding": "The within-crystal split is a half, not a tenth, and both halves serve in turn. The scoring routine draws the mask as a fair coin over reflections and runs the fit twice, fitting on one half and evaluating on the other, then swapping. The counts bear this out: 5365 evaluated against 5461 fitted for a typical crystal, against about 10830 reflections in all. The paper states the correct figure elsewhere, writing that the half of a crystal's reflections that fits the coefficients numbers some 5400, so the Method contradicts the Results.",
+  "suggestion": "State that the reflections are split in half and that each half is scored against coefficients fitted on the other.",
+  "status": "open", "commits": [], "receipts": ["R1"]},
+ {"id": "F2", "severity": "major", "where": "main.tex:88",
+  "quote": "Rigid motion and strain are built for that orthogonalisation and fitted per crystal, leaving the series to ride on the \\chk{450} warp columns alone.",
+  "finding": "Strain is fitted per crystal and every warp level is orthogonalised against it, twice, before the series sees the data. A unit-cell change produces a homogeneous strain to first order, so the component of the plasticity that tracks the cell is removed per crystal and cannot appear in the shared fields. The Method describes this as absorbing lack of isomorphism into nuisance terms. The Discussion then says that conformation and packing are mutually determined and that the coupling leaves open which of the two leads, and the Results report what the lattice says through the contacts. A reader who takes those together may ask why the estimator removes the cell-correlated part of the signal before asking what the lattice reports.",
+  "suggestion": "Say plainly in the Method that the series is orthogonal to homogeneous strain by construction, so the fields carry the non-affine part of the plasticity, and note what that costs for the cell-coupling question raised in the Discussion.",
+  "status": "open", "commits": [], "receipts": ["R2"]},
+ {"id": "F3", "severity": "major", "where": "main.tex:94",
+  "quote": "Basis uncertainty is carried forward by a delete-$d$ jackknife over crystal folds; its leading directions enter every crystal's model as extra components with unit-variance coefficients",
+  "finding": "This does not appear to describe the fits the paper reports, on two counts. The uncertainty carried into the held-out scoring is a per-reflection variance added to the predictive variance, taken from the covariance returned by the expectation-maximisation step, and the snapshot handed to the scoring routine carries a component block of zero width, so no extra components are fitted per crystal there. The resampling index in the code varies the seed of the Sobol centres, which resamples the basis rather than deleting crystals, and every reported fit uses the first draw alone. The author should confirm: the estimation path was not read end to end, and a jackknife step elsewhere cannot be ruled out from what was checked.",
+  "suggestion": "Confirm what the reported fits carry, and describe that. If the uncertainty enters as an inflated predictive variance, say so, since a variance inflation and a fitted component are different claims about what the held-out numbers already account for.",
+  "status": "open", "commits": [], "receipts": ["R3"]}
+]
