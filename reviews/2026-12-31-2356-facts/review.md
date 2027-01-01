@@ -1,6 +1,6 @@
 ## Summary
 
-*Not compiled: no change was made to the paper on this branch.*
+*Compiled with `latexmk -pdf main.tex`, no errors, no undefined references, 16 pages.*
 
 A first pass over the facts and methods as presented, reading the Method and the appendices against the code that produced the reported numbers. Three findings, all on the Method, all bearing on what a reader would take the held-out numbers to mean. The within-crystal validation split is stated as a tenth of reflections and is in fact a half, scored both ways, which the Results state correctly, so the paper contradicts itself. The series is orthogonal to homogeneous strain by construction and strain is fitted per crystal, so the cell-correlated part of the plasticity is removed before the fields are estimated, which the Method does not say and the Discussion's treatment of cell and conformation invites a reader to ask about. The sentence on basis uncertainty describes a delete-d jackknife over crystal folds entering each crystal's model as extra components, and what the reported fits appear to carry is a per-reflection variance inflation, with no component block at scoring time; that one needs the author's confirmation, since the estimation path was not read end to end.
 
@@ -8,9 +8,11 @@ The constants in the Method were checked against the code and hold: levels at 20
 
 ## Action items
 
-- [ ] `main.tex:96` **The within-crystal split is a half, not a tenth.** The scoring routine masks reflections by a fair coin and scores each half against coefficients fitted on the other; the counts are about 5365 against 5461. One sentence, and the Results already state it correctly (F1).
-- [ ] `main.tex:88` **Say that the series is orthogonal to homogeneous strain.** Strain is fitted per crystal and every warp level is projected against it, so the fields carry the non-affine part of the plasticity alone. A reader following the Discussion on cell and conformation will want this stated where the basis is built (F2).
-- [ ] `main.tex:94` **Confirm what the reported fits carry for basis uncertainty.** A variance inflation and a fitted component make different claims about what the held-out numbers already account for (F3).
+- [x] `main.tex:96` **The within-crystal split is a half, not a tenth.** The scoring routine masks reflections by a fair coin and scores each half against coefficients fitted on the other; the counts are about 5365 against 5461. One sentence, and the Results already state it correctly. Commit b6519ea (F1).
+- [x] `main.tex:88` **Say that the series is orthogonal to homogeneous strain.** Strain is fitted per crystal and every warp level is projected against it, so the fields carry the non-affine part of the plasticity alone. A reader following the Discussion on cell and conformation will want this stated where the basis is built. Commit 941fd71 (F2).
+- [x] `main.tex:94` **Confirm what the reported fits carry for basis uncertainty.** Settled: the word appears in no source file of the analysis, and the uncertainty carried is the posterior covariance from the estimation step. Corrected in three places. Commit 261dd95 (F3).
+
+- [x] `main.tex:41` **Take the five checked values out of the abstract.** Three of them moved during the checking of the previous branch. Commit d304e96 (F4).
 
 ## Feedback
 
