@@ -70,5 +70,20 @@
   "receipts": [
    "R5"
   ]
+ },
+ {
+  "id": "F6",
+  "severity": "minor",
+  "where": "figures/fig1_urea.png",
+  "quote": "(a) Urea in two dimensions",
+  "finding": "The atoms were drawn as plain open discs, so the elements could not be told apart. Colouring them meant rebuilding the panels, because the code that drew the figure was not on disk. Two things came out of the rebuild. The keys in the stored arrow file use the panel letters of an earlier layout, in which b was the difference maps and c the refined structures, so reading them by panel letter draws the same vector in b and c; panel c takes the map-gradient vector, which matches the previous figure on three of four atoms. And panel b's component is reproducible from the 2000 refined displacements of each arm by singular value decomposition, at a cosine of 1.000000 with the stored vector and leading shares of 0.840 and 0.915 against the stored 0.840 and 0.915, so the figure now derives it rather than reading it. Panel a is a schematic of the perturbation applied, as the author confirmed, and carries no fitted quantity.",
+  "suggestion": "Colour the atoms by element from the bond lengths, keep the build code and its data in the repository, and write the figure as SVG with the PNG converted from it.",
+  "status": "edited",
+  "commits": [
+   "c9a9778"
+  ],
+  "receipts": [
+   "R7"
+  ]
  }
 ]
