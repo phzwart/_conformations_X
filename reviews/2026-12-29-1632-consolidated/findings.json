@@ -1057,5 +1057,17 @@
   "status": "edited",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F84",
+  "severity": "major",
+  "where": "main.tex, Method and the appendix layer table",
+  "finding": "The Method defined the superseded four-level basis while the Results use three. It gave 66, 135, 249 and 480 columns at 20, 14.1, 10 and 7.1 angstroms and said the modifier fields ride on 930 warp columns, where the reported fit has three displacement levels and 450 columns, as the agreement paragraph already stated. The 7.1 angstrom level is the one whose absence made Figure 4 unrebuildable. The appendix carried the matching error: the paragraph under the rebuilt layer table reported four warp fields at +0.0291 over strain against four random fields at -0.0002, while the table above it reports three displacement fields at +0.0199 and randomised fields at -0.0001. The table caption also said the lower block is measured against strain, while two of its five rows are measured against the per-copy contrast.",
+  "suggestion": "Corrected. The modifier levels, 16, 39 and 81 columns, are now named where the scalar field is defined, since they appeared nowhere. The appendix paragraph now carries the three-field numbers and the sign tests behind each field, with the fold-clustered p stated beside the per-crystal one.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R65"
+  ]
  }
 ]
