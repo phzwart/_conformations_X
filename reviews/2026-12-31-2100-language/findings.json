@@ -66,5 +66,18 @@
   "receipts": [
    "R2"
   ]
+ },
+ {
+  "id": "F12",
+  "severity": "note",
+  "where": "the fitted model against the manuscript",
+  "finding": "Three density components are fitted in every fold (KD = 3, F.T of shape 10830 by 3, per-shell variances nonzero) and the manuscript never mentions them. Across the 34 held-out crystals they are worth +0.2074 per observation over the three displacement and three modifier fields, improving 34 of 34, against +0.0371 for all six fields over strain, and a randomised basis of the same dimension returns +0.0057 in 20 of 34. That +0.2074 matches the stale Table 1 figure of +0.200 and +0.201, which is what the table was reporting before its rows were cut.",
+  "suggestion": "Left out of the manuscript by decision. The components are unconstrained and carry no physics, so a free basis fitted to the residual absorbs whatever is left there, and the randomised-basis control cannot separate signal from absorption when the competing hypothesis is absorption: a random basis spends the same parameters in arbitrary directions, while the fitted one searches for wherever residual lives. Their purpose is computational, a fast route to gradient maps common to the whole series, and the gradient framing is not explored in this work. The fields are unaffected, converging before the density layer is added and frozen when it enters, so every number the paper reports comes from the density-free fit. The test that would open this up is interpreting the gradient map itself; it is not attempted here. Keeping this on record matters because a density layer present in the fit and absent from the text is how the stale table survived two model changes.",
+  "status": "closed",
+  "commits": [],
+  "receipts": [
+   "R3"
+  ],
+  "author_decision": "leave as is, agreed in session"
  }
 ]
