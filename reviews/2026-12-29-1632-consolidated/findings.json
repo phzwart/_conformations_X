@@ -1119,5 +1119,17 @@
   "receipts": [
    "R66"
   ]
+ },
+ {
+  "id": "F89",
+  "severity": "major",
+  "where": "main.tex, the rank paragraph",
+  "finding": "The sequential stopping rule does not stop at three, and the paper presented three as the rule's answer. Computed from the fold fits, each crystal scored against a fit that excluded it, the fourth displacement component gains +0.0009 per observation in 27 of 34 crystals, sign test 4.1e-04 and Wilcoxon 1.4e-06, positive in all six folds for a clustered p of 0.016; the fourth modifier component gains +0.0005 in 29 of 34, sign test 1.9e-05, again six of six folds. A fifth displacement component was fitted over four of the six folds before the run was cut and gains +0.0003 in 18 of 24, sign test 1.1e-02, four of four folds at p = 0.062. The gains decay steeply, +0.0027 then +0.0009 then +0.0003 for displacement and +0.0010 then +0.0005 for the modifier, yet each clears zero on crystals the fit never saw. The two held-out axes disagree: rank eight loses on held-out reflection partitions while ranks four and five gain on held-out crystals.",
+  "suggestion": "Reported as a deliberate truncation. The paragraph now gives the rule, where it stops, and that the series is held at three below that bound on the steepness of the decay, and says plainly that settling what a series of this size resolves needs more crystals and validation able to separate a component that reports from one that absorbs. One question remains open for the author: whether the K of the low-rank series in Table 1 and the count of fitted fields are the same parameter, since the paragraph's first sentence rests on the table and its later sentences on the fields.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R67"
+  ]
  }
 ]
