@@ -246,5 +246,21 @@
   "status": "open",
   "commits": [],
   "receipts": []
+ },
+ {
+  "id": "F19",
+  "severity": "major",
+  "where": "main.tex:169",
+  "quote": "R-free follows the field in the same direction and reaches its minimum at the same amplitude",
+  "finding": "Read off the measured amplitude grid with no curve fitting and no selection, R-free places no optimum: its best value sits at zero amplitude for 28 of 68 held-out halves and at the largest amplitudes tested for 29, seven scattered between, while the likelihood peaks at the fitted amplitude in 40 of 68 with an interquartile range of 0.90 to 1.00. An earlier quadratic fit over a window of 0.4 to 1.6, keeping only the 16 crystals with an interior minimum, had put R-free's vertex at about twice the likelihood's; that was an artefact of the window and of discarding the curves with no interior minimum, which are the majority. The division is reproducible rather than noise: the two reflection halves of a crystal agree on the sign of R-free's slope in 31 of 34 crystals at a slope correlation of 0.951, tighter than the likelihood's own half-to-half correlation of 0.768, and it bears no relation to the deformation, giving Spearman +0.17 at p = 0.34 against the likelihood gain. The mechanism is the sign term already derived in the appendix: the field carries 50.6 per cent of held-out reflections toward their observed amplitudes at the median, over 48.4 to 53.1 per cent, so R's signed linear form is settled by a margin of half a per cent in the count while the likelihood's positive-definite quadratic form rises in all 68 halves. The first-order response predicts the measured change at a correlation of 0.970, agreeing in sign on 66 of 68.",
+  "suggestion": "Correct the main-text claim that the two statistics place the optimum at the same amplitude, and give the measurement and its mechanism in the R-free appendix.",
+  "status": "edited",
+  "commits": [
+   "1923c2e"
+  ],
+  "receipts": [
+   "R9",
+   "R10"
+  ]
  }
 ]

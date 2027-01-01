@@ -80,3 +80,20 @@ F15). The longer sentence pushed the main text onto a further page, so the seque
 numbers came out: the figure carries them, and they had come from separate fits and disagreed with it.
 Cleared the draft flag (F17). Found that the main text already runs about nine lines past the foot of
 page 8 against a six to eight page limit, which predates tonight and needs a cut (F18).
+### 23:37 author
+"add the rfree thing in the appendix and show that its minimum is elsewhere"
+### 23:39 agent
+The minimum is not elsewhere: read off the grid with no fitting and no selection, R-free places no
+optimum at all, its best value sitting at zero amplitude for 28 of 68 halves and at the largest
+amplitudes for 29. The earlier "twice the amplitude" came from a quadratic window and from keeping only
+the 16 crystals with an interior minimum. Reported rather than written.
+### 23:42 author
+On hearing the argmin is bimodal: "bimodal? that is *very* interesting", then approved running the
+mechanism test and adding the results.
+### 23:45 agent
+The split is reproducible, not noise: halves agree in 31 of 34 crystals at slope correlation 0.951. It
+is unrelated to the deformation, Spearman +0.17 at p = 0.34 against the likelihood gain. The mechanism
+is the sign term already derived in the appendix, confirmed at r = 0.970 between the first-order
+prediction and the measured change: the field carries 50.6 per cent of reflections toward their
+observations, so R is settled by half a per cent in the count while the likelihood rises in all 68
+halves. Corrected the main-text claim and added the appendix paragraph. Commit 1923c2e (F19).
