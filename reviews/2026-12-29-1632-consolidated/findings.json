@@ -1131,5 +1131,17 @@
   "receipts": [
    "R67"
   ]
+ },
+ {
+  "id": "F90",
+  "severity": "major",
+  "where": "main.tex, the data appendix",
+  "finding": "The last open todo asked for the reference model's PDB ID, and no such ID exists. The reference is data/UCSF-P0110/UCSF-P0110_phenix_refined_dimple-input.pdb, P4_3, cell 88.704 88.704 39.564, 3124 non-H atoms of which 582 are waters. It carries no HEADER, TITLE or DBREF record, only a Phenix 1.20.1 refinement remark, so it is a local refinement and not a deposited entry. A full-text search of RCSB PDB for UCSF-P0110 returns nothing, and the campaign's DMSO controls are not individually deposited. The download script dlref.py in the analysis directory takes every phenix_refined model by byte range from Zenodo record 6974665, archive mac1_pandda.zip, whose page gives the title 'PanDDA files from a ligand screen against the NSP3 macrodomain of SARS-CoV-2', authors Galen J. Correy and James S. Fraser, version 4, 27 June 2022, DOI 10.5281/zenodo.6974665, and whose description assigns the data to Gahbauer et al. 2022.",
+  "suggestion": "The todo is replaced by a description of the actual reference model. A second question follows and is left to the author: the 34 DMSO soaks are cited to schuller2021 in three places, while the archive they were taken from is the deposition for Gahbauer et al., PNAS 2023, 120(2) e2212931120, DOI 10.1073/pnas.2212931120, verified and not retracted.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R68"
+  ]
  }
 ]
