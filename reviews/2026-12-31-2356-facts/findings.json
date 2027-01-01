@@ -108,8 +108,8 @@
   "where": "main.tex:279",
   "quote": "with the reference amplitudes shrunk by a Wiener factor at \\chk{0.10} of their mean square",
   "finding": "The appendix documents the superseded computation. The maps were first built from least-squares intensity residuals and did not behave; an intensity change is about 2|F| times the amplitude change that produced it, so the component is reweighted reflection by reflection by |F|/(|F|^2 + lam), lam at a tenth of the mean |F|^2, which turns it into an amplitude difference. The appendix states the Wiener factor, and its level, but attaches it to the reference amplitudes used for the curvature instead, and says nothing of the 2|F| relation, which is the part a reader cannot reconstruct. Measured on the rebuilt simulation, weighting the component raises the map's agreement with the true difference map from 0.81 to 0.86 and the recovered displacement from 0.94 to 0.96. Shrinking the curvature instead makes it worse: against the planted rock the stored raw shift agrees at 0.929 and the stored shrunk shift at 0.899, so the panel as drawn, which uses raw, is the better of the two and needs no change.",
-  "suggestion": "Move the Wiener weight from the curvature to the component and state the 2|F| reason. Leave the figure as it is.",
-  "status": "open",
+  "suggestion": "Move the Wiener weight from the curvature to the component and state the 2|F| reason. Leave the figure as it is. Done: the weight now sits on the component, the 2|F| reason is stated, and the constant is written as varepsilon, since lambda already carries restraint stiffness in the same appendix. The figure is unchanged.",
+  "status": "edited",
   "commits": [],
   "receipts": [
    "R9"
