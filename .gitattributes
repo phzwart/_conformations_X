@@ -1,0 +1,6 @@
+data/mac1/coefficients.csv linguist-generated
+data/mac1/shared_fields.npz linguist-generated binary
+data/mac1/rfree_sensitivity.json linguist-generated
+reviews/**/results/** linguist-generated
+data/mac1/table1_recomputed.json linguist-generated
+data/mac1/prior_predictive.json linguist-generated

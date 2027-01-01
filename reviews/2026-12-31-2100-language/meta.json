@@ -1,0 +1,11 @@
+{
+ "paper_id": "3df5eb411e41b485e8cccb966461473ccf7338ea",
+ "review": "2026-12-31-2100-language",
+ "branch": "review/2026-12-31-2100-language",
+ "base_commit": "7b0d2b313d95b8da91030177ed6b5be93da0f3a6",
+ "agent": "claude-opus via Claude chat",
+ "author": "Petrus H. Zwart",
+ "started": "2027-01-01T05:00:00Z",
+ "ended": "2027-01-01T07:50:00Z",
+ "compiled": "latexmk -pdf -interaction=nonstopmode main.tex"
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "main.tex, the contribution paragraph of the Introduction",
+  "finding": "The contribution was a lettered inline list of noun phrases, '(i) A statement of the problem: ... (iv) A route back to models'. Neither the geometry manuscript nor the accountable-experiments manuscript uses a lettered inline list anywhere; both name each part in its own ordinal sentence, as in 'The protocol we develop has three parts. The first is the measurement plan: ... The second part is the set of claims ... The third part is a budget'.",
+  "suggestion": "Rewritten as four sentences in that form, opening 'The work we report has four parts.' The section cross-references moved out to the roadmap sentence so they are not stated twice.",
+  "status": "edited",
+  "commits": [
+   "e4195db"
+  ],
+  "receipts": [
+   "R1",
+   "R2"
+  ],
+  "author_decision": "agreed in session"
+ },
+ {
+  "id": "F2",
+  "severity": "major",
+  "where": "main.tex, the end of the Introduction",
+  "finding": "The introduction ended on the multiple-isomorphous-replacement sentence with no section roadmap. Both manuscripts close their introduction by naming what each section does: 'Section 2 places the work among adaptive mapping and distribution-free inference, Section 3 describes the protocol and its guarantee, Section 4 the datasets, predictors and scores...' and 'The Discussion sets out what geometry guarantees and what a model adds to it'.",
+  "suggestion": "One closing sentence added naming the Method, the two Results subsections and the Discussion, impersonal as in both manuscripts.",
+  "status": "edited",
+  "commits": [
+   "a991c27"
+  ],
+  "receipts": [
+   "R1",
+   "R2"
+  ],
+  "author_decision": "agreed in session"
+ },
+ {
+  "id": "F3",
+  "severity": "note",
+  "where": "main.tex, throughout",
+  "finding": "First-person plural runs at 1.5 per ten thousand words (one instance in 6770) against 9.4 in the geometry manuscript and 11.5 in the accountable manuscript.",
+  "suggestion": "No edit. The author's stated rule keeps method steps impersonal and reserves first person for the authors' own contributions, which is what the paper does; the two manuscripts concentrate their first person in the what-the-paper-does sentence and in a framework outline, and their closing roadmaps are impersonal. The structural forms now match. Raising the count by inserting pronouns would satisfy a measurement and not the style.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "note",
+  "where": "main.tex, throughout",
+  "finding": "Negation markers run at 60.6 per ten thousand words against 27.1 and 45.4 in the two manuscripts.",
+  "suggestion": "No edit proposed. The densest instances carry the claim: 'No crystal is refined, so no restraint enters the estimate of variability' and 'The tests that earn trust are the ones that report nothing when nothing has moved'. A paper whose results rest on what its nulls reject will sit above a paper about what a geometry delivers, and rewriting these positively would cost the claim.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F5",
+  "severity": "minor",
+  "where": "main.tex, three places",
+  "finding": "Three 'rather than' constructions, against one in the geometry manuscript and none in the accountable manuscript. Two were written in the same session as the R-free appendix.",
+  "suggestion": "Recorded, not edited. Below the level that warrants a change, noted so it does not accumulate.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F6",
+  "severity": "minor",
+  "where": "main.tex:66",
+  "quote": "\\Secref{sec:res_stability} what the lattice reports",
+  "finding": "The roadmap added in F2 pointed the lattice result at the stability section. The lattice paragraph sits in the Mac1 section, which begins before the stability section starts, so the roadmap sent the reader to the wrong subsection one commit after it was written.",
+  "suggestion": "Point the roadmap at the section that holds the lattice paragraph.",
+  "status": "edited",
+  "commits": [
+   "78eabde"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F7",
+  "severity": "minor",
+  "where": "main.tex, the limits paragraph",
+  "quote": "At the amplitudes sought an absence of evidence divides into two readings",
+  "finding": "Radiation damage goes unmentioned. A series of cryo datasets with differing exposure histories carries that alteration among the variation the coefficients report, and the campaign deposits no dose record. Raised independently by the crystallography reviewer of the mock review.",
+  "suggestion": "State radiation damage among the limits, without resting anything on a dose proxy.",
+  "status": "edited",
+  "commits": [
+   "64d8f35"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F8",
+  "severity": "minor",
+  "where": "main.tex:41",
+  "quote": "\\chk{0.66}",
+  "finding": "Two null-arm figures in the Introduction stood as bare numbers, indistinguishable from effect sizes at a glance.",
+  "suggestion": "Mark both as p-values.",
+  "status": "edited",
+  "commits": [
+   "bce32bf"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F9",
+  "severity": "major",
+  "where": "main.tex:116",
+  "quote": "Shared fields, fixed coefficients & \\chk{+0.200 / +0.201}",
+  "finding": "Table 1 carried figures from a model the paper no longer fits. Traced commit by commit: the numbers entered on 19 December, a density row was added on 28 December, the layer table arrived on 29 December, and the rebuild on the warp-plus-modifier fit on 30 December dropped the density row without recomputing. The recomputed median paired difference flips sign and falls by a factor forty.",
+  "suggestion": "Recompute every figure in the table on the current model and state the baseline in the caption.",
+  "status": "edited",
+  "commits": [
+   "58c394c",
+   "19a18f5"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F10",
+  "severity": "minor",
+  "where": "main.tex, the anisotropy null",
+  "quote": "the ground-state models are isotropic, which leaves the series with nothing of its own to test against",
+  "finding": "A reader who accepts the anisotropy null asks next about collective disorder. The campaign refines no TLS group, and a TLS axis is a within-crystal second moment obtained under restraints, so it is a different estimand from a cross-crystal plasticity field.",
+  "suggestion": "Answer the collective-disorder comparator beside the anisotropy null, on the estimand rather than on a measurement.",
+  "status": "edited",
+  "commits": [
+   "c6a064c"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F11",
+  "severity": "major",
+  "where": "main.tex:122",
+  "quote": "The distribution itself predicts a crystal outside the fit.",
+  "finding": "The claim that the series distribution carries content was asserted rather than tested: every reported gain fitted the held-out crystal's own coefficients. A prior-predictive test, with no coefficient of that crystal fitted and the prior variance folded into the predictive variance, was run to settle it.",
+  "suggestion": "Report the prior-predictive gain in the validation paragraph.",
+  "status": "edited",
+  "commits": [
+   "11cf269"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F12",
+  "severity": "note",
+  "where": "the fitted model against the manuscript",
+  "finding": "Three density components are fitted in every fold (KD = 3, F.T of shape 10830 by 3, per-shell variances nonzero) and the manuscript never mentions them. Across the 34 held-out crystals they are worth +0.2074 per observation over the three displacement and three modifier fields, improving 34 of 34, against +0.0371 for all six fields over strain, and a randomised basis of the same dimension returns +0.0057 in 20 of 34. That +0.2074 matches the stale Table 1 figure of +0.200 and +0.201, which is what the table was reporting before its rows were cut.",
+  "suggestion": "Left out of the manuscript by decision. The components are unconstrained and carry no physics, so a free basis fitted to the residual absorbs whatever is left there, and the randomised-basis control cannot separate signal from absorption when the competing hypothesis is absorption: a random basis spends the same parameters in arbitrary directions, while the fitted one searches for wherever residual lives. Their purpose is computational, a fast route to gradient maps common to the whole series, and the gradient framing is not explored in this work. The fields are unaffected, converging before the density layer is added and frozen when it enters, so every number the paper reports comes from the density-free fit. The test that would open this up is interpreting the gradient map itself; it is not attempted here. Keeping this on record matters because a density layer present in the fit and absent from the text is how the stale table survived two model changes.",
+  "status": "closed",
+  "commits": [],
+  "receipts": [
+   "R3"
+  ],
+  "author_decision": "leave as is, agreed in session"
+ },
+ {
+  "id": "F13",
+  "severity": "minor",
+  "where": "main.tex:116",
+  "quote": "Shared fields, fixed coefficients",
+  "finding": "\"Fixed\" and \"random\" are fixed-effect and random-effect labels that the paper never defined, and \"random\" carries the opposite sense everywhere else in it: a random orthonormal basis of matched variance, fields drawn at random to the same dimension, randomised fields of equal smoothness, random labels with the same group sizes. In Table 1 the same word marked the one line whose coefficients are not scrambled. A reader also takes fixed to mean settled in advance and random to mean picked somehow, which is neither row.",
+  "suggestion": "Name the rows for the only thing that differs between them: coefficients restrained by prior data against coefficients unrestrained, with the restraint defined in the paragraph and marked as drawn from data rather than from stereochemistry.",
+  "status": "edited",
+  "commits": [
+   "65d2222",
+   "723a82a",
+   "9332b1a"
+  ],
+  "receipts": [
+   "R4"
+  ]
+ },
+ {
+  "id": "F14",
+  "severity": "major",
+  "where": "main.tex:122",
+  "quote": "Random and fixed coefficients predict equally well on held-out crystals (\\Tabref{tab:mac1}), at a median paired difference of \\chk{$+0.0003$}",
+  "finding": "The paired difference is +2.5e-4 per observation, 26 of 34 crystals at rank three and 28 of 34 at rank eight, in the direction shrinkage requires. The text called the rows equal and then gave a signed figure, and the two row medians disagree in sign between ranks because the median of the differences is not the difference of the medians. Separately, the coefficient second moment is absorbed into the basis before scoring, so the coefficients carry unit spread and the prior-predictive rests on the fields with their fitted amplitudes rather than on a learned covariance.",
+  "suggestion": "State the comparison as a tie with the counting that makes it one, drop the signed difference, and name the amplitudes where the text points at the coefficient covariance.",
+  "status": "edited",
+  "commits": [
+   "cf2b6d8",
+   "723a82a"
+  ],
+  "receipts": [
+   "R5",
+   "R6"
+  ]
+ },
+ {
+  "id": "F15",
+  "severity": "major",
+  "where": "main.tex:122",
+  "quote": "where rank eight falls to \\chk{+0.094} and \\chk{+0.109} per observation",
+  "finding": "Recomputed on the current model with the displacement rank raised to eight, the two held-out reflection partitions give +0.1150 / +0.1074 with the coefficients fitted free and +0.1152 / +0.1076 shrunk, against rank three at +0.1137 / +0.1066 and +0.1138 / +0.1068. Rank eight rises on both partitions where the text says it falls, and the asserted figures are of the same vintage as the stale Table 1. Held-out crystals agree: warp eight over warp three is +0.0014 per observation in 34 of 34, sign test 1e-10, with the fifth, sixth and eighth components individually not significant. Both held-out axes therefore favour the higher rank marginally, so the sentence framing the truncation as a disagreement between axes no longer holds.",
+  "suggestion": "Rewrite the rank-eight claim on the recomputed figures and rest the truncation on the coefficient spectrum, on the flatness of the gain past the third component, and on the absence of a validation separating a reporting component from an absorbing one.",
+  "status": "edited",
+  "commits": [
+   "c1de8c8"
+  ],
+  "receipts": [
+   "R7"
+  ]
+ },
+ {
+  "id": "F16",
+  "severity": "minor",
+  "where": "main.tex:122",
+  "quote": "The series is held at three components of each kind, below what that rule licenses, on the steepness of the decay.",
+  "finding": "The steepness of the decay is the reason the series stops at three, and the paper asked the reader to take it from scattered figures in prose. The held-out curve shows it directly: median cumulative gain over strain of +0.0083, +0.0134, +0.0187, then +0.0190, +0.0195, +0.0197, +0.0198, +0.0195, with the eighth below the seventh. The increments past the fourth are neither ordered nor consistently positive: the third is larger than the second, and the seventh is significant at 26 of 34 while the fifth and sixth are not.",
+  "suggestion": "Add a two-panel figure of the cumulative held-out gain and the per-component increments, and reference it where the truncation is stated.",
+  "status": "edited",
+  "commits": [
+   "b8ec7e9"
+  ],
+  "receipts": [
+   "R8"
+  ]
+ },
+ {
+  "id": "F17",
+  "severity": "note",
+  "where": "main.tex:14",
+  "quote": "\\drafttrue",
+  "finding": "The draft flag rendered 342 checked values in orange, including in the abstract. Held while the rank-eight figures were still stale.",
+  "suggestion": "Clear the flag once the last stale figures are recomputed.",
+  "status": "edited",
+  "commits": [
+   "9b4704c"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F18",
+  "severity": "major",
+  "where": "main.tex, the limits paragraph",
+  "quote": "A displacement field that holds in crystals the fit never saw describes a distribution over structures, which is the quantity a dynamical model has to be scored against.",
+  "finding": "The main text runs about nine lines past the foot of page 8, so it occupies eight pages and a fraction against a limit of six to eight excluding references. The reproducibility statement and the references follow on the same page. This predates tonight's edits and is unchanged by them.",
+  "suggestion": "Cut about nine lines from the Discussion or the limits paragraph so the main text closes on page 8.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
+ },
+ {
+  "id": "F19",
+  "severity": "major",
+  "where": "main.tex:169",
+  "quote": "R-free follows the field in the same direction and reaches its minimum at the same amplitude",
+  "finding": "Read off the measured amplitude grid with no curve fitting and no selection, R-free places no optimum: its best value sits at zero amplitude for 28 of 68 held-out halves and at the largest amplitudes tested for 29, seven scattered between, while the likelihood peaks at the fitted amplitude in 40 of 68 with an interquartile range of 0.90 to 1.00. An earlier quadratic fit over a window of 0.4 to 1.6, keeping only the 16 crystals with an interior minimum, had put R-free's vertex at about twice the likelihood's; that was an artefact of the window and of discarding the curves with no interior minimum, which are the majority. The division is reproducible rather than noise: the two reflection halves of a crystal agree on the sign of R-free's slope in 31 of 34 crystals at a slope correlation of 0.951, tighter than the likelihood's own half-to-half correlation of 0.768, and it bears no relation to the deformation, giving Spearman +0.17 at p = 0.34 against the likelihood gain. The mechanism is the sign term already derived in the appendix: the field carries 50.6 per cent of held-out reflections toward their observed amplitudes at the median, over 48.4 to 53.1 per cent, so R's signed linear form is settled by a margin of half a per cent in the count while the likelihood's positive-definite quadratic form rises in all 68 halves. The first-order response predicts the measured change at a correlation of 0.970, agreeing in sign on 66 of 68.",
+  "suggestion": "Correct the main-text claim that the two statistics place the optimum at the same amplitude, and give the measurement and its mechanism in the R-free appendix.",
+  "status": "edited",
+  "commits": [
+   "1923c2e"
+  ],
+  "receipts": [
+   "R9",
+   "R10"
+  ]
+ }
+]
