@@ -44,3 +44,11 @@ to Psi points at a covariance that has been normalised away.
 Renamed the two table rows for what they do (65d2222, F13). Rewrote the coefficient-prior sentences to
 state the tie with its counting, drop the signed difference, and rest the prior-predictive on the fields
 with their fitted amplitudes (cf2b6d8, F14).
+### 23:10 author
+Asked what the prior actually is, and rejected defining the rows in the caption: "no - explain in the
+text what is what."
+### 23:11 agent
+The prior is a zero-mean normal whose covariance is the second moment of the coefficients fitted on the
+training crystals of that fold, absorbed into the basis so each coefficient carries unit variance at
+scoring. Restored the fixed and random row names as the standard terms and defined both in the paragraph
+that makes the comparison. F13, F14.

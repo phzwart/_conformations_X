@@ -164,11 +164,12 @@
   "severity": "minor",
   "where": "main.tex:116",
   "quote": "Shared fields, fixed coefficients",
-  "finding": "\"Fixed\" and \"random\" are fixed-effect and random-effect labels for the per-crystal coefficients, and read instead as fixed against free. The rows differ in whether the coefficients are shrunk to the series or fitted with the prior widened by six orders of magnitude, and the widening is uniform over all prior variances, so the rigid and strain columns keep a real prior while the displacement and modifier coefficients go effectively flat.",
-  "suggestion": "Name the rows for what they do: coefficients fitted free, and coefficients shrunk to the series.",
+  "finding": "\"Fixed\" and \"random\" are fixed-effect and random-effect labels for the per-crystal coefficients, which the paper never defined. Renaming the rows traded a standard term for an invented one; the author asked for the definition in the text instead.",
+  "suggestion": "Keep the standard row names and define both in the paragraph that makes the comparison.",
   "status": "edited",
   "commits": [
-   "65d2222"
+   "65d2222",
+   "723a82a"
   ],
   "receipts": [
    "R4"
@@ -183,7 +184,8 @@
   "suggestion": "State the comparison as a tie with the counting that makes it one, drop the signed difference, and name the amplitudes where the text points at the coefficient covariance.",
   "status": "edited",
   "commits": [
-   "cf2b6d8"
+   "cf2b6d8",
+   "723a82a"
   ],
   "receipts": [
    "R5",
