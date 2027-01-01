@@ -16,3 +16,15 @@ places and all three are corrected; the jackknife standard error of the amplitud
 a separate claim and was left alone. Abstract's five checked values taken out (d304e96, F4). Split
 stated as a half (b6519ea, F1). Strain orthogonality stated (941fd71, F2). Basis uncertainty described
 as what it is (261dd95, F3).
+### 00:09 author
+"run the calcutions and see what it brings", then "make sure the protocol is sound", then "did we do a
+loo fit of the basis vectors and see how it explains the loo crystal?" and "we need a leave onecrystal
+out".
+### 02:30 agent
+Reinstating the jackknife was tested and fails: the modes gain a median +0.049 on held-out crystals, but
+five of the six fold fits contain the scored crystal and the fitted coefficients run to five sigma
+against their unit prior, so the gain is leakage. Four crystals lose badly, one by half a log unit (R6).
+The strict test the author asked for was then run: 34 refits, one per crystal, each trained on the other
+33. It reproduces the fold protocol with no significant shift on any layer, the full shared model giving
++0.0984 against +0.0945, paired difference -0.0002 at p = 1.0 (F5, R5). The basis is saturated by 28
+crystals, so basis uncertainty is negligible by two independent routes.

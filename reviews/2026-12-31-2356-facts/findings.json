@@ -57,5 +57,18 @@
    "d304e96"
   ],
   "receipts": []
+ },
+ {
+  "id": "F5",
+  "severity": "note",
+  "where": "main.tex:96",
+  "quote": "Crystals are split into six folds and each crystal is evaluated against a series estimated without its fold",
+  "finding": "The fold protocol drops five or six crystals from the basis at once, so a reader may ask whether the reported gains depend on how much is dropped. Checked by refitting the whole series 34 times, once per crystal, each fit trained on the other 33, and scoring the omitted crystal: the full shared model gains +0.0984 per observation at the median under leave-one-crystal-out against +0.0945 under the folds, a paired difference of -0.0002 with 17 of 34 higher and a sign test at p = 1.0. The displacement fields over strain give +0.0180 against +0.0192, 34 of 34 positive either way, paired difference -0.0005 at p = 0.61. No layer shifts significantly. The basis is therefore saturated by 28 crystals, which is independent confirmation that basis uncertainty is negligible here, alongside the jackknife spread of the common value at 0.69 per cent.",
+  "suggestion": "No change required. The fold protocol is not optimistic, and the result is worth a sentence if a reviewer raises the fold size.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R5"
+  ]
  }
 ]
