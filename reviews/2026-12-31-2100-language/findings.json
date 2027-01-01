@@ -200,8 +200,10 @@
   "quote": "where rank eight falls to \\chk{+0.094} and \\chk{+0.109} per observation",
   "finding": "Recomputed on the current model with the displacement rank raised to eight, the two held-out reflection partitions give +0.1150 / +0.1074 with the coefficients fitted free and +0.1152 / +0.1076 shrunk, against rank three at +0.1137 / +0.1066 and +0.1138 / +0.1068. Rank eight rises on both partitions where the text says it falls, and the asserted figures are of the same vintage as the stale Table 1. Held-out crystals agree: warp eight over warp three is +0.0014 per observation in 34 of 34, sign test 1e-10, with the fifth, sixth and eighth components individually not significant. Both held-out axes therefore favour the higher rank marginally, so the sentence framing the truncation as a disagreement between axes no longer holds.",
   "suggestion": "Rewrite the rank-eight claim on the recomputed figures and rest the truncation on the coefficient spectrum, on the flatness of the gain past the third component, and on the absence of a validation separating a reporting component from an absorbing one.",
-  "status": "open",
-  "commits": [],
+  "status": "edited",
+  "commits": [
+   "c1de8c8"
+  ],
   "receipts": [
    "R7"
   ]
@@ -220,5 +222,29 @@
   "receipts": [
    "R8"
   ]
+ },
+ {
+  "id": "F17",
+  "severity": "note",
+  "where": "main.tex:14",
+  "quote": "\\drafttrue",
+  "finding": "The draft flag rendered 342 checked values in orange, including in the abstract. Held while the rank-eight figures were still stale.",
+  "suggestion": "Clear the flag once the last stale figures are recomputed.",
+  "status": "edited",
+  "commits": [
+   "9b4704c"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F18",
+  "severity": "major",
+  "where": "main.tex, the limits paragraph",
+  "quote": "A displacement field that holds in crystals the fit never saw describes a distribution over structures, which is the quantity a dynamical model has to be scored against.",
+  "finding": "The main text runs about nine lines past the foot of page 8, so it occupies eight pages and a fraction against a limit of six to eight excluding references. The reproducibility statement and the references follow on the same page. This predates tonight's edits and is unchanged by them.",
+  "suggestion": "Cut about nine lines from the Discussion or the limits paragraph so the main text closes on page 8.",
+  "status": "open",
+  "commits": [],
+  "receipts": []
  }
 ]

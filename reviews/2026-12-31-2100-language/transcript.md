@@ -72,3 +72,11 @@ put it in, we can argue about if it gos in main or appendix"
 Added the two-panel figure to the layered held-out gains appendix and referenced it from the rank
 paragraph, which keeps the main text at eight pages. Commit b8ec7e9 (F16). Placement between main text
 and appendix left open at the author's word.
+### 23:29 author
+"good. put it in" — the redrafted rank claim.
+### 23:31 agent
+Rewrote the rank-eight claim on the recomputed figures and dropped the axes-disagree clause (c1de8c8,
+F15). The longer sentence pushed the main text onto a further page, so the sequential displacement
+numbers came out: the figure carries them, and they had come from separate fits and disagreed with it.
+Cleared the draft flag (F17). Found that the main text already runs about nine lines past the foot of
+page 8 against a six to eight page limit, which predates tonight and needs a cut (F18).
