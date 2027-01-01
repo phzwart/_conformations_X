@@ -52,3 +52,12 @@ The prior is a zero-mean normal whose covariance is the second moment of the coe
 training crystals of that fold, absorbed into the basis so each coefficient carries unit variance at
 scoring. Restored the fixed and random row names as the standard terms and defined both in the paragraph
 that makes the comparison. F13, F14.
+### 23:12 author
+Read the labels as a crystallographer would: "fixed means that you determined them in advance, random
+means you picked them somehow", then settled it: "it is either restrained by prior data, or
+unrestrained".
+### 23:13 agent
+Checked the paper's own usage: random carries the scrambled-control sense in ten other places, so the
+Table 1 label read as the opposite of the row. Rows now read coefficients restrained by prior data and
+coefficients unrestrained, and the paragraph marks the restraint as drawn from data rather than from
+stereochemistry, so it does not read against the paper's claim on restraints. Commit 9332b1a (F13).

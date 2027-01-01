@@ -164,12 +164,13 @@
   "severity": "minor",
   "where": "main.tex:116",
   "quote": "Shared fields, fixed coefficients",
-  "finding": "\"Fixed\" and \"random\" are fixed-effect and random-effect labels for the per-crystal coefficients, which the paper never defined. Renaming the rows traded a standard term for an invented one; the author asked for the definition in the text instead.",
-  "suggestion": "Keep the standard row names and define both in the paragraph that makes the comparison.",
+  "finding": "\"Fixed\" and \"random\" are fixed-effect and random-effect labels that the paper never defined, and \"random\" carries the opposite sense everywhere else in it: a random orthonormal basis of matched variance, fields drawn at random to the same dimension, randomised fields of equal smoothness, random labels with the same group sizes. In Table 1 the same word marked the one line whose coefficients are not scrambled. A reader also takes fixed to mean settled in advance and random to mean picked somehow, which is neither row.",
+  "suggestion": "Name the rows for the only thing that differs between them: coefficients restrained by prior data against coefficients unrestrained, with the restraint defined in the paragraph and marked as drawn from data rather than from stereochemistry.",
   "status": "edited",
   "commits": [
    "65d2222",
-   "723a82a"
+   "723a82a",
+   "9332b1a"
   ],
   "receipts": [
    "R4"
