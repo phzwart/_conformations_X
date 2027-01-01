@@ -91,12 +91,28 @@
   "severity": "minor",
   "where": "figures/fig1_urea.py, panel c",
   "quote": "arrows: gradient / curvature shift",
-  "finding": "Panel b's component is reproducible from the saved refined displacements, and the figure now derives it. Panel c's shift is not reproducible from what was saved. Taking the gradient of the stored leading difference map at each atom, which is the quantity the caption names, agrees with the stored shift at a whole-vector cosine of 0.38 for the arm where nothing moved and 0.36 for the planted arm, with per-atom signs disagreeing on two of four atoms in each. Two things are missing: the reference density whose curvature divides the gradient, and which difference map the gradient was taken on, since the map drawn in the panel correlates with the stored leading component at only 0.40 and 0.058. Panel c therefore still reads the stored shift, which was checked against the published figure and matches its drawn arrows on three of four atoms.",
+  "finding": "Panel b's component is reproducible from the saved refined displacements, and the figure now derives it. Panel c's shift is not reproducible from what was saved. Taking the gradient of the stored leading difference map at each atom, which is the quantity the caption names, agrees with the stored shift at a whole-vector cosine of 0.38 for the arm where nothing moved and 0.36 for the planted arm, with per-atom signs disagreeing on two of four atoms in each. Two things are missing: the reference density whose curvature divides the gradient, and which difference map the gradient was taken on, since the map drawn in the panel correlates with the stored leading component at only 0.40 and 0.058. Panel c therefore still reads the stored shift, which was checked against the published figure and matches its drawn arrows on three of four atoms. Resolved: the toy code is now in the repository and the script code/toy/gradient_maps.py rebuilds the component, weights it, synthesises the map and reads the displacement from its gradient. The planted motion is the second internal mode, the rock; one_mode() plants the first, so it was not the generator. Against that mode the stored raw shift agrees at 0.929 and the stored shrunk shift at 0.899, and the reconstruction reaches 0.939 unweighted and 0.960 weighted.",
   "suggestion": "Save the reference density and the map the shift is computed from, so panel c can derive its arrows as panel b now does.",
+  "status": "edited",
+  "commits": [
+   "66ea4a5"
+  ],
+  "receipts": [
+   "R8",
+   "R9"
+  ]
+ },
+ {
+  "id": "F8",
+  "severity": "major",
+  "where": "main.tex:279",
+  "quote": "with the reference amplitudes shrunk by a Wiener factor at \\chk{0.10} of their mean square",
+  "finding": "The appendix documents the superseded computation. The maps were first built from least-squares intensity residuals and did not behave; an intensity change is about 2|F| times the amplitude change that produced it, so the component is reweighted reflection by reflection by |F|/(|F|^2 + lam), lam at a tenth of the mean |F|^2, which turns it into an amplitude difference. The appendix states the Wiener factor, and its level, but attaches it to the reference amplitudes used for the curvature instead, and says nothing of the 2|F| relation, which is the part a reader cannot reconstruct. Measured on the rebuilt simulation, weighting the component raises the map's agreement with the true difference map from 0.81 to 0.86 and the recovered displacement from 0.94 to 0.96. Shrinking the curvature instead makes it worse: against the planted rock the stored raw shift agrees at 0.929 and the stored shrunk shift at 0.899, so the panel as drawn, which uses raw, is the better of the two and needs no change.",
+  "suggestion": "Move the Wiener weight from the curvature to the component and state the 2|F| reason. Leave the figure as it is.",
   "status": "open",
   "commits": [],
   "receipts": [
-   "R8"
+   "R9"
   ]
  }
 ]
