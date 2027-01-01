@@ -61,3 +61,14 @@ Checked the paper's own usage: random carries the scrambled-control sense in ten
 Table 1 label read as the opposite of the row. Rows now read coefficients restrained by prior data and
 coefficients unrestrained, and the paragraph marks the restraint as drawn from data rather than from
 stereochemistry, so it does not read against the paper's claim on restraints. Commit 9332b1a (F13).
+### 23:15 author
+Traced the rank-eight figures with the agent and judged them stale: "i think these are old numbers".
+Both entered on 19 December in 3fe158c, the commit that brought the stale Table 1 numbers, and predate
+the density row, the layer table and the rebuild on the warp-plus-modifier fit.
+### 23:20 author
+Asked to see the rank computation as a figure, then: "looks good. i think we can and should use this.
+put it in, we can argue about if it gos in main or appendix"
+### 23:22 agent
+Added the two-panel figure to the layered held-out gains appendix and referenced it from the rank
+paragraph, which keeps the main text at eight pages. Commit b8ec7e9 (F16). Placement between main text
+and appendix left open at the author's word.

@@ -205,5 +205,20 @@
   "receipts": [
    "R7"
   ]
+ },
+ {
+  "id": "F16",
+  "severity": "minor",
+  "where": "main.tex:122",
+  "quote": "The series is held at three components of each kind, below what that rule licenses, on the steepness of the decay.",
+  "finding": "The steepness of the decay is the reason the series stops at three, and the paper asked the reader to take it from scattered figures in prose. The held-out curve shows it directly: median cumulative gain over strain of +0.0083, +0.0134, +0.0187, then +0.0190, +0.0195, +0.0197, +0.0198, +0.0195, with the eighth below the seventh. The increments past the fourth are neither ordered nor consistently positive: the third is larger than the second, and the seventh is significant at 26 of 34 while the fifth and sixth are not.",
+  "suggestion": "Add a two-panel figure of the cumulative held-out gain and the per-component increments, and reference it where the truncation is stated.",
+  "status": "edited",
+  "commits": [
+   "b8ec7e9"
+  ],
+  "receipts": [
+   "R8"
+  ]
  }
 ]
