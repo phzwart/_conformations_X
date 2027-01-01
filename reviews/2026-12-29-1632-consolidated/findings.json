@@ -1107,5 +1107,17 @@
    "R60",
    "R62"
   ]
+ },
+ {
+  "id": "F88",
+  "severity": "note",
+  "where": "main.tex, Results, where the variation sits",
+  "finding": "The length scale of the fitted plasticity was never reported, though the coefficients determine it. Each component mixes all three levels, and by share of squared amplitude at the atoms the displacement stands at 43, 31 and 26 per cent on the 20, 14.1 and 10 angstrom levels, the modifier at 52, 31 and 17, which places the dominant scale near 15 angstroms for position and 16 for order. Per component the displacement runs 46/28/26, 37/38/26 and 44/27/29, the modifier 59/27/13, 27/47/26 and 56/16/28, so the leading modifier component is the coarsest object in the fit. Because each level is orthogonalised against the coarser ones, a fine-level share counts only what that level adds, so the coarse shares are a floor. This agrees independently with the per-level match to refined models, which runs 0.23 at 20 angstroms down to 0.10 at 10. It also bears on the superseded fit: its four components averaged 5, 10, 24 and 61 per cent coarse to fine, dominated by the 7.07 angstrom level that carried the most columns, and dropping that level moved the centre of mass to the opposite end rather than redistributing weight evenly, which is the behaviour of a sink and matches the record that the fourth level was judged while the density sink was present.",
+  "suggestion": "Two sentences added at the head of the paragraph, ordering it scale then space. The contrast with the four-level fit stays in the review folder, since the paper no longer discusses that fit.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R66"
+  ]
  }
 ]
