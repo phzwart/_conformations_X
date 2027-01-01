@@ -27,3 +27,20 @@ purpose is a fast route to gradient maps common to the series. The draft sentenc
 reverted before any commit. Decision: leave the model and the manuscript as they are, since the gradient
 framing is not explored here. Interpreting the gradient map itself is named as the test that would change
 that. F12.
+
+### 22:52 author
+Queried the shrunk against free coefficient rows: "rank 8 random vs fixed? this doesnt make sense",
+then asked what the comparison tests at all.
+### 23:01 agent
+The apparent sign flip was the median of the differences against the difference of the medians. Paired
+per crystal, shrinking wins by +2.5e-4 per observation, 26/34 at rank three and 28/34 at rank eight,
+which is the direction shrinkage requires and a tie in size. The comparison is a near-null by
+construction; the prior-predictive is the test with content. Also found that the coefficient covariance
+is absorbed into the basis before scoring, so the coefficients carry unit spread and the paper's appeal
+to Psi points at a covariance that has been normalised away.
+### 23:03 author
+"update the text accordingly; this shows this is a real effect"
+### 23:05 agent
+Renamed the two table rows for what they do (65d2222, F13). Rewrote the coefficient-prior sentences to
+state the tie with its counting, drop the signed difference, and rest the prior-predictive on the fields
+with their fitted amplitudes (cf2b6d8, F14).

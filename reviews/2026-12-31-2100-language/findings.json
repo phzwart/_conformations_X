@@ -68,6 +68,85 @@
   ]
  },
  {
+  "id": "F6",
+  "severity": "minor",
+  "where": "main.tex:66",
+  "quote": "\\Secref{sec:res_stability} what the lattice reports",
+  "finding": "The roadmap added in F2 pointed the lattice result at the stability section. The lattice paragraph sits in the Mac1 section, which begins before the stability section starts, so the roadmap sent the reader to the wrong subsection one commit after it was written.",
+  "suggestion": "Point the roadmap at the section that holds the lattice paragraph.",
+  "status": "edited",
+  "commits": [
+   "78eabde"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F7",
+  "severity": "minor",
+  "where": "main.tex, the limits paragraph",
+  "quote": "At the amplitudes sought an absence of evidence divides into two readings",
+  "finding": "Radiation damage goes unmentioned. A series of cryo datasets with differing exposure histories carries that alteration among the variation the coefficients report, and the campaign deposits no dose record. Raised independently by the crystallography reviewer of the mock review.",
+  "suggestion": "State radiation damage among the limits, without resting anything on a dose proxy.",
+  "status": "edited",
+  "commits": [
+   "64d8f35"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F8",
+  "severity": "minor",
+  "where": "main.tex:41",
+  "quote": "\\chk{0.66}",
+  "finding": "Two null-arm figures in the Introduction stood as bare numbers, indistinguishable from effect sizes at a glance.",
+  "suggestion": "Mark both as p-values.",
+  "status": "edited",
+  "commits": [
+   "bce32bf"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F9",
+  "severity": "major",
+  "where": "main.tex:116",
+  "quote": "Shared fields, fixed coefficients & \\chk{+0.200 / +0.201}",
+  "finding": "Table 1 carried figures from a model the paper no longer fits. Traced commit by commit: the numbers entered on 19 December, a density row was added on 28 December, the layer table arrived on 29 December, and the rebuild on the warp-plus-modifier fit on 30 December dropped the density row without recomputing. The recomputed median paired difference flips sign and falls by a factor forty.",
+  "suggestion": "Recompute every figure in the table on the current model and state the baseline in the caption.",
+  "status": "edited",
+  "commits": [
+   "58c394c",
+   "19a18f5"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F10",
+  "severity": "minor",
+  "where": "main.tex, the anisotropy null",
+  "quote": "the ground-state models are isotropic, which leaves the series with nothing of its own to test against",
+  "finding": "A reader who accepts the anisotropy null asks next about collective disorder. The campaign refines no TLS group, and a TLS axis is a within-crystal second moment obtained under restraints, so it is a different estimand from a cross-crystal plasticity field.",
+  "suggestion": "Answer the collective-disorder comparator beside the anisotropy null, on the estimand rather than on a measurement.",
+  "status": "edited",
+  "commits": [
+   "c6a064c"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F11",
+  "severity": "major",
+  "where": "main.tex:122",
+  "quote": "The distribution itself predicts a crystal outside the fit.",
+  "finding": "The claim that the series distribution carries content was asserted rather than tested: every reported gain fitted the held-out crystal's own coefficients. A prior-predictive test, with no coefficient of that crystal fitted and the prior variance folded into the predictive variance, was run to settle it.",
+  "suggestion": "Report the prior-predictive gain in the validation paragraph.",
+  "status": "edited",
+  "commits": [
+   "11cf269"
+  ],
+  "receipts": []
+ },
+ {
   "id": "F12",
   "severity": "note",
   "where": "the fitted model against the manuscript",
@@ -79,5 +158,49 @@
    "R3"
   ],
   "author_decision": "leave as is, agreed in session"
+ },
+ {
+  "id": "F13",
+  "severity": "minor",
+  "where": "main.tex:116",
+  "quote": "Shared fields, fixed coefficients",
+  "finding": "\"Fixed\" and \"random\" are fixed-effect and random-effect labels for the per-crystal coefficients, and read instead as fixed against free. The rows differ in whether the coefficients are shrunk to the series or fitted with the prior widened by six orders of magnitude, and the widening is uniform over all prior variances, so the rigid and strain columns keep a real prior while the displacement and modifier coefficients go effectively flat.",
+  "suggestion": "Name the rows for what they do: coefficients fitted free, and coefficients shrunk to the series.",
+  "status": "edited",
+  "commits": [
+   "65d2222"
+  ],
+  "receipts": [
+   "R4"
+  ]
+ },
+ {
+  "id": "F14",
+  "severity": "major",
+  "where": "main.tex:122",
+  "quote": "Random and fixed coefficients predict equally well on held-out crystals (\\Tabref{tab:mac1}), at a median paired difference of \\chk{$+0.0003$}",
+  "finding": "The paired difference is +2.5e-4 per observation, 26 of 34 crystals at rank three and 28 of 34 at rank eight, in the direction shrinkage requires. The text called the rows equal and then gave a signed figure, and the two row medians disagree in sign between ranks because the median of the differences is not the difference of the medians. Separately, the coefficient second moment is absorbed into the basis before scoring, so the coefficients carry unit spread and the prior-predictive rests on the fields with their fitted amplitudes rather than on a learned covariance.",
+  "suggestion": "State the comparison as a tie with the counting that makes it one, drop the signed difference, and name the amplitudes where the text points at the coefficient covariance.",
+  "status": "edited",
+  "commits": [
+   "cf2b6d8"
+  ],
+  "receipts": [
+   "R5",
+   "R6"
+  ]
+ },
+ {
+  "id": "F15",
+  "severity": "major",
+  "where": "main.tex:122",
+  "quote": "where rank eight falls to \\chk{+0.094} and \\chk{+0.109} per observation",
+  "finding": "Recomputed on the current model with the displacement rank raised to eight, the two held-out reflection partitions give +0.1150 / +0.1074 with the coefficients fitted free and +0.1152 / +0.1076 shrunk, against rank three at +0.1137 / +0.1066 and +0.1138 / +0.1068. Rank eight rises on both partitions where the text says it falls, and the asserted figures are of the same vintage as the stale Table 1. Held-out crystals agree: warp eight over warp three is +0.0014 per observation in 34 of 34, sign test 1e-10, with the fifth, sixth and eighth components individually not significant. Both held-out axes therefore favour the higher rank marginally, so the sentence framing the truncation as a disagreement between axes no longer holds.",
+  "suggestion": "Rewrite the rank-eight claim on the recomputed figures and rest the truncation on the coefficient spectrum, on the flatness of the gain past the third component, and on the absence of a validation separating a reporting component from an absorbing one.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R7"
+  ]
  }
 ]
