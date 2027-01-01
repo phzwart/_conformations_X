@@ -43,3 +43,12 @@ beside the script. Panel c was drawing panel b's vector, because the stored keys
 layout's panel letters; corrected against the previous figure. Panel b now recomputes its component
 from the refined displacements by SVD, reproducing the stored vector at cos 1.000000. Panel a left as
 the schematic the author describes. SVG written first, PNG converted from it. Commit c9a9778 (F6).
+### 08:17 author
+"Same goes for the gradient maps. Within figure one." — panel c's arrows should likewise come from the
+data rather than a stored vector.
+### 08:25 agent
+Tried and could not: the gradient of the stored leading difference map agrees with the stored shift at
+a cosine of 0.38 and 0.36, with per-atom signs disagreeing on half the atoms. The reference density is
+not saved and the map drawn in the panel is a different array from the stored leading component
+(correlation 0.40 and 0.058). Panel c still reads the stored shift, which matches the published
+figure's arrows on three of four atoms. Recorded as F7 with what would be needed to close it.
