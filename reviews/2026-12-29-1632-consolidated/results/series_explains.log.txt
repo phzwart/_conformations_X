@@ -1,0 +1,23 @@
+$ python3 -W ignore -u xexpl.py
+UCSF-P0577 against the six native background components
+  weighted power: total 2.188e+07, explained 3.999e+06 (18.3%), left 1.788e+07 (81.7%)
+  correlation of the map with its fitted part: 0.3599
+  coefficients on the six components: [1.3958, 2.4597, 6.6065, -2.4799, 1.8056, 2.9237]
+  those coefficients as z against the 34 natives: [2.29, 1.08, 2.94, -0.85, -0.8, 3.04]
+
+  map sd: full 0.07746, fitted part 0.02845, leftover 0.07121
+
+site          full sd  fitted sd    left sd     z full     z left
+A131 CD1        -1.42      -0.23      -1.20       -9.6      -12.0
+A132 CZ         -0.87      -0.15      -0.73       -7.3       -7.2
+A156 CD2        -1.75      -0.18      -1.57       -6.7       -9.2
+A156 CB          1.14       0.51       0.63        1.1       -0.2
+A130 O          -0.68       0.29      -0.97       -0.8       -2.7
+A131 CB         -1.07       0.53      -1.60       -6.3      -17.0
+A132 CB          0.78       0.11       0.67       -8.9      -10.5
+
+  (sd columns are in units of the FULL map's sd, so fitted + left = full)
+
+NOTE: values are read at the ATOM positions, which sit on the negative lobes but not on the
+positive ones, since those lie 1.5 to 3.3 A off-atom.  The negative readings are at the
+feature; the positive column understates them.
