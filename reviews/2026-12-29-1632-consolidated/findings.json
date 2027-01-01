@@ -1143,5 +1143,18 @@
   "receipts": [
    "R68"
   ]
+ },
+ {
+  "id": "F91",
+  "severity": "major",
+  "where": "main.tex, the ground-state paragraph, the data-availability statement and the data appendix",
+  "finding": "The 34 DMSO soaks were cited to Schuller 2021, the original fragment campaign, while the archive they were taken from is the PanDDA deposition for the later Gahbauer screen. The download script reads Zenodo record 6974665, whose description assigns the data to Gahbauer et al.; the analysis directory also holds gahbauer_tables.json. Schuller 2021 remains correct where the paper cites it for high-throughput practice and for published room-temperature heterogeneity.",
+  "suggestion": "Provenance switched to gahbauer2023 (PNAS 2023, 120(2) e2212931120, doi 10.1073/pnas.2212931120, verified, not retracted) in the three provenance places, with the Zenodo deposition (doi 10.5281/zenodo.6974665) added to the data-availability statement. The two citations of Schuller 2021 that are about practice and about published heterogeneity are untouched.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R68"
+  ],
+  "author_decision": "agreed in session"
  }
 ]
