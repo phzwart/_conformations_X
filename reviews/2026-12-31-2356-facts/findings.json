@@ -114,5 +114,20 @@
   "receipts": [
    "R9"
   ]
+ },
+ {
+  "id": "F9",
+  "severity": "major",
+  "where": "repository",
+  "quote": "code/ and figures/",
+  "finding": "No table or quoted number could be regenerated from the repository. It held data files, figures and the paper, and one figure's build code. The fitting chain, every analysis that reads a fit, and the build code of three of the four figures lived outside it, and seven computations existed only as cells with no script at all: the layer table, the rank comparison and the rank curves, the R-free argmin on the measured grid, the half-against-half slope test, the mechanism summary, and the leave-one-crystal-out comparison.",
+  "suggestion": "Done in 3024637. The chain, the analyses and the three figure scripts are in, the seven cell-only computations are scripts, and code/mac1/README.md maps each table, figure and number to its script. Each converted script was run again and reproduces its stored values, the layer table row for row. Remaining outside the repository, by size: the deposited datasets at about 438 MB and the derivative cache at about 634 MB, which bf.py rebuilds. phridge is pinned at 9fe781b.",
+  "status": "edited",
+  "commits": [
+   "3024637"
+  ],
+  "receipts": [
+   "R10"
+  ]
  }
 ]
