@@ -197,3 +197,52 @@ moves the coefficients nowhere, median distance 20.56 to 22.74, four crystals ea
 crystals' elevation is a structural difference rather than missing ligand density. Ordered waters
 cannot be carried as scenery, since adding them exchanges the reference's own waters and collapses the
 score. F70, F71, F72. No paper text changed.
+
+### 20:16 author
+Truncate the series at three components and say that more data and better validation are needed to see
+what these models can actually extract.
+
+### 20:20 agent
+The sequential rule does not stop at three: the fourth displacement component gains +0.0009 per
+observation in 27 of 34 crystals (sign test 4.1e-04, six of six folds) and the fourth modifier +0.0005
+in 29 of 34, with a fifth displacement component still positive over the four folds that finished.
+Reported as a deliberate truncation on the steepness of the decay, with the disagreement between the
+two held-out axes stated and the need for more crystals and better validation written into the
+paragraph. F89.
+
+### 20:26 agent
+The reference model has no PDB ID: it is a local Phenix refinement of crystal UCSF-P0110, taken by
+byte range from Zenodo record 6974665, the PanDDA deposition of Correy and Fraser. A full-text search
+of RCSB PDB for the crystal ID returns nothing, and the campaign's DMSO controls were never
+individually deposited. The last todo now names the actual reference. F90.
+
+### 20:28 author
+Agreed to switch the data-provenance citations to the screen the data came from.
+
+### 20:30 agent
+Provenance moved to Gahbauer et al. 2023 in the three places that describe where the crystals came
+from, with the Zenodo deposition added to data availability. Schuller 2021 stays where it is cited for
+high-throughput practice and for published room-temperature heterogeneity. F91.
+
+### 20:40 author
+Asked for the sensitivity of the likelihood gain to coordinate displacement against R-values, to
+preempt the R-free question; then for the argument that R weights strong intensities while a
+likelihood equalises, that Neyman-Pearson makes it more powerful, and that the statistic may be normal.
+
+### 20:52 agent
+Two errors of mine, found and corrected before reporting. R had been computed against the series
+ground state, which is estimated from the same amplitudes, giving an impossible 0.022; against the
+per-crystal atomic model it is 0.1659, matching the deposited 0.163 and 0.180. And the weak-data
+argument does not apply here: truncating 1.05 A data at 2.5 A leaves median I/sigma at 78, which the
+author confirmed was the point of the cut.
+
+Scaling the fitted field with the nuisances held follows G t(2-t) with G = 0.02158 against 0.02159
+measured. R-free follows the field to a minimum at the same amplitude, improving by 3.5e-05 where the
+likelihood gains 117 log units: one forty-seventh of R-free's standard error, with 0.146 A needed to
+move it by one. The weighting claim as framed is not supported: R-free's response is close to uniform
+in |Fo| while the likelihood draws 2.1 times as much from the weakest quintile as from the strongest,
+so the appendix states the measured direction instead. Across crystals Shapiro-Wilk gives p = 0.037,
+which is what justifies the sign and rank tests already used. F92, F93.
+
+### 20:44 author
+Asked for a pull request, noting that merging is theirs to do.

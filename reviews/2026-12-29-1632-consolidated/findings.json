@@ -7,7 +7,9 @@
   "finding": "The shared density components, fitted inside the model, act as a sink: they are flexible enough to absorb whatever the displacement layers fail to explain, so a displacement improvement is cancelled downstream and reads as worthless. Removing them from the fit (not merely from the scoring) nearly doubles the measurable warp gain and makes it unanimous.",
   "suggestion": "State the model as scale/B, solvent, rigid motion, stretch and warp, with no density term, and present the Tweedie-Stein maps as the readout rather than as a fitted layer. Any future comparison of displacement bases must hold the density components fixed or absent, or the answer is predetermined.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "be6f5c79d"
+  ],
   "receipts": [
    "R1",
    "R2"
@@ -199,7 +201,9 @@
   "finding": "After the shared fields are removed, one ligand crystal's residual map reads as an ordinary interpretable difference map. Three side chains lining the binding pocket show the full double-conformation signature: density leaving a modelled side-chain atom and appearing where a named rotamer of the penultimate library would place one, with sub-Angstrom agreement. Ile131 has a negative lobe 0.7 A from CD1 and a positive lobe 0.5 A from where rotamer tt puts CG1; Phe132 a negative 0.8 A from CZ and a positive 0.9 A from rotamer t80's CG; Phe156 a negative on CD2 and the crystal's strongest positive peak 0.7 A from where rotamer m-80, the commonest phenylalanine rotamer, puts CE2. The deposited models carry no alternates at these positions. Separately, the exceedance maxima were found without the binding site being specified anywhere in the analysis, and the same region recurs in a second ligand crystal that the global test missed.",
   "suggestion": "This is the evidence that the maps-as-readout architecture works, and it belongs in the paper. Two things must come first: a null for the rotamer coincidence, run by applying the identical test to a native crystal where there should be nothing, since three matches under 1 A out of fourteen positive peaks has no reference; and a local mean and standard deviation in place of the global one, since the z map is still globally inflated.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "15b6d9efd"
+  ],
   "receipts": [
    "R19",
    "R20"
@@ -239,7 +243,11 @@
   "finding": "The related-work paragraph covered map-based multi-dataset methods only. Careless (Hekstra et al. 2025, Sci Adv 11(49) eadj2921) is the nearest prior art at the level of intensities: amplitudes for several datasets estimated jointly, coupled by a double-Wilson prior. Leaving it out invited the reading that no intensity-level multi-dataset estimator exists.",
   "suggestion": "Cite it as prior art addressing a different problem. Careless couples a child dataset to a parent through a correlation set as a hyperparameter and scanned, which sharpens a pairwise difference map between two known states; the series here calls for the covariance across many crystals, carried by a shared low-rank basis with per-crystal coefficients estimated from the data. Two sentences added after the PanDDA sentences, with a bibliography entry whose DOI is verified in R22.",
   "status": "superseded by F21",
-  "commits": [],
+  "commits": [
+   "217b04ef4",
+   "a8bf86a12",
+   "f21b09261"
+  ],
   "receipts": [
    "R22"
   ]
@@ -252,7 +260,10 @@
   "finding": "The comparison with Careless stopped at the coupling and left out the parameterisation, which is where the structural difference sits. Careless carries amplitudes as free parameters per dataset, so it needs a surrogate posterior on each with positivity enforced; the truncated normal chosen has finite density at the origin where an acentric posterior vanishes, and the reverse Kullback-Leibler objective of an ELBO is mode-seeking, so the fitted widths narrow. Both act on the weak reflections the double-Wilson prior exists to support, and the prior variance scales as 1 - r^2 with r selected on ligand peak height, so the two choices push the same way. The paper also stated the error-model freedom only in the likelihood section, where it does no comparative work.",
   "suggestion": "Four sentences added after the second-moment sentence: amplitudes as free parameters call for a surrogate and a positivity device; the truncated normal and the reverse-KL objective both bear on weak reflections; under the low-rank likelihood amplitudes follow from the model and the basis, so positivity and the surrogate family fall away; the fits use normal errors and the quadrature admits Student-t or any other error model at the same cost. The F18 sentences were also moved below the first-moment pair, since placing them above made 'These methods' read as including Careless.",
   "status": "superseded by F21",
-  "commits": [],
+  "commits": [
+   "e0215d170",
+   "fb683dd6f"
+  ],
   "receipts": [
    "R23"
   ],
@@ -266,7 +277,10 @@
   "finding": "The clause named the French-Wilson step as unnecessary under an intensity likelihood and stopped there, leaving the consequence unstated. Amplitude estimation applies the Wilson prior at full strength as the location of the estimate, and the sigma_A refinement target then applies the same expected intensity again as its variance, scaled by 1 - sigma_A^2. The shrinkage is strongest where the observation is weak relative to its error, which is where the modelled amplitude is small, so an inflated observation reads as unmodelled scattering and pulls sigma_A and D down. Shrinkage strength tracks I/sigma and therefore resolution, so the distortion is a tilt in the sigma_A profile against resolution rather than a constant offset, and that profile sets the map coefficients.",
   "suggestion": "Three sentences added after the French-Wilson clause, with the accounting stated as a ratio: a model accounting for three quarters of the scattering carries prior weight 1.25 times the expected intensity against the 0.25 that is genuinely unknown, and the ratio grows as the model improves. Placed at main.tex:70 rather than in the related-work paragraph, which had taken three additions already.",
   "status": "superseded by F21",
-  "commits": [],
+  "commits": [
+   "4cccd70f4",
+   "c876a6e40"
+  ],
   "receipts": [
    "R24"
   ],
@@ -280,7 +294,10 @@
   "finding": "F18, F19 and F20 had grown into six sentences of body text about another group's inference machinery, which displaces the paper's own argument. The distinction that matters is the estimand: Careless places a child dataset against a parent, so what is estimated is the difference between two states. The series here is one continuum whose coordinates are sampled.",
   "suggestion": "Body text cut to one clause naming the coupling, with the two-state against continuum distinction and the parameterisation point moved into a footnote. The Wilson double-application moved into a footnote on the French-Wilson clause at main.tex:70. The sentence on error-model freedom was dropped: the body already states that the quadrature evaluates any error model and that a Student-t bounds outlier influence, so it was a repeat.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "12e2b76ff",
+   "2749cc2e0"
+  ],
   "receipts": [
    "R22",
    "R23",
@@ -310,7 +327,9 @@
   "finding": "The overlap now exists. Per-crystal deformation from the density-free four-level fit, mapped to Cartesian displacement through the 954-column basis, against the displacement of each crystal's own dimple-refined model brought into the reference frame by the same per-chain superposition the fit uses. Over the 34 natives and all 2542 atoms, the mean matched cosine for the warp part is 0.2813 against a derangement null of -0.0073 with sd 0.0320, z 9.0, p at or below 5e-5 at 20000 derangements. The median squared cosine is 0.088, so the shared warp accounts for about nine per cent of the variance of the independently refined displacements. Every warp level agrees: level0 cosine 0.2299 z 7.7, level1 0.1344 z 8.8, level2 0.1049 z 8.8, level3 0.0789 z 8.8. The slope of refined on predicted is 0.76 per crystal, range 0.33 to 0.98.",
   "suggestion": "Report the agreement for the warp fields and not for strain. The stretch columns give a matched cosine of 0.0317 against a null sd of 0.0503, z 0.6, that is no agreement, and the rigid columns give z -1.5 because the superposition removes them by construction. The wording in the author's own statement of the story, that the strain map overlaps with individually refined models, does not hold as measured. The honest claim is that the shared smooth deformation agrees, at every length scale from 20 A down to 7 A. Also report that no single crystal clears the cross-crystal maximum, so the claim is distributional and the permutation test on the mean is what carries it.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "632dec80c"
+  ],
   "receipts": [
    "R25",
    "R26"
@@ -325,7 +344,9 @@
   "finding": "The overlap is partial, and partial is what Figure 1 predicts. Restrained refinement spreads a model population along the soft modes of its restraint network whether or not anything moved, so an independently refined model carries that spread on top of whatever real displacement it has. Agreement with a restraint-independent field is therefore bounded well below one by construction. The amplitudes say the same thing: the per-crystal coordinate error is 0.030 A, from each refinement's own ESU on R_free and matching a Cruickshank DPI of 0.027 A, while the shared smooth field has an rms of 0.0092 A per atom and the refined displacements 0.0642 A. The predicted field is about a third of the coordinate error of the models it is being compared with.",
   "suggestion": "State four things with the result. The smooth deformation is extracted under no stereochemical restraints, so the two routes share no prior and only the data is common to them. The fit uses data truncated at 2.5 A while these crystals diffract to 1.05 A, so this is a fraction of what is available. A partial overlap is the predicted outcome rather than a weak one, and Figure 1 is the reason. No individual model difference is interpretable, since the predicted displacement sits below the coordinate error; the agreement exists only across the 34. Say that a fuller analysis is to follow.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "72c190e80"
+  ],
   "receipts": [
    "R26"
   ],
@@ -339,7 +360,9 @@
   "finding": "The spectrum of the refined difference coordinates is concentrated the way Figure 1's simulation predicts. Across 34 crystals and 7626 coordinates the leading three components hold 0.69 of the variance against 0.10 for isotropic noise of the same shape and total variance, the participation ratio is 5.8 of a possible 33, and five components stand above the isotropic 95th percentile. Concentration alone separates nothing, since real collective motion concentrates too. The projection onto the restraint-free field does separate: components 1 to 5 place 0.076 to 0.193 of their length inside that field's 4-dimensional span, 59 to 158 times a random-subspace null of about 0.0012, and from component 6 the ratio falls to 13 and below. Variance-weighted, the field accounts for 0.1096 of the refined spread, the same number as its least-squares R squared on that span.",
   "suggestion": "Report that the leading coordinate components are not manufactured by the restraint network, because each of the five carries intensity support far above chance, and that each is still a blend: roughly one part in six of the leading component lies in a direction the intensities confirm. Do not attribute the remaining 0.89 to restraints. The fitted field has rank 4 across these crystals by construction, so 0.1096 is a floor on the real motion and not a ceiling, and the comparison cannot see any real motion outside four directions.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "315554eee"
+  ],
   "receipts": [
    "R27"
   ],
@@ -353,7 +376,10 @@
   "finding": "The Results section carried no validation of the fitted deformation against anything outside the fit. The measurement in F23 supplies one, and the restraint decomposition in F25 does not belong in a workshop paper: it opens a question the paper cannot answer at rank 4 and 2.5 A, and the experiment that would answer it is a refinement of every crystal against split halves of its reflections.",
   "suggestion": "Figure 3 and one paragraph added after the maps paragraph, reporting the agreement alone with its permutation null, the per-scale breakdown, the partial overlap as Figure 1 predicts, and the amplitude bound against coordinate error. One sentence added to the Discussion limits, scoping the remainder to a larger series. The spectrum work stays out of the paper and remains in F25 and R27.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "092a2bd83",
+   "edfaafdea"
+  ],
   "receipts": [
    "R25",
    "R26"
@@ -368,7 +394,10 @@
   "finding": "The 2.5 A cut was written as an apology. The author's reason is that it was a shortcut and a way to hold the higher-resolution data out of the fit so that prediction into it can be tested.",
   "suggestion": "Say what the truncation is for. The sentence now reads that the fit is truncated at 2.5 A, which keeps it cheap and holds the data beyond that limit out of the model, with no claim about prediction into it.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "5004cb1ce",
+   "7d19ac6ef"
+  ],
   "receipts": [],
   "open": "Prediction into the held-out resolution range has not been measured. Scoring the fit's predictive likelihood on reflections between 2.5 A and the 1.05 A limit, against a scale-and-B-only baseline, is the test the truncation was set up for; the derivative columns exist only at 2.5 A, so the columns have to be rebuilt at the target resolution first, which is the cost."
  },
@@ -380,7 +409,10 @@
   "finding": "Agreement with refined models shows the deformation is real; it does not show the fields carry information outside the data that produced them. Holding the coefficients at their 2.5 A values and scoring reflections between 2.5 and 1.5 A, which the fit never saw, supplies that test and it passes in the shells adjacent to the limit.",
   "suggestion": "Figure 4 and one Results paragraph added. The smooth field gains 0.0045 nats per reflection in the shell next to the fit limit and improves 26 of 34 crystals; a permuted field costs 0.0006 to 0.0009 nats at every resolution; the gain falls to 0.0020 nats in the next shell and meets the permuted level by 2.0 A, bounded by the 7.07 A length scale of the finest field. Rigid motion and strain are worth 0.0067 nats in the first shell and cost 0.0021 by 1.5 A, where 5 of 34 improve.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "00bd83db4",
+   "af2dcae3a"
+  ],
   "receipts": [
    "R28"
   ],
@@ -410,7 +442,10 @@
   "finding": "Crystal holdout was reported only for the rank of the component model, K=3 against K=8. The layered deformation was scored the same way over six folds and left out of the paper, including its control: four fields drawn at random to the same dimension as the smooth fields. Figures 3 and 4 both rest on the smooth fields being real, and the random-field control is the argument that they buy likelihood by their direction rather than by their number.",
   "suggestion": "One sentence added to Results pointing at a new appendix, and the appendix added with a table. Scale and B 1.9013; rigid 1.9515, +0.0501, 34/34; strain 1.9744, +0.0229, 33/34; the four smooth fields 1.9899, 1.9982, 2.0016, 2.0034 at +0.0155, +0.0083, +0.0034, +0.0018 improving 34, 32, 32 and 31 of 34. The four fields together are worth +0.0291 over strain, median +0.0273, range +0.0054 to +0.0630, in 34 of 34 crystals, while four random fields of the same dimension give -0.0002 and improve 10 of 34, and two random fields -0.0001 and 10 of 34.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "27862fc13",
+   "d066c8df0"
+  ],
   "receipts": [
    "R29"
   ]
@@ -423,7 +458,13 @@
   "finding": "The repository ignores built PDFs, keeping only figures/*.pdf. The author asked for the compiled paper on the branch.",
   "suggestion": "main.pdf added with a forced add for this build. The ignore rule is left in place, so later builds are not picked up unless forced again, and the file rides into main if the branch is merged.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "5646353d6",
+   "668f90a24",
+   "91d4030fb",
+   "ddf634600",
+   "eb7af76d2"
+  ],
   "receipts": []
  },
  {
@@ -434,7 +475,10 @@
   "finding": "The Method defined only the low-rank component model, a reference structure factor plus complex components with per-crystal coefficients. Rigid motion, strain, the four smooth fields and their length scales are used throughout the Results and in two figures and an appendix, and were never defined, so those results could not be read on the paper's own terms.",
   "suggestion": "A Deformation paragraph added after the series model: the per-crystal displacement expanded in a basis of rigid motion and linear strain per copy and smooth fields at four length scales, 20, 14.1, 10 and 7.1 A, seeded on a Sobol sequence and orthogonalised against rigid motion, strain and the coarser scales; structure factors and derivatives of the displaced model from a fast Fourier transform; per-crystal coefficients with a shared-variance normal prior and fields common to the series. The Validation controls now name the random-field comparison and point at the layered appendix.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "d270b7eaf",
+   "fe17bf826"
+  ],
   "receipts": [
    "R29"
   ],
@@ -448,7 +492,10 @@
   "finding": "Figure 1 rested on four point atoms on a square. That lattice is degenerate: 12 of its 30 reflections are systematically absent and the leading component's top three reflections hold 0.860 of its power, against 0.306 for urea. The figure carrying the paper's opening claim should not rest on a case whose geometry does the work.",
   "suggestion": "Rebuilt on urea heavy atoms in two dimensions, at a generic orientation in an oblique cell so no symmetry is shared with the lattice, with one internal mode planted rather than two. Each dataset is refined on its own against intensities and distance restraints, bonds at 0.02 A and one-three distances at 0.04 A, and the same datasets are read as intensity residuals against the fixed reference. Where nothing moves, the refined models call two components in 20 of 20 replicates and the maps call none in 20 of 20. With one mode of 0.060 A rms planted, both call one in 20 of 20, the maps holding 0.95 of their variance there.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "084318a1e",
+   "202631e42"
+  ],
   "receipts": [
    "R30"
   ],
@@ -462,7 +509,9 @@
   "finding": "Figure 1 showed that refined models spread and that a test calls components, which leaves open where the spread comes from. Decomposing the refined coordinates answers it: the two components called span the restraint curvature's two soft directions at principal cosines 0.982 and 0.927, and that curvature separates those two from the rest by a factor of six in eigenvalue, which is why exactly two are called. With one mode planted the leading component matches it at 1.000 and the softest restraint mode at 0.001.",
   "suggestion": "Both numbers added to the caption and the paragraph. The claim is stated for the two-component subspace, since single cosines carry it poorly: the leading component alone matches the softest restraint mode at 0.775 against a null 95th of 0.810.",
   "status": "addressed",
-  "commits": [],
+  "commits": [
+   "0f10d6636"
+  ],
   "receipts": [
    "R31"
   ]
@@ -507,7 +556,9 @@
   "finding": "The isotropic null is wrong for the warp field's raw coefficients. Their covariance is the inverse of the fit's own normal matrix, whose eigenvalues span a factor of about three, so the leading direction of a noise-only ensemble reproduces the softest eigenvector of that matrix at cosine 0.996 and the test calls components that are not there. Whitening by the square root of that normal matrix makes the null exact: the whitened shares come out flat at 0.216, 0.205 and 0.200 against thresholds of 0.2202, 0.2114 and 0.2036, and nothing is called.",
   "suggestion": "Whiten the coefficients by the fit covariance before any component test, and say so in the appendix. The same correction has not been applied to the 954-column Mac1 fit, whose conditioning is far worse, so its reported components are untested on this point.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "207bdcce7"
+  ],
   "receipts": [
    "R34",
    "R37"
@@ -536,7 +587,9 @@
   "finding": "A Fourier phase-sign error was found in the scratch toy module used in this session, which inverted every real-space map it drew through the origin. The repository's own synth_maps is correct: on a single atom it peaks at the atom, and it reproduces the plain inverse transform to 1.7e-13.",
   "suggestion": "No paper change. Recorded so that the inverted exploratory figures from this session are not mistaken for results.",
   "status": "discussed",
-  "commits": [],
+  "commits": [
+   "078843c1b"
+  ],
   "receipts": [
    "R36"
   ]
@@ -549,7 +602,15 @@
   "finding": "The introduction carried the three beats a reader needs, why the series is worth having, why reading motion out of it is hard, and what the paper does, but spread them over five paragraphs, and two of those opened on current practice rather than on a need.",
   "suggestion": "Name the quantity of interest and the difficulty at the end of the opportunity paragraph, and reopen both difficulty paragraphs on a need. The abstract was replaced with a statement of the mission in the same session.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "094933cfd",
+   "3322a8821",
+   "52f9eeabe",
+   "577d2bca6",
+   "8da63442e",
+   "cfb99a87b",
+   "d7fc2828b"
+  ],
   "receipts": []
  },
  {
@@ -560,7 +621,9 @@
   "finding": "Reading motion from a population of crystal structures is long-established practice, and the introduction claimed the route without crediting it.",
   "suggestion": "Cite structure correlation at the point where the route through refined models is introduced: Burgi, Dunitz and Shefter 1973 for the method, Burgi and Dunitz 1983 for the statement of it.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "1a6c2e887"
+  ],
   "receipts": [
    "R38",
    "R39"
@@ -574,7 +637,9 @@
   "finding": "Structure correlation is cited as the precedent, but it holds under two conditions this work does not meet: differences larger than the error in each structure, and genuinely independent systems. Here the movement is a factor of 17 to 32 below the per-atom spread of the refined models, and the crystals share protein, lattice, restraint library and pipeline.",
   "suggestion": "State both conditions where the precedent is cited, with the scale gap from R18, so the citation carries the argument instead of only the credit. This also discharges F14.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "9757f3317"
+  ],
   "receipts": [
    "R18",
    "R38",
@@ -589,7 +654,9 @@
   "finding": "The Method opened on the series model without saying what the model is for. The quantity being estimated is a set, and which set it is changes through the argument: physics admits a wide set of conformations, a crystal realises a narrower one, incomplete data widen it again along the null space, and an isomorphous series narrows it to a few shared displacements.",
   "suggestion": "Open the Method with that hierarchy, so the null space appears as the widening of a set rather than only as a matrix, and so pooling the crystals is read as shrinking the joint null space.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "41ac6633f"
+  ],
   "receipts": []
  },
  {
@@ -600,7 +667,9 @@
   "finding": "A section between the introduction and the method carried two unrelated things: the rationale for working on intensities, whose equations already sat in app:likelihood, and a related-work paragraph on PanDDA, Careless and random-matrix theory.",
   "suggestion": "Move the rationale to the head of app:likelihood so it reads with its own algebra, and the related work into the discussion. The main text then runs introduction, method, results, discussion.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "86f486257"
+  ],
   "receipts": []
  },
  {
@@ -611,7 +680,9 @@
   "finding": "The deformation paragraph did not match the code. It put rigid motion and strain in the basis that carries the series, when the fit uses the 930 warp columns and drops all 24 rigid and strain columns; it never said the basis functions are Gaussian kernels whitened by the kernel matrix of their centres, nor that centres are Sobol points kept within 3 A of an atom, nor that their number grows as the cube of the inverse scale; and it never said how the field reaches the atoms, which is that columns are carried on atomic coordinates and each atom moves by the field at its own position. It also claimed movement and the low-rank components were carried separately, when the components are the low-rank directions of the deformation itself.",
   "suggestion": "Rewrite from the code. Four levels are now the model, so the amplitude and every ratio against the refined models change with it.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "a1c119373"
+  ],
   "receipts": [
    "R40",
    "R41",
@@ -626,7 +697,9 @@
   "finding": "The quoted amplitude does not reproduce from the only four-level fit on disk. That fit gives 0.0107 A rms per atom; eight natural statistics of it were tested and none returns 0.0092, the nearest being the mean rather than root-mean-square per-atom displacement at 0.0088 and copy B's mean alone at 0.0092.",
   "suggestion": "Corrected to 0.0107 with the six-fold jackknife standard error of 0.0009 beside it, which also gives the field its first stated uncertainty. If 0.0092 came from a fit not in the working directory, this should be reversed and the introduction's 0.0074 and 26 matched to that fit instead.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "6004dba3d"
+  ],
   "receipts": [
    "R40",
    "R41"
@@ -640,7 +713,9 @@
   "finding": "The method opened in reciprocal space with components whose origin appeared only a paragraph later, which made the displacement field read as a second mechanism bolted onto the series rather than as the thing the series is.",
   "suggestion": "Open on the perturbation series in model coordinates, state that the coefficients are confined to a few shared directions, then carry the whole construction to reciprocal space, where the components fall out as the structure-factor images of those directions. The set hierarchy moves to the introduction, where it belongs with the framing.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "4ff760b0e"
+  ],
   "receipts": []
  },
  {
@@ -651,7 +726,10 @@
   "finding": "The per-crystal nuisance list omitted the B modifier, which the code fits per crystal and per resolution shell alongside the scale. A reader comparing the text with the implementation would find an unlisted parameter, and the limitations paragraph credited the absorption of unit-cell variation to scale and sigma_A alone. WRONG: checked against the code. lam_xx returns a per-shell indicator, so the NS nuisance columns are the per-shell scale, with no s^2 column and no Debye-Waller derivative anywhere. bt is not a B factor: em() documents it as crystal errors per shell and uses it as a variance, kap*bt added to the measurement variance with kap 1 centric and 0.5 acentric, which is the model-error variance of the sigma_A formalism. The text already named it as a resolution-dependent sigma_A, so F48 duplicated an existing parameter under a wrong name.",
   "suggestion": "List the B modifier with the scale in both places, and say that each is carried per resolution shell.",
   "status": "reverted",
-  "commits": [],
+  "commits": [
+   "5edc9c924",
+   "d4578c5da"
+  ],
   "receipts": []
  },
  {
@@ -661,7 +739,11 @@
   "finding": "The smooth B field is implemented and fitted (bf.py: B of atom i in crystal n is B_i exp(beta_n(x_i)), beta_n a sum over KB=3 shared scalar fields with one number per crystal, on the same Sobol points and levels as the warp, orthogonal over the atoms to a constant and to 1/B so that an overall factor and an added B stay with the per-crystal terms). The paper does not report it. The Method describes displacement alone, and the reported numbers come from the four-level warp fit (lr4), which has no B field. On held-out crystals the bf fit beats that four-level fit in 32/34 (mean 0.0276).",
   "suggestion": "Report the B field. Three fields are supported: B field 3 over a single per-molecule B gains mean 0.0153 on held-out data, improved 34/34, against a random-field control at mean 0.0009, improved 20/34; the subspace reproduces across crystal folds at 0.96-0.99 where random is 0.066 (97.5 per cent 0.126); the field adds over density too (density 3 over density with no B field, mean 0.0304, 34/34). Magnitude: relative change of B, rms 0.018, 99.9th percentile 0.107, largest 0.274. Two caveats belong with it. The first B coefficient correlates -0.79 with the crystal's overall B and -0.87 with a B-proportional term, so it partly tracks overall disorder despite the orthogonalisation. The B and warp coefficients are nearly collinear across crystals (principal cosines 0.99, 0.99, 0.95; pairwise r to 0.94), so displacement and local order move together and are not separately identified. By the residue search, fields 1 and 2 are significant (largest z 5.4, p 0.007, at B98-B99; z 6.3, p 0.001, at A3-A4-A6) and field 3 is not (largest z 3.8, p 0.357).",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "5edc9c924",
+   "cc52d4e2e",
+   "dc832dd5d"
+  ],
   "receipts": []
  },
  {
@@ -671,7 +753,9 @@
   "finding": "The agreement cosines, the derangement null and the per-level breakdown were the four-level displacement-only fit's, and Figure 3 with them, while the amplitude beside them had already been changed to the warp-plus-modifier fit. The paragraph described two models at once, and its 7 A level does not exist in the reported fit.",
   "suggestion": "Recomputed against the same refined-model displacements, so only the model side changes. Matched mean cosine 0.2777, median 0.2960; permuted-pair median -0.0167; derangement null mean -0.0069, sd 0.0339, z 8.4 over 20000 derangements. Per component, with 4000 label permutations each: rigid -0.0041 (null sd 0.0029), strain +0.0309 (0.0496), 20 A +0.2313 (0.0320), 14 A +0.1321 (0.0157), 10 A +0.1010 (0.0123). Figure 3 redrawn with five groups. The conclusions are unchanged: every length scale carries part of the agreement, and rigid motion and strain carry none.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "da236b471"
+  ],
   "receipts": []
  },
  {
@@ -681,7 +765,9 @@
   "finding": "The shared motion is not visible as localised residual density, by either route tested. Rigid-body-only residuals over the 34 crystals: total rms 0.02248, falling only to 0.02097 with the warp and modifier fields in (6.7 per cent). Per residue, normalised, the moving loops are not peaks and do not clean up: B71 0.96 -> 1.09, B102 0.73 -> 0.85, both rising relative to the mean. The largest rigid-only residuals sit elsewhere (A92 2.18, A81 2.09, A79 2.05) and are unrelated to the fitted motion. Differencing the eight highest against the eight lowest crystals on the leading warp coefficient gives z +1.65 at B102 and +1.21 at B70, with the largest z anywhere 2.8 over 336 residues, which is what 336 draws give by chance. On the leading modifier coefficient the largest are B1 3.8, B97 3.4, B104 3.1, the last two in the region the modifier residue search already flagged, but the target loops reach only 1.5.",
   "suggestion": "Do not build a residual-map panel for Figure 2. The amplitudes are 0.0075 to 0.017 A, so the density change per crystal is far below the noise at 2.5 A; the fields are recoverable only by pooling 34 crystals across a 450-column basis, which is what the fit does. Report this as the result it is: the motion is invisible to the standard move of looking at a difference map, which is the paper's own thesis demonstrated directly. Build Figure 2 from the fitted fields instead, with the per-residue profile showing motion at B70-B72 against disorder at B99-B106, and keep the null difference map as the specificity control.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "5ee3e95bb"
+  ],
   "receipts": []
  },
  {
@@ -691,7 +777,9 @@
   "finding": "Measured, not argued. Applying each crystal's fitted displacement fields to the reference model and comparing with the reference's own geometry: bond changes rms 0.00114 A (0.057 of a 0.02 A library sigma), worst bond anywhere across all 34 crystals 0.01917 A (0.96 sigma); no bond exceeds one sigma and only 9 of 2586 exceed half. Angle changes rms 0.059 deg (0.03 of a 2 deg sigma), worst 0.85 deg (0.42 sigma). Eleven of the fifteen worst bonds lie in the first or last three residues of a chain, where the fitted displacement is largest. Excluding those residues: rms 0.00107 A (0.053 sigma), worst 0.01187 A (0.59 sigma). At ten times the fitted amplitude the worst bond reaches 0.188 A (9.4 sigma) and the worst angle 7.8 deg (3.9 sigma), so geometry breaks between about two and ten times the fitted amplitude.",
   "suggestion": "State this in the paper as a measured result, with the termini named as where the margin is thinnest. It answers the objection that a continuous field distorts stereochemistry without being told to keep it, and it shares a cause with F51: a field this small and this smooth cannot show in a per-crystal map and cannot distort geometry. Do not claim that the fields are torsion-based or that rotation about rotatable bonds preserves geometry by construction: the basis is Gaussian kernels on Sobol centres, with no torsion decomposition anywhere in the fit.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "90fa5fc23"
+  ],
   "receipts": []
  },
  {
@@ -701,7 +789,9 @@
   "finding": "The appendix layer table and the sentence citing it were the four-level displacement-only fit's: four warp fields worth +0.029 over strain, against four random fields at -0.0002. The paper reports the warp-plus-modifier fit, which has three displacement fields and three modifier fields, so the table described a model the paper no longer uses.",
   "suggestion": "Rebuilt from the current fit's held-out folds (receipt: bf_heldout_layers.csv). Rigid motion +0.0501 (34/34) and strain +0.0229 (33/34) reproduce the old table exactly, as they must, since both precede the fields. Displacement fields +0.0116, +0.0057, +0.0027, together +0.0199 over strain in 34/34. Modifier fields +0.0110, +0.0033, +0.0010, together +0.0153 in 34/34. Randomised modifier fields give +0.0009 and improve 20/34, which is chance; the real modifier fields beat them by 0.0144 in 34 of 34. Modifier fields with no displacement are worth +0.0162 over strain, so neither field substitutes for the other. Everything over scale and B alone is +0.3175 in 34/34, which is the cost of doing nothing. Two layers are weakly supported and should be read as such: the per-copy B contrast at 27/34 and modifier field 2 at 28/34. Density components dominate the held-out gain (+0.0968, +0.0554, +0.0491) at about ten times the displacement fields, though the series excludes them.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "30a893a2c"
+  ],
   "receipts": [
    "bf_heldout_layers.csv"
   ]
@@ -713,7 +803,10 @@
   "finding": "The current fit scores randomised modifier fields and randomised density components, but no randomised displacement fields. The claim that the displacement fields beat random rests on the earlier displacement-only fit's control.",
   "suggestion": "Run done (warprand.py, scores the saved folds without refitting). Against the validated baseline: fitted displacement fields +0.0199 over strain in 34/34; randomised fields of the same size and per-level variance -0.0001, improving 14/34; fitted over random +0.0200 in 34/34, smallest +0.0033, largest +0.0478. The randomised figure now matches the earlier fit's control (-0.0002, 10/34), which is the consistency check. Todo removed.",
   "status": "closed",
-  "commits": [],
+  "commits": [
+   "1110f59da",
+   "30a893a2c"
+  ],
   "receipts": []
  },
  {
@@ -723,7 +816,9 @@
   "finding": "The control script first reported the fitted fields as +0.0211 over strain where the table says +0.0199. The scoring was shown to be deterministic (five repeats identical, no order dependence), so one source had to be wrong. bf.log agrees with the stored fold scores in 34 of 34, and with my recomputation in only 21, so the error was in my script's baseline stage, for 13 crystals. The fitted warp 3 stage reproduced the stored value to 1.22e-14 in all 34, so the kw>0 path was sound and the fitted-over-random comparison was never affected.",
   "suggestion": "Report the control against the stored, log-validated baseline rather than the script's own. Keep the run log as the arbiter: it is the only record of what the original scoring actually computed, and it settled this in one comparison. The cause in the script's kw=0 branch is unresolved and worth finding before that script is reused.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "1110f59da"
+  ],
   "receipts": [
    "warprand.py"
   ]
@@ -735,7 +830,10 @@
   "finding": "Figure 2 was a grey placeholder with the caption 'Generate panels', and the appendix section describing the toy still set out the four-atom square with its shear and bond-mode eigenvalues, although the toy became urea.",
   "suggestion": "Figure 2 built from the fitted fields rather than from residual maps, which F51 showed cannot carry it: leading displacement field as arrows on the C-alpha trace, the same trace coloured by the leading modifier field, and a per-residue profile of both over the protein mean. It makes the point that motion and disorder fall in different places (B70-B72 at 2.2x the mean in displacement against 1.5x in the modifier; B99-B106 at 1.5x and 2.6x), which answers the objection the 0.99 coefficient collinearity invites. The appendix now describes urea from the committed toy code: the real geometry, the oblique cell at 6.10 by 7.00 A with gamma 99.4 and an axis ratio of 0.871, library restraints at 0.02 A and 2 degrees, 72 reflections to 0.97 A at B 12, mean I/sigma 0.63, 2000 crystals an arm, scale and B held at truth.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "8501ee088",
+   "fefb00d04"
+  ],
   "receipts": []
  },
  {
@@ -745,7 +843,9 @@
   "finding": "The maps paragraph was a todo asking which residues carry the variation, whether it follows the B factors, and how it overlaps deposited alternative conformations. The first two are now measured. The fields are substantially predicted by what a single model already reports: displacement correlates with the reference B at 0.691 and the modifier at 0.437, surviving a circular-shift null that preserves smoothness along the chain (z +4.9 and +3.5); B accounts for 47.7 and 19.1 per cent of their variance across residues. Crystal contact predicts them too, at 0.419 and 0.228, holding at 0.380 and 0.152 partialled on B, and contact is near-independent of B (0.217), so these are two separate covariates.",
   "suggestion": "Report it as measured, including the uncomfortable half: part of what the series measures is the lattice. The residues departing most from what B predicts are B70-B72 for displacement and B98-B100 with B133-B134 for the modifier, the same regions Figure 2 marks, so the departures are the signal and B is the baseline. The alternative-conformation clause is dropped, as it invites the PanDDA comparison this paper keeps out. Figure 2 now draws the symmetry copies within 8 A so the fields can be read against the contacts. Open and unexplained: copy B carries 1.55 times copy A's modifier amplitude at equal mean B (13.4 against 13.7) and equal contact (1.3 each).",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "55835487a"
+  ],
   "receipts": []
  },
  {
@@ -755,7 +855,10 @@
   "finding": "The unit-cell caveat was a worry rather than a measurement. Tested directly at the 431 atoms within 5 A of a symmetry copy: the fitted displacement carries a net radial component with respect to the neighbouring molecule, mean cosine with the local contact direction 0.160 for the leading field and 0.167 for the second, against 0.063 for random fields of the same smoothness drawn through the same basis, p 0.004 for both; the third field is consistent with that null. The effect is collective, not local: mean absolute cosine is 0.501 against 0.498, and the variation over the 34 crystals is isotropic at contacts (1.028 against 0.995 +- 0.047). Contacting residues move 1.43 times as far as the rest (0.0080 against 0.0056 A).",
   "suggestion": "Stated in the limitations as a measurement: the nuisance parameters' absorption of unit-cell variation is incomplete, and a breathing of the molecule against its lattice neighbours survives into the leading fields. Each field's sign is arbitrary, so the magnitude is established but not whether it is expansion or contraction; the text claims only the magnitude. SUPERSEDED FRAMING: the coupling is not a leak in this parameterisation. Each crystal's own cell is used for its structure factors and the reference model is placed per chain by rigid superposition onto that crystal's own refined CA positions, with a 12-column strain block for uniform internal stretch. Cells vary by 0.07 per cent in a and 0.13 per cent in c. The leading coefficients track c at -0.68 (displacement) and +0.71 (modifier) against a shuffled null of 0.14 +- 0.10, and the c edge accounts for 27.2 per cent of the across-crystal variance in the fitted fields against 25.5 per cent in the independently refined models, with a shuffled null near 3 per cent. The refined models respond to the lattice as strongly as the fields do, so this is a property of the structures.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "c002e51ad",
+   "e29f850d4"
+  ],
   "receipts": []
  },
  {
@@ -765,7 +868,9 @@
   "finding": "F.wi is not in sorted column order, and the rows of F.V[0] follow F.wi. Pairing the fields with columns selected in sorted order therefore mismatches coefficients to columns silently, with no error and a plausible-looking result. My first direction test did this and returned a confident null (p 0.81) where the correct answer is p 0.004. It was caught only because the same quantity came out as -0.160 one way and -0.019 the other.",
   "suggestion": "Always index the field matrices through F.wi and F.bi, never through a freshly built column list. Anything that indexes F.c is safe, since the coefficient vector and the basis are then selected with the same index set. Checked: the Figure 2 data, the amplitudes and the per-residue profiles all index correctly; only the one null cell was wrong.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "c002e51ad"
+  ],
   "receipts": []
  },
  {
@@ -775,7 +880,9 @@
   "finding": "The agreement with independently refined models could have been the two sides both following the unit cell, since the leading coefficients track the c edge at -0.68 and the refined models respond to c about as strongly (25.5 against 27.2 per cent of across-crystal variance).",
   "suggestion": "Tested by removing each crystal's c edge from both sides coordinate by coordinate before comparing. The mean cosine falls only from 0.278 to 0.250 and stays 9.5 null standard deviations above zero; removing a and c together gives 0.253 at z 9.2, and adding the volume gives 0.257 at z 9.2. The agreement is therefore not an artefact of shared cell dependence. Stated in the results in one sentence, and the limitations now reports the lattice coupling as a measured property shared with the refined models rather than as incomplete absorption by the nuisance parameters.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "e29f850d4"
+  ],
   "receipts": []
  },
  {
@@ -785,7 +892,9 @@
   "finding": "A first pass reported that the c edge removes 90.6 per cent of the refined models' variance. That was wrong: the deflation removed each coordinate's across-crystal mean along with the slope, and the mean displacement dominates. On centred data the figure is 25.5 per cent.",
   "suggestion": "Centre across crystals before attributing variance to a covariate. The cosine results were unaffected, since that comparison centres both sides already.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "e29f850d4"
+  ],
   "receipts": []
  },
  {
@@ -795,7 +904,9 @@
   "finding": "The limitations named the lattice coupling but not what already absorbs it, which left a reader to suppose the frames or cells were handled loosely. Verified in the derivative builder: each crystal uses its own cell (O is that crystal's fractionalisation matrix), the reference is placed per copy by rigid superposition onto that crystal's own refined CA positions, and the chain rule s = hR @ O @ Rm carries a reference-frame displacement through the copy's rotation and then that cell, so the field is re-expressed per copy rather than applied in the wrong frame.",
   "suggestion": "Added the quantities that show the design works and locate what is left: a uniform strain per copy accounts for 70.9 per cent of the variance in c, with two of the twelve strain modes opened by the fit (prior sd 0.0065 and 0.0077) and the other ten held near 0.001; what reaches the fields is the non-uniform remainder. One approximation does use a common cell: the form factors and the Debye-Waller term are evaluated at a reference d-spacing, so for a given reflection |s| differs between crystals by the cell variation, 0.07 to 0.25 per cent. The error is smooth in resolution and the per-crystal per-shell scale absorbs it. Not in the text; worth a line in the supporting information if a referee asks.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "cbeed2a4b"
+  ],
   "receipts": []
  },
  {
@@ -805,7 +916,12 @@
   "finding": "The spread of the per-crystal numbers in the reported fit is three-dimensional, not one-dimensional. The six numbers (three displacement, three modifier) carry 34, 33 and 32 per cent of the correlation spread in their first three directions and 1, 0 and 0 per cent in the last three, so displacement and modifier are locked together and the ensemble has three degrees of freedom rather than six. The crystals at the edge of the distribution do not share one shape: the two most extreme fields point almost identically (P0102 and P0113, cosine 0.96; P0091 and P0100, 0.95) within each of two groups that are anti-aligned with each other (-0.35 to -0.47). Amplitude and unusualness are separable: amplitude spans 0.00225 to 0.01469 A across the 34 crystals, 6.5-fold, and correlates with the Mahalanobis distance at r = 0.713, but P0100 reaches distance 12.92 on an amplitude of 0.00658 A, below the apo mean of 0.00696, and five crystals exceed the mean amplitude while sitting in the quietest half of the distances. Splitting the 34 by field direction gives 17 against 17 with mean c of 39.5543 and 39.5226 against an apo spread of 0.0504, so direction is not a restatement of the lattice response. Every extreme picks out the same regions, B1 and A3 at the termini, B70-B72, B99-B107 and B169, so what differs between crystals is the combination and sense of a fixed set of soft places. Correction to the region list above: the per-residue ranking is of displacement, and only part of that list is elevated in displacement. Across the six folds B1 ranks first, A3 second, B102 third or fourth, B71 third or fourth, B169 fifth to eighth, B70 eighth to thirteenth and B72 eighth to fifteenth, while B99 ranks 51st to 63rd and B106 ranks 204th to 226th of 336 residues. B99 to B107 is a modifier feature rather than a displacement region, which is what Figure 2 already reports, at 1.5 times the mean in displacement against 2.6 in the modifier.",
   "suggestion": "If the agreement result or the limitations describe the ensemble as one breathing mode, correct that: it is three comparable modes with displacement and order locked together. Report amplitude and direction separately wherever a distance is quoted, since the two come apart.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "0ee89815a",
+   "542733cfa",
+   "a6f3d1767",
+   "bd51a5481"
+  ],
   "receipts": [
    "R43",
    "R44",
@@ -819,7 +935,12 @@
   "finding": "Scoring all 62 crystals against the apo reference inverts the control the experiment was built on. Against a matched apo null (the apo crystals put through the same half-reflection refinement: median 5.14, 90th 11.61, max 14.34), the 8 ligand crystals give median 20.30, 90th 37.36 and max 70.03, with 6 of 8 above every apo crystal. But the 20 soaked crystals, which carry no modelled ligand and were meant as the matched comparison, run far further out: median 106.48, 90th 843.78, max 2002.68, with 19 of 20 above the apo maximum. The reason is that the soaked crystals are not isomorphous with the apo set. Their c edge averages 39.277 against the apo 39.538 and spreads 0.245 against 0.050, placing the group a mean 5.3 apo standard deviations away in c, the worst at 38.620. Across all 62, the logarithm of the distance tracks the held-out predictive score at r = -0.924, and the group mean scores fall 2.0632, 1.6529, 0.9733 for apo, ligand and soaked. So the statistic measures how badly the frozen apo model fits a new crystal, with departure from the reference lattice state dominating, rather than unmodelled ligand density. Confirmed on a reproducible baseline (F71): the freshly computed apo reference gives median 4.68, 90th 11.74 and max 15.03 against the stored 5.14, 11.61 and 14.34, the soaked median is 86.46 with a maximum of 1817.68 and 19 of 20 above the apo maximum, and the correlation of the logarithm of the distance with the held-out score is r = -0.922.",
   "suggestion": "Do not read the ligand crystals' elevation as missing-ligand drag: crystals with no ligand at all sit further out. Either drop the detection table or state in the text that the statistic responds to any structural departure from the reference series, isomorphism included, and restrict any ligand claim to crystals whose cells lie inside the apo range. The within-crystal comparison, ligand modelled against ligand omitted, is the only version of this test that removes the confound.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "3c0a73144",
+   "542733cfa",
+   "817ad4f67",
+   "ccc9ddf16"
+  ],
   "receipts": [
    "R45",
    "R46",
@@ -833,7 +954,10 @@
   "finding": "Regressing the a and c dependence out of the coefficients, with the dependence learned on the apo crystals, makes the distances worse rather than better: the ligand median rises from 20.30 to 29.52 and the soaked median from 106.48 to 130.42, while the apo median stays near 5. The apo crystals span a narrow slice of cell space, where the cell accounts for 26.8 per cent of the coefficient variance, so a linear dependence fitted there overshoots when extrapolated to crystals many standard deviations outside it.",
   "suggestion": "Record this so the correction is not attempted again as written. Making the comparison fair needs either a cell-matched subset or fields refitted over the wider cell range, which is follow-up work rather than a correction to the present fit.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "542733cfa",
+   "92576ce25"
+  ],
   "receipts": [
    "R47"
   ]
@@ -845,7 +969,11 @@
   "finding": "Checked the regions the fit picks out against the two Fraser-group papers that report Mac1 conformational heterogeneity. B99-B107 overlaps directly and in two independent ways: Schuller 2021 describes a flexible side-chain network of Phe132, Asn99 and Lys102 that ADP-ribose binding locks into one conformation, with a 2 A shift in the Phe132 loop, and Correy 2022 reports the Lys102 loop gaining backbone disorder from pH 4 to 10. B169 falls in the 156-169 helix whose disorder rises with pH, and inside the 165-170 stretch excluded there from B-factor normalisation for high B; B1 and A3 fall inside residues 1-10, excluded on the same grounds. The residues those papers emphasise most are absent from the fit's list, and that absence should be stated specifically: Asp22 and Phe156, the two most flexible at the adenosine site, with residues 155-159 modelled as two backbone conformations and Phe156 needing three; His45, which shifts 8 A at pH 4; Ile131, whose loop takes a low-occupancy alternative conformation in protomer B at pH 4; and Tyr42. Those are side-chain alternates at the active site, a different observable from a smooth backbone field at 10 to 20 A. B70-B72, the largest displacement in the fit, is named as mobile in neither paper, though Correy 2022 reports a close contact from Ala69 of a symmetry mate that rotates the Ile131 side chain into the phosphate water position, and backbone deuterium occupancy differing between crystal forms for the 50-70 helices, 82 per cent in P2(1) against 52 per cent in C2. Correy 2022 also reports a pH-dependent contraction along c in the same P4(3) form as these crystals.",
   "suggestion": "Do not put the overlap in as evidence: it fails its null (F75). It may stand as a descriptive remark with the null stated, which is the honest form given that non-significance is to be reported as specifically as significance.",
   "status": "discussed",
-  "commits": [],
+  "commits": [
+   "542733cfa",
+   "a6f3d1767",
+   "ccb8d1902"
+  ],
   "receipts": [
    "R48",
    "R49",
@@ -859,7 +987,11 @@
   "finding": "The stored per-crystal scores in .ovl/armB.pkl cannot be regenerated from the saved fits. Recomputing P1908 with a zero offset gives a held-out score of 1.9173 against the stored 1.9220, and five variants fail to reach it: the snapshot fit 1.9267, the draw-1 fits 1.8974 and 1.9067, iteration counts of 5, 7 and 9, and the full 611-column prior in place of the reduced field projection 1.9294. The stored value lies among the variants but matches none, and the stored coefficients match no variant either. Only draw-0 columns exist, so the draw is not the difference. Cause found: prep() builds the 34-crystal apo matrix while the 62-crystal work needs prepmix(), and the resolution limit is read from the environment, so without MAC_DMIN=2.5 the whole pipeline runs silently at 2.0 A against a different reflection list. The stored file most likely mixed the two.",
   "suggestion": "Superseded by F71, which recomputes both arms from one script with the reflection list checked against the fit before use. Set the resolution limit explicitly rather than by environment default, and have the scoring path assert its reflection count.",
   "status": "discussed",
-  "commits": [],
+  "commits": [
+   "00722fd5d",
+   "542733cfa",
+   "817ad4f67"
+  ],
   "receipts": [
    "R50",
    "R54"
@@ -872,7 +1004,11 @@
   "finding": "The bulk-solvent mask ignores ligand occupancy, which would have made the within-crystal test measure the wrong thing. For P1908 the solvent term contributes 1.768 per cent of protein scattering whether the ligand sits at occupancy 0.08 or at 1.00, while the atom term scales by exactly 12.50, which is 1/0.08; the same holds for P1936 at 0.20. So the masker empties the whole pocket of bulk solvent as though the ligand were fully present, while the ligand itself returns only 8 or 20 per cent of its electrons. In the offset as first built the solvent term therefore exceeds the ligand term, 1.768 against 0.828 per cent for P1908 and 2.427 against 1.861 for P1936, so the arm would mostly have reported pocket desolvation and would have looked like a strong effect. Separately, the ligand's atoms come to 0.83 to 1.86 per cent of protein scattering as a structure-factor ratio against the 0.098 to 0.36 per cent quoted earlier in this work; the earlier figure appears to be an occupancy-weighted electron share rather than a structure-factor share, which for P1908 comes to roughly 0.06 per cent.",
   "suggestion": "Scale the mask difference by the ligand's occupancy, or compute the pocket change at full occupancy and weight it; the change moves the offset by more than a factor of two, so nothing should be read off the arm until it is applied and rechecked. Decide which of the two scattering-share quantities the paper means wherever that figure is quoted, and say which. Applied in F71: the weighted term comes to exactly 0.0800 of the unweighted for P1908 against q = 0.08, and the solvent-to-atom ratio falls from above 1 to between 0.09 and 0.32, so the ligand dominates its own offset.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "542733cfa",
+   "817ad4f67",
+   "a1489a33e"
+  ],
   "receipts": [
    "R51",
    "R52"
@@ -885,7 +1021,10 @@
   "finding": "Describing the fitted fields as learned from the data without a prior is wrong, as the author pointed out. The basis is built from Gaussian kernels on Sobol inducing points, whitened by the Cholesky of the kernel Gram matrix and orthogonalised against rigid motion, strain and the coarser levels, so atoms are coupled by distance through the inducing points and then carried back to the atoms. That is a smoothness prior and a close relative of an elastic network. The difference from normal-mode refinement is what each fixes: an elastic network fixes the modes and their stiffness from the contact graph, while this construction fixes only the function space and lets the data choose the directions and their sizes, with one variance per level.",
   "suggestion": "State the relation in those terms wherever the comparison with normal-mode refinement appears. The comparison remains a real test rather than a circular one, since the modes are not imposed, but the paper should not claim the fields carry no prior.",
   "status": "discussed",
-  "commits": [],
+  "commits": [
+   "542733cfa",
+   "6c81f5b2a"
+  ],
   "receipts": [
    "R53"
   ]
@@ -897,7 +1036,10 @@
   "finding": "The within-crystal test returns a clean negative. Holding each crystal's own ligand in place as fixed scenery, with the occupancy-weighted solvent term, moves the refined coefficients nowhere: the distance median goes from 20.56 to 22.74, slightly further from the apo centre rather than nearer, with four of the eight crystals moving toward it and four away (Wilcoxon p = 0.383, sign test p = 1.000); the held-out score median falls slightly, 1.7209 to 1.6987 (p = 0.148); the displacement amplitude is unchanged at 0.01022 against 0.01042 A. Six of the eight sit above the apo maximum in both arms. The test had the power to see an effect: the ligand contributes 0.83 to 2.25 per cent of protein scattering against a deformation that changes the structure factors by about 1.9 per cent at 2.5 A, so this is a real negative rather than an underpowered one. The elevation of the ligand crystals is therefore a structural difference in those crystals, not unmodelled ligand density pulling the fields.",
   "suggestion": "This settles the attribution that F64 left open, and it is the stronger result: the series responds to a real change in the ligand-soaked crystals, and the response survives accounting for the ligand's own scattering. Say that explicitly rather than reporting the distance as a ligand detector. Per-crystal distances are noisy between reflection halves (P1908 gives 17.96 and 31.27, P2385 21.69 and 52.06), so quote the group medians and not individual values.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "3573c3ce5",
+   "56e14b807"
+  ],
   "receipts": [
    "R55",
    "R57"
@@ -910,7 +1052,10 @@
   "finding": "Both arms are now computed from one script with the two defects fixed, so they differ only by the offset. The reflection list was checked against the fit before anything was run: prepmix() carries the fit's list identically, 10830 reflections in the same order, with apo intensities matching prep() to 0.000e+00. The fresh apo reference over the 34 crystals gives score mean 2.0532, distance median 4.68, 90th 11.74, max 15.03 and amplitude median 0.00670 A, close enough to the stored values that the earlier ordering stands on reproducible numbers.",
   "suggestion": "Use this reference for every distance the paper quotes, and cite the script rather than the stored pickle. Keep the reflection-count assertion in the scoring path: the silent fallback to a different resolution limit is what produced the earlier discrepancy.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "3573c3ce5",
+   "817ad4f67"
+  ],
   "receipts": [
    "R54",
    "R56"
@@ -923,7 +1068,10 @@
   "finding": "Ordered waters cannot be held as fixed scenery in this framework. Adding each crystal's own waters to the offset collapses the held-out score: P1908 falls from 1.9169 to 0.3752 with the solvent term and 0.2004 without, P2385 from 1.3536 to 0.2070, P0604 from 1.5353 to 0.2924. The reason is that the swap is not an addition but an exchange, about 20 per cent of the atom content plus some 10 per cent in solvent, because the reference model's five hundred-odd waters have to come out as the crystal's own go in. The ligand-only arm, where the content is genuinely added rather than exchanged, is the measurement that answers the question.",
   "suggestion": "State the limit where the method is described: content that replaces part of the reference cannot be treated as an offset, so the perturbative series is defined against a fixed solvent model. This also bears on how much of the fields' signal the water model could be absorbing.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "3573c3ce5",
+   "b0483d1a9"
+  ],
   "receipts": [
    "R58"
   ]
@@ -935,7 +1083,10 @@
   "finding": "The three-direction structure of the coefficient spread is a property of the series rather than of one fit. Every fold gives the same split, 34, 33 and 32 per cent against 1, 0 and 0, with one fold at 35, 33 and 31. This is the rank argument measured on the fit's own output, and it stands beside the held-out reflection partitions and the decaying layer gains without needing a rank-eight fit for comparison.",
   "suggestion": "Stated in the text with the rank argument. A rank-eight fit over the crystal folds was considered and dropped: it would convert an already supported claim from one held-out axis to two, which is a consistency check rather than new evidence.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "a6f3d1767",
+   "bd51a5481"
+  ],
   "receipts": [
    "R59"
   ]
@@ -947,7 +1098,9 @@
   "finding": "The per-residue amplitude profile reproduces across the six folds at a correlation of 0.979 to 0.995, so dropping a sixth of the crystals leaves the localisation in place. The ranks of individual residues also hold, which is what exposed the correction recorded against F63.",
   "suggestion": "Stated in the stability subsection, together with the solvent robustness.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "a6f3d1767"
+  ],
   "receipts": [
    "R59"
   ]
@@ -959,7 +1112,9 @@
   "finding": "The overlap between the regions the fit picks out and the residues the Fraser-group papers flag does not survive its null. Over all residues it appears decisive at p = 0.0000, but the flagged set includes residues 1 to 10 and 165 to 170, which are termini and carry the highest amplitude trivially. Excluding termini the rank test gives p = 0.0488. Comparing only within quartiles of the reference B factor, with termini excluded, gives 0.999, 0.336, 0.166 and 0.041, which combine to p = 0.14. The overlap is accounted for by B, which the displacement amplitude already tracks at 0.691.",
   "suggestion": "Keep the overlap out of the paper as evidence. If it is mentioned at all, state the null with it. This also means the apparent agreement with published flexibility adds no independent support to the fields, so the stability case rests on the folds, the randomised fields, the solvent variation, the agreement with independent refinement and the transfer beyond the fit range.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "a6f3d1767"
+  ],
   "receipts": [
    "R60"
   ]
@@ -971,7 +1126,9 @@
   "finding": "The fields transfer to crystals of another condition with no loss. The eight fragment-bound crystals entered no fit and carry a bound fragment, an independently rebuilt model and occupancies of their own. Scored with the fields frozen at their ground-state values, the three displacement fields are worth +0.0197 per observation over strain in 8 of 8, against +0.0199 in 34 of 34 for the ground-state crystals held out of their own folds, while randomised fields of equal dimension and smoothness give -0.0000 and improve 4 of 8. Per field the gains are +0.0071, +0.0086 and +0.0040, the last improving 7 of 8, and the modifier fields improve 8, 6 and 8 of 8.",
   "suggestion": "This is the strongest item in the stability case, since the fold tests only show that a crystal drawn from the same thirty-four is predicted, while this shows the estimate holds in a condition it was not fitted in. It also restores a use for the fragment-bound crystals after the detection material was cut: they serve as out-of-condition validation rather than as a detection test.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "5c28fae74"
+  ],
   "receipts": [
    "R61"
   ]
@@ -983,7 +1140,9 @@
   "finding": "The test of whether the fields align in direction with refined anisotropic displacement parameters is inconclusive, not negative. Against three defensible nulls the fitted field gives z = -0.95 (random smooth fields through the same basis at the fitted per-level variances), -1.49 (a global rotation of the anisotropy, which preserves its pattern and breaks only the correspondence) and -1.7 (circular shifts along the chain), with per-crystal one-sided p from 0.115 to 0.255. The power is low: the null spread is 0.019 in mean |cos| per crystal, so an effect reaching z = 2 would need a shift of about 0.038, roughly eight per cent, and anything weaker is invisible. Only the eight fragment-bound crystals carry anisotropic models, they share the same three fields, and only the major axis was compared rather than the whole tensor. An atom-shuffling null inflated the same comparison to z = -5.2, which is the second time in this work that a null destroying spatial structure has produced a result that vanished under a proper one.",
   "suggestion": "Report it as inconclusive if it is reported at all, with the detectable effect size stated. The informative version is the ensemble covariance per atom against the full ADP tensor, on crystals whose own models are anisotropic; the thirty-four ground-state models are isotropic and were refined without TLS, so the series itself offers nothing to compare against.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "ffcaa1985"
+  ],
   "receipts": [
    "R62"
   ]
@@ -995,7 +1154,10 @@
   "finding": "Disorder is not motion, and the paper's language does not keep them apart. What the series measures is displacement between crystals, which is conformational difference, and a multiplier on atomic B, which is disorder mixing thermal vibration with static heterogeneity. Calling either motion imports the structure-correlation premise, that a population of structures samples the coordinate a single molecule traverses. That premise is what the anisotropy comparison would have probed, and the comparison is inconclusive (F77). The simulation is the exception: there a displacement is planted by construction, so motion is defined and the word is earned. The Mac1 results carry the word without that warrant, in the abstract and twice in the introduction.",
   "suggestion": "Resolved by naming the object plasticity, which states the capacity for conformational variation without importing a time axis, and which matches how the author frames the wider programme. Changed in the abstract twice, in the introduction four times, in the Figure 2 caption where displacement was called motion, and in the limits where unmodelled motion became unmodelled plasticity. Motion is kept where a displacement is planted by construction, in the simulation, its figure and the appendix, and in the technical term rigid motion. The Discussion's closing line now says that a field transferring beyond its resolution range describes a distribution over structures, which also removes a negation pair.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "1414fcd09",
+   "ffcaa1985"
+  ],
   "receipts": [
    "R62"
   ]
@@ -1007,7 +1169,9 @@
   "finding": "The field describes the disorder of the mean model, and the paper did not say so. A diffraction pattern reports the average over the unit cells of its crystal, so the fitted displacement moves that average and the induced covariance is a covariance over mean structures with one draw per crystal. The spread of molecules about each mean is a separate quantity carried by the atomic B factors. The two sit on different scales by construction: the model's induced per-atom covariance traces to 5.86e-05 square angstroms, an equivalent isotropic B of 0.0015, against 0.585 and 15.4 for refined anisotropic ADPs of the same protein, a ratio near ten thousand. Read as a fraction of the ADP that would be 0.010 per cent, which is the wrong comparison to make, and an earlier reading in this review that treated the ratio as a weakness was mistaken on two counts: a mean must vary less than the individuals composing it, and a comparison of directions is scale-free.",
   "suggestion": "Stated in the Method where the field is defined, with the consequence that an amplitude is read against the series and not against a B factor. The same argument supports the field being physical: a mean over N cells varies as the inverse square root of N, so an amplitude of 0.0075 angstroms could arise from the within-crystal spread by sampling alone only in a crystal of a few thousand cells, and the differences between these crystals are therefore systematic. It also means direction is the whole of the comparison with anisotropy (F77), which raises the value of obtaining anisotropic models for the ground-state series.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "a1f7ab04a"
+  ],
   "receipts": [
    "R63"
   ]
@@ -1019,7 +1183,10 @@
   "finding": "Figure 4 and its paragraph cannot be rebuilt from anything on disk. The stored 1.5 angstrom derivative columns are the superseded basis: the builder sets KW to 4 by default and its own comment names four shared warp fields, so the 34 column files carry warp1 to warp4 at 20, 14.14, 10 and 7.07 angstroms with no modifier columns at all. That matches the paragraph's 7.07 angstrom finest scale exactly, which settles that both figure and paragraph belong to the four-level displacement-only fit. Rebuilding them for the reported fit was attempted and blocked: freshly built columns at 1.5 angstroms correlate with the stored ones at 0.003, -0.006, 0.010 and -0.016 by shell for rigid motion and at 0.000, -0.011, -0.004 and -0.009 for the first warp field, with slopes near zero, including in the shell beyond 2.5 angstroms where agreement should be trivial. Mapping the common reflection list onto each crystal's stage-1 list by Miller index matched 49394 of 49409, so row misalignment is not the cause. The stored columns use a placement or normalisation that a fresh build does not reproduce.",
   "suggestion": "Cut Figure 4 and the transfer paragraph. The stability case stands on five other items, including transfer to crystals outside the fit set (F76), which is the stronger result. Resolving the column reproduction is open-ended and the figure cannot be made current in the time available; a figure whose every number comes from a superseded fit is the most dangerous thing now in the paper. Two checks did pass and are worth keeping for whoever rebuilds this: the density engine resolves 1.5 angstroms regardless of the nominal d_min, columns rebuilt at 2.375 against 1.425 agreeing at correlation 0.997 to 1.000 with amplitude ratios 0.999 to 1.003; and the cost is modest, about 12 minutes of engine time for three displacement and three modifier columns across 34 crystals. Cut, on the author's scope decision that the paper should establish that the method works and is meaningful within a single dataset series before transfer is addressed. The Discussion's closing line rested on the same test and now rests on the out-of-condition result instead, which is within the series.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "d14b10e13",
+   "fa01c48b6"
+  ],
   "receipts": [
    "R64"
   ]
@@ -1031,7 +1198,9 @@
   "finding": "The resolution limit is set by an environment variable that two modules overwrite. mac.py reads MAC_DMIN with a default of 2.0 and derives its output directory from it, while iw.py and iwz.py each hard-set MAC_DMIN to 2.5 at import, before mac is imported. Every chain that reaches mac through iw therefore runs at 2.5 regardless of what the caller asked, and every chain that reaches mac directly runs at 2.0 and writes to a different directory. This is the root of the resolution confusion behind the earlier irreproducible scores, and it is silent in both directions.",
   "suggestion": "Pass the resolution explicitly rather than through the environment, and have any scoring path assert the reflection count it expects. Until then, any script must set the variable and import mac before anything pulls in iw.",
   "status": "open",
-  "commits": [],
+  "commits": [
+   "d14b10e13"
+  ],
   "receipts": [
    "R64"
   ]
@@ -1043,7 +1212,9 @@
   "finding": "The lattice coupling was filed as a limitation, which has the causality backwards. A cell is built from the molecules that fill it, so conformation and packing are two readings of one thing and a field that tracks crystal contacts reports the structure. The paper already carried the evidence for this and drew the weaker conclusion from it: the c edge accounts for 27.2 per cent of the across-crystal variance in the fields and 25.5 per cent in the independently refined models, which places the coupling in the structures rather than in the parameterisation, and at the 431 atoms within 5 angstroms of a symmetry copy the displacement carries a net radial component against the neighbouring molecule, mean cosine 0.160 and 0.167 for the first two fields against 0.063 for random fields of the same smoothness, p = 0.004 for both. This also explains the failed cell correction recorded earlier: regressing the cell out of the coefficients removes part of the signal, so its failure has a cause beyond extrapolation from a narrow range.",
   "suggestion": "Moved into Results as its own paragraph, since a molecule breathing against its own lattice is a quantity no single crystal reports and is the strongest candidate for what the series teaches. The limits paragraph keeps what still limits: linearity in structure factors, the separation of restraint-induced from unmodelled plasticity, the fixed solvent model, one campaign on one protein in one lattice, and the point that conformation and packing being mutually determined leaves open which of the two leads.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "0f832871a"
+  ],
   "receipts": [
    "R47"
   ]
@@ -1055,7 +1226,9 @@
   "finding": "The provenance argument was stated slightly wrong and carried an open check that cannot pay. The text said only intensities and one reference model enter the fit, while each crystal's own automatic refinement does enter, through the per-chain rigid superposition that places the reference into that crystal's frame. The argument survives the correction and is stronger for it: those refinements come from one automatic pipeline across all 34 crystals, so no modelling-choice variation reaches the coefficients. The check the placeholder called for, whether the coefficients separate the two clusters of deposited Mac1 models, has nothing to find for the same reason, since the 34 crystals are one campaign on one day through one pipeline and the fields are fitted to intensities.",
   "suggestion": "Placeholder cut and the sentence corrected to name the one place a per-crystal model enters and why it carries no provenance. The deposited-model point stays as the single sentence in the introduction.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "364b0387b"
+  ],
   "receipts": []
  },
  {
@@ -1065,7 +1238,9 @@
   "finding": "The Method defined the superseded four-level basis while the Results use three. It gave 66, 135, 249 and 480 columns at 20, 14.1, 10 and 7.1 angstroms and said the modifier fields ride on 930 warp columns, where the reported fit has three displacement levels and 450 columns, as the agreement paragraph already stated. The 7.1 angstrom level is the one whose absence made Figure 4 unrebuildable. The appendix carried the matching error: the paragraph under the rebuilt layer table reported four warp fields at +0.0291 over strain against four random fields at -0.0002, while the table above it reports three displacement fields at +0.0199 and randomised fields at -0.0001. The table caption also said the lower block is measured against strain, while two of its five rows are measured against the per-copy contrast.",
   "suggestion": "Corrected. The modifier levels, 16, 39 and 81 columns, are now named where the scalar field is defined, since they appeared nowhere. The appendix paragraph now carries the three-field numbers and the sign tests behind each field, with the fold-clustered p stated beside the per-crystal one.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "5fce5332e"
+  ],
   "receipts": [
    "R65"
   ]
@@ -1077,7 +1252,9 @@
   "finding": "Eight faults left by the cut material and by numbers that did not agree with each other. The contribution list promised real-space maps of the series components, where Figure 2 draws arrows and a colouring and no map figure survives. The validation paragraph and the reproducibility statement both described the site likelihood-ratio tests, which went with the detection material. The agreement paragraph said the 2.5 angstrom truncation holds the data beyond that limit out of the model, which was the setup for the cut transfer test. The introduction compared the field with the models at 0.0074 angstroms, a four-level figure, where three levels give 0.0058, and it called the models' spread from the reference their coordinate error, which is a different quantity from the 0.030 angstrom coordinate ESU quoted later, so the paper used one term for both. The Figure 2 caption put the copy-B modifier amplitude at twice copy A's where the text says 1.55 times, the measurement being 0.0188 against 0.0121. The caption and the text both gave the inter-copy agreement of 0.33 and 0.56 against a shuffled 0.00. The text claimed B70 to B72, B98 to B100 and B133 to B134 are the regions Figure 2 marks, where B133 to B134 is marked nowhere.",
   "suggestion": "All corrected. The inter-copy agreement now sits in the caption alone, where the panels show it, and the text keeps the copy-B asymmetry with its covariate control. The validation paragraph gains the sign test over crystals, which is now what sets the rank alongside held-out likelihood and the principal angles.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "1e38b3dc2"
+  ],
   "receipts": [
    "R18",
    "R26",
@@ -1091,7 +1268,9 @@
   "finding": "The abstract named no result. It gave the order of the work, data side first and models afterwards, and the honesty of the tests, and stopped: no Mac1, no field, no number, no finding, while the paper now delivers three comparable directions, an agreement with independent refinement at 0.28 and 8.4 null standard deviations, fields holding in crystals no fit saw, and a molecule breathing against its own lattice. It also promised that models enter afterwards as hypotheses tested against the description, which the Discussion only sketches. Four smaller faults went with it: the rank paragraph restated the whole lower block of the appendix layer table in the same units, Figure 2's caption gave the arrow magnification as 260-fold where the figure was drawn at 300, and six antithesis constructions stood in the introduction, Method, the component definition, Figure 2's caption and the whitening appendix.",
   "suggestion": "The abstract keeps its opening and its closing line and now carries the results between them, with the route back to ensembles named as a sketch. The rank paragraph keeps the claim and sends the numbers to the appendix, where the table and its paragraph already hold them. One antithesis construction is left in the whitening appendix, where it names two candidate causes and carries content rather than rhetoric.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "4bc653a5e"
+  ],
   "receipts": []
  },
  {
@@ -1101,7 +1280,9 @@
   "finding": "The paper reported every control that passed and none that failed, while three checks bearing directly on its claims came back empty. The overlap between the regions the fields pick out and the residues reported as mobile in room-temperature and multi-temperature work on the same protein does not survive its null: decisive over all residues, p = 0.0488 with the termini set aside, and 0.999, 0.336, 0.166 and 0.041 within quartiles of the reference B, combining to 0.14, so the reference B accounts for it. Within B99 to B107 only B102 stands out in displacement, B99 ranking 51st to 63rd and B106 204th to 226th of 336 residues across the six folds. The direction of the fields bears no relation to refined anisotropic displacement parameters, at mean absolute cosine 0.447 with the major axis over the eight anisotropically refined crystals, 0.95 null standard deviations below random smooth fields and 1.5 below a rotation of the anisotropy, with the null spread bounding the detectable effect at some eight per cent. A reader who sees these regions will make the literature connection unaided, so silence would let them assume a check that was made and failed.",
   "suggestion": "Added as a closing Results paragraph, with the author's reading of what a null means at these amplitudes: an absence of evidence divides into the plasticity lying outside what the basis represents and its leaving no mark the data carry, and neither licenses its absence. Correy 2022 added to the bibliography, DOI checked. This also answers the author's rule that residues which are not significant be named as specifically as those which are.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "9a1d65e18"
+  ],
   "receipts": [
    "R59",
    "R60",
@@ -1115,7 +1296,9 @@
   "finding": "The length scale of the fitted plasticity was never reported, though the coefficients determine it. Each component mixes all three levels, and by share of squared amplitude at the atoms the displacement stands at 43, 31 and 26 per cent on the 20, 14.1 and 10 angstrom levels, the modifier at 52, 31 and 17, which places the dominant scale near 15 angstroms for position and 16 for order. Per component the displacement runs 46/28/26, 37/38/26 and 44/27/29, the modifier 59/27/13, 27/47/26 and 56/16/28, so the leading modifier component is the coarsest object in the fit. Because each level is orthogonalised against the coarser ones, a fine-level share counts only what that level adds, so the coarse shares are a floor. This agrees independently with the per-level match to refined models, which runs 0.23 at 20 angstroms down to 0.10 at 10. It also bears on the superseded fit: its four components averaged 5, 10, 24 and 61 per cent coarse to fine, dominated by the 7.07 angstrom level that carried the most columns, and dropping that level moved the centre of mass to the opposite end rather than redistributing weight evenly, which is the behaviour of a sink and matches the record that the fourth level was judged while the density sink was present.",
   "suggestion": "Two sentences added at the head of the paragraph, ordering it scale then space. The contrast with the four-level fit stays in the review folder, since the paper no longer discusses that fit.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "3056982cb"
+  ],
   "receipts": [
    "R66"
   ]
@@ -1127,7 +1310,9 @@
   "finding": "The sequential stopping rule does not stop at three, and the paper presented three as the rule's answer. Computed from the fold fits, each crystal scored against a fit that excluded it, the fourth displacement component gains +0.0009 per observation in 27 of 34 crystals, sign test 4.1e-04 and Wilcoxon 1.4e-06, positive in all six folds for a clustered p of 0.016; the fourth modifier component gains +0.0005 in 29 of 34, sign test 1.9e-05, again six of six folds. A fifth displacement component was fitted over four of the six folds before the run was cut and gains +0.0003 in 18 of 24, sign test 1.1e-02, four of four folds at p = 0.062. The gains decay steeply, +0.0027 then +0.0009 then +0.0003 for displacement and +0.0010 then +0.0005 for the modifier, yet each clears zero on crystals the fit never saw. The two held-out axes disagree: rank eight loses on held-out reflection partitions while ranks four and five gain on held-out crystals.",
   "suggestion": "Reported as a deliberate truncation. The paragraph now gives the rule, where it stops, and that the series is held at three below that bound on the steepness of the decay, and says plainly that settling what a series of this size resolves needs more crystals and validation able to separate a component that reports from one that absorbs. One question remains open for the author: whether the K of the low-rank series in Table 1 and the count of fitted fields are the same parameter, since the paragraph's first sentence rests on the table and its later sentences on the fields.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "64951b452"
+  ],
   "receipts": [
    "R67"
   ]
@@ -1139,7 +1324,9 @@
   "finding": "The last open todo asked for the reference model's PDB ID, and no such ID exists. The reference is data/UCSF-P0110/UCSF-P0110_phenix_refined_dimple-input.pdb, P4_3, cell 88.704 88.704 39.564, 3124 non-H atoms of which 582 are waters. It carries no HEADER, TITLE or DBREF record, only a Phenix 1.20.1 refinement remark, so it is a local refinement and not a deposited entry. A full-text search of RCSB PDB for UCSF-P0110 returns nothing, and the campaign's DMSO controls are not individually deposited. The download script dlref.py in the analysis directory takes every phenix_refined model by byte range from Zenodo record 6974665, archive mac1_pandda.zip, whose page gives the title 'PanDDA files from a ligand screen against the NSP3 macrodomain of SARS-CoV-2', authors Galen J. Correy and James S. Fraser, version 4, 27 June 2022, DOI 10.5281/zenodo.6974665, and whose description assigns the data to Gahbauer et al. 2022.",
   "suggestion": "The todo is replaced by a description of the actual reference model. A second question follows and is left to the author: the 34 DMSO soaks are cited to schuller2021 in three places, while the archive they were taken from is the deposition for Gahbauer et al., PNAS 2023, 120(2) e2212931120, DOI 10.1073/pnas.2212931120, verified and not retracted.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "e963cc07f"
+  ],
   "receipts": [
    "R68"
   ]
@@ -1151,7 +1338,9 @@
   "finding": "The 34 DMSO soaks were cited to Schuller 2021, the original fragment campaign, while the archive they were taken from is the PanDDA deposition for the later Gahbauer screen. The download script reads Zenodo record 6974665, whose description assigns the data to Gahbauer et al.; the analysis directory also holds gahbauer_tables.json. Schuller 2021 remains correct where the paper cites it for high-throughput practice and for published room-temperature heterogeneity.",
   "suggestion": "Provenance switched to gahbauer2023 (PNAS 2023, 120(2) e2212931120, doi 10.1073/pnas.2212931120, verified, not retracted) in the three provenance places, with the Zenodo deposition (doi 10.5281/zenodo.6974665) added to the data-availability statement. The two citations of Schuller 2021 that are about practice and about published heterogeneity are untouched.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "04e0584bb"
+  ],
   "receipts": [
    "R68"
   ],
@@ -1164,7 +1353,9 @@
   "finding": "The paper reported held-out log-likelihood gains with nothing to anchor them for a reader who judges a model by R-free, which invited the obvious referee question. Measured by scaling the fitted displacement field with every nuisance held, the response follows G t(2-t) with G = 0.02158 per observation against 0.02159 measured at t=1, and R-free follows the field in the same direction to a minimum at the same amplitude, improving by 3.5e-05 where the likelihood gains 117 log units over 5410 held-out reflections. R-free's standard error on that partition is 0.00163, so the improvement is one forty-seventh of its noise, and an amplitude of 0.146 A, nineteen times the fitted field, would move it by one standard error.",
   "suggestion": "Added as a Results paragraph with the headline numbers, pointing to a new appendix that derives the weighting difference, states the Neyman-Pearson result (neyman1933, verified) with the profiled-nuisance caveat, and reports the two normality results.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "4346632a8"
+  ],
   "receipts": [
    "R69",
    "R70"
@@ -1178,7 +1369,9 @@
   "finding": "The intended claim was that R places its information weight on strong intensities. The measurement does not support it: over 367874 held-out reflection contributions sorted by |Fo|, R-free's response is close to uniform, its strongest half carrying 51.6 per cent and its quintile shares running 0.194, 0.192, 0.193, 0.202, 0.219, so the strongest quintile pulls only 1.13 times the weakest. The asymmetry runs the other way: the likelihood's quintile shares are 0.287, 0.225, 0.185, 0.164, 0.139, drawing 2.1 times as much from the weakest quintile as from the strongest.",
   "suggestion": "The appendix states the measured direction, that the likelihood draws disproportionately from weak reflections rather than that R neglects them, with the caveat that the per-shell scale is held and the bins mix resolution shells. A claim of magnitude-weighted R would have been checkable and wrong.",
   "status": "edited",
-  "commits": [],
+  "commits": [
+   "4346632a8"
+  ],
   "receipts": [
    "R69"
   ],
