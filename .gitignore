@@ -12,3 +12,4 @@ latex-packages.json
 .proef/
 *.pdf
 !figures/*.pdf
+code/toy/gradient_maps_out/maps.npz

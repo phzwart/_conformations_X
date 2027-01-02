@@ -1,0 +1,133 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "main.tex:96",
+  "quote": "within crystals, a tenth of reflections is withheld (\\emph{held-out reflections})",
+  "finding": "The within-crystal split is a half, not a tenth, and both halves serve in turn. The scoring routine draws the mask as a fair coin over reflections and runs the fit twice, fitting on one half and evaluating on the other, then swapping. The counts bear this out: 5365 evaluated against 5461 fitted for a typical crystal, against about 10830 reflections in all. The paper states the correct figure elsewhere, writing that the half of a crystal's reflections that fits the coefficients numbers some 5400, so the Method contradicts the Results.",
+  "suggestion": "State that the reflections are split in half and that each half is scored against coefficients fitted on the other.",
+  "status": "edited",
+  "commits": [
+   "b6519ea"
+  ],
+  "receipts": [
+   "R1"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "major",
+  "where": "main.tex:88",
+  "quote": "Rigid motion and strain are built for that orthogonalisation and fitted per crystal, leaving the series to ride on the \\chk{450} warp columns alone.",
+  "finding": "Strain is fitted per crystal and every warp level is orthogonalised against it, twice, before the series sees the data. A unit-cell change produces a homogeneous strain to first order, so the component of the plasticity that tracks the cell is removed per crystal and cannot appear in the shared fields. The Method describes this as absorbing lack of isomorphism into nuisance terms. The Discussion then says that conformation and packing are mutually determined and that the coupling leaves open which of the two leads, and the Results report what the lattice says through the contacts. A reader who takes those together may ask why the estimator removes the cell-correlated part of the signal before asking what the lattice reports.",
+  "suggestion": "Say plainly in the Method that the series is orthogonal to homogeneous strain by construction, so the fields carry the non-affine part of the plasticity, and note what that costs for the cell-coupling question raised in the Discussion.",
+  "status": "edited",
+  "commits": [
+   "941fd71"
+  ],
+  "receipts": [
+   "R2"
+  ]
+ },
+ {
+  "id": "F3",
+  "severity": "major",
+  "where": "main.tex:94",
+  "quote": "Basis uncertainty is carried forward by a delete-$d$ jackknife over crystal folds; its leading directions enter every crystal's model as extra components with unit-variance coefficients",
+  "finding": "The word jackknife appears in no source file of the analysis. The uncertainty that reaches the held-out scoring is the posterior covariance of the common value returned by the estimation step, whose diagonal is added to each reflection's predictive variance; the snapshot handed to the scoring routine carries a component block of zero width, so no extra components are fitted per crystal; and no fit omits a fold of crystals for this purpose. The resampling index in the code varies the seed of the Sobol centres, and every reported fit uses the first draw. The claim stood in three places: the Method, the estimation appendix and the reproducibility statement. The jackknife standard error of the amplitude over the six folds is a separate claim, computable from the six fold fits, and was left alone.",
+  "suggestion": "Confirm what the reported fits carry, and describe that. If the uncertainty enters as an inflated predictive variance, say so, since a variance inflation and a fitted component are different claims about what the held-out numbers already account for.",
+  "status": "edited",
+  "commits": [
+   "261dd95"
+  ],
+  "receipts": [
+   "R3",
+   "R4"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "minor",
+  "where": "main.tex:41",
+  "quote": "On \\chk{34} ground-state crystals of the SARS-CoV-2 Nsp3 macrodomain the series resolves three shared fields of displacement and three of order, an amplitude of \\chk{0.0075}\\,\\AA",
+  "finding": "The abstract carried five checked values: the crystal count, the amplitude, the cosine with refined models, its null standard deviations and the count of crystals held out. Three of them moved during the checking of the branch before this one.",
+  "suggestion": "State the claims qualitatively in the abstract and leave the values to the Results.",
+  "status": "edited",
+  "commits": [
+   "d304e96"
+  ],
+  "receipts": []
+ },
+ {
+  "id": "F5",
+  "severity": "note",
+  "where": "main.tex:96",
+  "quote": "Crystals are split into six folds and each crystal is evaluated against a series estimated without its fold",
+  "finding": "The fold protocol drops five or six crystals from the basis at once, so a reader may ask whether the reported gains depend on how much is dropped. Checked by refitting the whole series 34 times, once per crystal, each fit trained on the other 33, and scoring the omitted crystal: the full shared model gains +0.0984 per observation at the median under leave-one-crystal-out against +0.0945 under the folds, a paired difference of -0.0002 with 17 of 34 higher and a sign test at p = 1.0. The displacement fields over strain give +0.0180 against +0.0192, 34 of 34 positive either way, paired difference -0.0005 at p = 0.61. No layer shifts significantly. The basis is therefore saturated by 28 crystals, which is independent confirmation that basis uncertainty is negligible here, alongside the jackknife spread of the common value at 0.69 per cent.",
+  "suggestion": "No change required. The fold protocol is not optimistic, and the result is worth a sentence if a reviewer raises the fold size.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R5"
+  ]
+ },
+ {
+  "id": "F6",
+  "severity": "minor",
+  "where": "figures/fig1_urea.png",
+  "quote": "(a) Urea in two dimensions",
+  "finding": "The atoms were drawn as plain open discs, so the elements could not be told apart. Colouring them meant rebuilding the panels, because the code that drew the figure was not on disk. Two things came out of the rebuild. The keys in the stored arrow file use the panel letters of an earlier layout, in which b was the difference maps and c the refined structures, so reading them by panel letter draws the same vector in b and c; panel c takes the map-gradient vector, which matches the previous figure on three of four atoms. And panel b's component is reproducible from the 2000 refined displacements of each arm by singular value decomposition, at a cosine of 1.000000 with the stored vector and leading shares of 0.840 and 0.915 against the stored 0.840 and 0.915, so the figure now derives it rather than reading it. Panel a is a schematic of the perturbation applied, as the author confirmed, and carries no fitted quantity.",
+  "suggestion": "Colour the atoms by element from the bond lengths, keep the build code and its data in the repository, and write the figure as SVG with the PNG converted from it.",
+  "status": "edited",
+  "commits": [
+   "c9a9778"
+  ],
+  "receipts": [
+   "R7"
+  ]
+ },
+ {
+  "id": "F7",
+  "severity": "minor",
+  "where": "figures/fig1_urea.py, panel c",
+  "quote": "arrows: gradient / curvature shift",
+  "finding": "Panel b's component is reproducible from the saved refined displacements, and the figure now derives it. Panel c's shift is not reproducible from what was saved. Taking the gradient of the stored leading difference map at each atom, which is the quantity the caption names, agrees with the stored shift at a whole-vector cosine of 0.38 for the arm where nothing moved and 0.36 for the planted arm, with per-atom signs disagreeing on two of four atoms in each. Two things are missing: the reference density whose curvature divides the gradient, and which difference map the gradient was taken on, since the map drawn in the panel correlates with the stored leading component at only 0.40 and 0.058. Panel c therefore still reads the stored shift, which was checked against the published figure and matches its drawn arrows on three of four atoms. Resolved: the toy code is now in the repository and the script code/toy/gradient_maps.py rebuilds the component, weights it, synthesises the map and reads the displacement from its gradient. The planted motion is the second internal mode, the rock; one_mode() plants the first, so it was not the generator. Against that mode the stored raw shift agrees at 0.929 and the stored shrunk shift at 0.899, and the reconstruction reaches 0.939 unweighted and 0.960 weighted.",
+  "suggestion": "Save the reference density and the map the shift is computed from, so panel c can derive its arrows as panel b now does.",
+  "status": "edited",
+  "commits": [
+   "66ea4a5"
+  ],
+  "receipts": [
+   "R8",
+   "R9"
+  ]
+ },
+ {
+  "id": "F8",
+  "severity": "major",
+  "where": "main.tex:279",
+  "quote": "with the reference amplitudes shrunk by a Wiener factor at \\chk{0.10} of their mean square",
+  "finding": "The appendix documents the superseded computation. The maps were first built from least-squares intensity residuals and did not behave; an intensity change is about 2|F| times the amplitude change that produced it, so the component is reweighted reflection by reflection by |F|/(|F|^2 + lam), lam at a tenth of the mean |F|^2, which turns it into an amplitude difference. The appendix states the Wiener factor, and its level, but attaches it to the reference amplitudes used for the curvature instead, and says nothing of the 2|F| relation, which is the part a reader cannot reconstruct. Measured on the rebuilt simulation, weighting the component raises the map's agreement with the true difference map from 0.81 to 0.86 and the recovered displacement from 0.94 to 0.96. Shrinking the curvature instead makes it worse: against the planted rock the stored raw shift agrees at 0.929 and the stored shrunk shift at 0.899, so the panel as drawn, which uses raw, is the better of the two and needs no change.",
+  "suggestion": "Move the Wiener weight from the curvature to the component and state the 2|F| reason. Leave the figure as it is. Done: the weight now sits on the component, the 2|F| reason is stated, and the constant is written as varepsilon, since lambda already carries restraint stiffness in the same appendix. The figure is unchanged.",
+  "status": "edited",
+  "commits": [],
+  "receipts": [
+   "R9"
+  ]
+ },
+ {
+  "id": "F9",
+  "severity": "major",
+  "where": "repository",
+  "quote": "code/ and figures/",
+  "finding": "No table or quoted number could be regenerated from the repository. It held data files, figures and the paper, and one figure's build code. The fitting chain, every analysis that reads a fit, and the build code of three of the four figures lived outside it, and seven computations existed only as cells with no script at all: the layer table, the rank comparison and the rank curves, the R-free argmin on the measured grid, the half-against-half slope test, the mechanism summary, and the leave-one-crystal-out comparison.",
+  "suggestion": "Done in 3024637. The chain, the analyses and the three figure scripts are in, the seven cell-only computations are scripts, and code/mac1/README.md maps each table, figure and number to its script. Each converted script was run again and reproduces its stored values, the layer table row for row. Remaining outside the repository, by size: the deposited datasets at about 438 MB and the derivative cache at about 634 MB, which bf.py rebuilds. phridge is pinned at 9fe781b.",
+  "status": "edited",
+  "commits": [
+   "3024637"
+  ],
+  "receipts": [
+   "R10"
+  ]
+ }
+]
