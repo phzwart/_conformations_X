@@ -140,7 +140,9 @@ def main():
         ax = fig.add_axes([x0, 0.60, 0.155, 0.37]); bare(ax, LIM_A); axes_a.append(ax)
         ax.set_title(lab, fontsize=9, pad=4)
     molecule(axes_a[0], X)
-    ghosts(axes_a[1], X, D, np.linspace(-1.0, 1.0, 7))
+    # the amplitude is drawn per crystal, so the copies span its range over 2000 crystals,
+    # plus and minus two and a half times the rms the caption states
+    ghosts(axes_a[1], X, D, np.linspace(-2.5, 2.5, 7))
     molecule(axes_a[1], X)
     dvec = np.array([D[a] for a in ORDER]).ravel()
     # arrows mark direction, scaled to read at this size as in the panels below;
