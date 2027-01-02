@@ -140,14 +140,9 @@ def main():
         ax = fig.add_axes([x0, 0.60, 0.155, 0.37]); bare(ax, LIM_A); axes_a.append(ax)
         ax.set_title(lab, fontsize=9, pad=4)
     molecule(axes_a[0], X)
-    # the amplitude is drawn per crystal, so the copies span its range over 2000 crystals,
-    # plus and minus two and a half times the rms the caption states
-    ghosts(axes_a[1], X, D, np.linspace(-2.5, 2.5, 7))
+    ghosts(axes_a[1], X, D, np.linspace(-1.0, 1.0, 7))
     molecule(axes_a[1], X)
-    dvec = np.array([D[a] for a in ORDER]).ravel()
-    # arrows mark direction, scaled to read at this size as in the panels below;
-    # the ghost outlines carry the true amplitude
-    quiver(axes_a[1], X, dvec, scale=0.55 / max(np.abs(dvec.reshape(4, 2)).max(), 1e-12))
+    quiver(axes_a[1], X, np.array([D[a] for a in ORDER]).ravel(), scale=1.1)
     fig.text(0.3325, 0.565, "a random amplitude per crystal", fontsize=8, color=META, ha="center")
     fig.add_artist(FancyArrowPatch((0.485, 0.78), (0.545, 0.78), transform=fig.transFigure,
                                    arrowstyle="-|>", color=META, lw=1.2, mutation_scale=10))
