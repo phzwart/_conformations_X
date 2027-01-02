@@ -10,7 +10,7 @@ rebuilt.
 
 ## Action items
 
-- [x] `data/fig1/geometry.csv` **Replace the drawn displacement with the planted rock.** The columns
+- [ ] `data/fig1/geometry.csv` **Panel a draws panel b's answer, not the planted motion.** The displacement columns reproduce the stored leading coordinate component at 0.9993 and 1.0000, so the panel shows the spurious motion the figure exists to expose. A replacement was attempted and reverted in 42993ae as equally unsupported; the planted vector has to come from the run that produced these arrays.
   held a radial contraction with zero overlap against the planted motion, so panel a misrepresented
   the perturbation and panel b's sign convention had no reference. Fixed in 1a2e585.
 
