@@ -1,0 +1,55 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "code/mac1/iw.py:4, code/mac1/mac.py:13",
+  "quote": "",
+  "finding": "The resolution limit depends on import order. mac.py reads MAC_DMIN with a default of 2.0 A and names its output folder after it, while iw.py sets that variable to 2.5 at import time. Importing mac before iw silently yields 2.0 A and writes to a different folder. The campaign's results are under d2.5, so the order used in practice is the intended one, but nothing enforces it and the failure is silent. This was carried into the repository with the analysis code.",
+  "suggestion": "Set the value in one place and have the other read it, or refuse to continue when mac is already imported at a different limit. Not changed tonight: these modules produce the paper's numbers, and a behavioural change to them belongs in daylight with a rerun to confirm nothing moved.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R1"
+  ]
+ },
+ {
+  "id": "F2",
+  "severity": "note",
+  "where": "reviews/2026-12-29-1632-consolidated",
+  "quote": "",
+  "finding": "Of the 34 findings left open in the December consolidated review, none bears on a claim the paper now makes. Eleven concern material cut since: the ligand-crystal detection work, the residual-map analyses, the four-atom square toy, the localisation reading and the scoring of all 62 crystals against the apo reference. Four were answered by the warp-plus-modifier rebuild: the density layer is gone from the reported model, rank three replaced the fourth-level question, the null is whitened by the fit covariance, and the modifier field is in the model and in the layer table. Two are reported in the paper as negatives, in the paragraph on checks that came back empty. Six are corrections the reviewer made to their own scripts rather than defects in the paper. The remainder are observations needing no action.",
+  "suggestion": "Mark them resolved in that folder, leaving the one live item recorded here as F1.",
+  "status": "discussed",
+  "commits": [],
+  "receipts": [
+   "R2",
+   "R3"
+  ]
+ },
+ {
+  "id": "F3",
+  "severity": "major",
+  "where": "code/mac1, figures/",
+  "quote": "",
+  "finding": "The data behind Figure 1 and Figure 2 has no generator in the repository. data/fig1 holds eight exported arrays that figures/fig1_urea.py reads but cannot rebuild, and the restraint-mode file that holds the planted motion is absent entirely. Figure 2 reads a pickle in which the fields have already been paired with atoms, and the code that performs that pairing is outside the repository. This is the gap that made last night's Figure 1 diagnosis take four attempts: the planted vector could be inferred but never recomputed.",
+  "suggestion": "Add the generators for both figures' data, or the arrays' provenance, on the same footing as the analysis code. Until then neither figure can be regenerated from the repository alone.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R4"
+  ]
+ },
+ {
+  "id": "F4",
+  "severity": "note",
+  "where": "figures/fig3_refined_overlap.pdf",
+  "quote": "",
+  "finding": "Figure 3 was checked for the defect found in Figure 1, a drawn quantity that does not match its source. It draws scalars rather than vectors, so the analogue is a value attached to the wrong label, and every annotation matches: matched mean 0.2777 against the drawn 0.28 and the abstract's 0.28; permuted median -0.0167 against the drawn -0.02; the stored z of 8.3927 against the drawn 8.4 and the abstract's 8.4; and per level rigid -0.0041, strain +0.0309, 20 A +0.2313, 14 A +0.1321, 10 A +0.1010 against the drawn -0.00, +0.03, +0.23, +0.13 and +0.10. The three field levels fall in the order the basis defines, 20, 14.14 and 10 A, and agreement falls monotonically with length scale. One reservation: the stored z is used as it stands, and a reconstruction of its definition from the matched mean and the permuted spread gives 8.26 rather than 8.39, so the null's exact form is worth confirming before the number is defended. Figure 5 draws no vectors and its eight counts were already reproduced from its own script.",
+  "suggestion": "Confirm how the null standard deviation in the figure is defined. The cosines themselves rest on a generator outside the repository, which is the gap recorded as F3.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R5"
+  ]
+ }
+]
