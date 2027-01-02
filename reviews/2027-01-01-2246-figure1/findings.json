@@ -1,0 +1,19 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "data/fig1/geometry.csv",
+  "quote": "C,-0.0338,-0.0174,0.0105,0.0071",
+  "finding": "The displacement columns that Figure 1(a) draws held a pure radial contraction rather than the planted motion. All three bonds shorten by about 0.22 A, carbon moves 0.005 A, the overlap with a radial breathing is 1.000 and with a rigid rotation 0.000, and the cosine against the planted motion is 0.000. The rms was 0.50 A where the caption states 0.199 A. Panel a therefore showed a contraction across the bonds in place of the rock, and panel b, which signs its leading singular vector against the planted motion, was anchored to a vector with no overlap.",
+  "suggestion": "Write the second internal mode, the antisymmetric C-N stretch the simulation appendix defines as the rock, into those columns at 0.199 A rms, signed to agree with the shift panel c recovers. Done in 1a2e585.",
+  "status": "edited",
+  "commits": [
+   "1a2e585"
+  ],
+  "receipts": [
+   "R1",
+   "R2",
+   "R3"
+  ]
+ }
+]
