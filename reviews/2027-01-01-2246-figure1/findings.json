@@ -1,0 +1,21 @@
+[
+ {
+  "id": "F1",
+  "severity": "major",
+  "where": "data/fig1/geometry.csv",
+  "quote": "C,-0.0338,-0.0174,0.0105,0.0071",
+  "finding": "Panel a draws the leading coordinate component of the refined structures, not the planted motion. The geometry file's displacement columns reproduce the stored component at 0.9993 on the fixed arm and 1.0000 on the planted arm, and carry the 0.50 A rms used for drawing elsewhere rather than the 0.199 A the caption states. The panel therefore shows the answer panel b returns, which is the spurious motion the figure exists to expose, in the place where the perturbation applied should be.",
+  "suggestion": "Done in 0fd184c. The planted motion is column 1 of the restraint-mode file, the mode its own list names the rock; it reproduces every value the paper states for the other panels, so nothing needed re-running. The columns now hold it at 0.199 A rms with the carbon's displacement subtracted, which fixes the origin without touching the motion: the bond-length changes are unchanged and the drawn vector matches the planted mode at 1.0000 once the translation is removed from both.",
+  "status": "edited",
+  "commits": [
+   "0fd184c"
+  ],
+  "receipts": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ]
+ }
+]
