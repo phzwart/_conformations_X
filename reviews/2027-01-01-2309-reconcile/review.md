@@ -18,6 +18,15 @@ into the repository with the analysis code, and one reproducibility gap remains 
 
 ## Feedback
 
+### Figure 3
+
+Checked for the defect found in Figure 1. It draws scalars, so the analogue is a value on the wrong
+label, and every annotation matches its source, with the three field levels in the order the basis
+defines and agreement falling monotonically with length scale. The one reservation is the null
+standard deviation, whose stored value is 8.39 where a reconstruction of its definition gives 8.26;
+the definition is worth confirming before the number is defended. Figure 5 draws no vectors and its
+counts were already reproduced from its own script.
+
 ### What the backlog turned out to be
 
 Cut from the paper: the ligand-crystal detection work and its within-crystal control, the residual-map

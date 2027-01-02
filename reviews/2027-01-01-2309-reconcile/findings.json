@@ -38,5 +38,18 @@
   "receipts": [
    "R4"
   ]
+ },
+ {
+  "id": "F4",
+  "severity": "note",
+  "where": "figures/fig3_refined_overlap.pdf",
+  "quote": "",
+  "finding": "Figure 3 was checked for the defect found in Figure 1, a drawn quantity that does not match its source. It draws scalars rather than vectors, so the analogue is a value attached to the wrong label, and every annotation matches: matched mean 0.2777 against the drawn 0.28 and the abstract's 0.28; permuted median -0.0167 against the drawn -0.02; the stored z of 8.3927 against the drawn 8.4 and the abstract's 8.4; and per level rigid -0.0041, strain +0.0309, 20 A +0.2313, 14 A +0.1321, 10 A +0.1010 against the drawn -0.00, +0.03, +0.23, +0.13 and +0.10. The three field levels fall in the order the basis defines, 20, 14.14 and 10 A, and agreement falls monotonically with length scale. One reservation: the stored z is used as it stands, and a reconstruction of its definition from the matched mean and the permuted spread gives 8.26 rather than 8.39, so the null's exact form is worth confirming before the number is defended. Figure 5 draws no vectors and its eight counts were already reproduced from its own script.",
+  "suggestion": "Confirm how the null standard deviation in the figure is defined. The cosines themselves rest on a generator outside the repository, which is the gap recorded as F3.",
+  "status": "open",
+  "commits": [],
+  "receipts": [
+   "R5"
+  ]
  }
 ]
